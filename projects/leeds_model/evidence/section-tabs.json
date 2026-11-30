@@ -318,6 +318,16 @@
       "label": "Candidates",
       "children": [
         {
+          "label": "North and South value added",
+          "page": "paper-figures",
+          "native": "fig-value-added-regimes-scatter"
+        },
+        {
+          "label": "Regional response distributions",
+          "page": "paper-figures",
+          "native": "fig-regional-response-distributions"
+        },
+        {
           "label": "ANOVA, 60 runs (paper Fig. 12)",
           "page": "paper-figures",
           "native": "fig-anova-48"
