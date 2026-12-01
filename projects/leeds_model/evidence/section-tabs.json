@@ -233,29 +233,14 @@
       "label": "In the Paper",
       "children": [
         {
-          "label": "Embodied networks",
-          "page": "paper-figures",
-          "native": "fig-networks"
-        },
-        {
           "label": "Net positions",
           "page": "paper-figures",
           "native": "fig-net-positions"
         },
         {
-          "label": "Pair intensities",
+          "label": "Demand and imports",
           "page": "paper-figures",
-          "native": "fig-pair-intensities"
-        },
-        {
-          "label": "Channel volumes",
-          "page": "paper-figures",
-          "native": "fig-demand-structure-paper"
-        },
-        {
-          "label": "Imports",
-          "page": "paper-figures",
-          "native": "fig-import-decomp-paper"
+          "native": "fig-demand-imports-paper"
         },
         {
           "label": "Upstream",
@@ -263,14 +248,24 @@
           "native": "fig-leontief-paper"
         },
         {
+          "label": "Pair intensities",
+          "page": "paper-figures",
+          "native": "fig-pair-intensities"
+        },
+        {
           "label": "Intervention effects",
           "page": "paper-figures",
           "native": "fig-results-48"
         },
         {
-          "label": "Families",
+          "label": "Response distributions",
           "page": "paper-figures",
-          "native": "fig-ward-groups-48"
+          "native": "fig-regional-response-distributions"
+        },
+        {
+          "label": "Value added and regimes",
+          "page": "paper-figures",
+          "native": "fig-va-regimes-48"
         },
         {
           "label": "Family highlights",
@@ -278,34 +273,9 @@
           "native": "fig-family-highlights-48"
         },
         {
-          "label": "Regime grid",
-          "page": "paper-figures",
-          "native": "fig-regime-grid-48"
-        },
-        {
-          "label": "PCA",
-          "page": "paper-figures",
-          "native": "fig-pca-48"
-        },
-        {
-          "label": "Cross-border",
-          "page": "paper-figures",
-          "native": "fig-cross-border-48"
-        },
-        {
           "label": "South content",
           "page": "paper-figures",
           "native": "fig-south-content-48"
-        },
-        {
-          "label": "Response profile",
-          "page": "paper-figures",
-          "native": "fig-response-profile-48"
-        },
-        {
-          "label": "Emission grid",
-          "page": "paper-figures",
-          "native": "fig-emis-impact"
         },
         {
           "label": "Who adjusts",
@@ -315,17 +285,52 @@
       ]
     },
     {
+      "label": "In the Appendix",
+      "children": [
+        {
+          "label": "Embodied networks",
+          "page": "paper-figures",
+          "native": "fig-networks"
+        },
+        {
+          "label": "Cross-border",
+          "page": "paper-figures",
+          "native": "fig-cross-border-48"
+        },
+        {
+          "label": "Emission grid",
+          "page": "paper-figures",
+          "native": "fig-emis-impact"
+        },
+        {
+          "label": "Families",
+          "page": "paper-figures",
+          "native": "fig-ward-groups-48"
+        },
+        {
+          "label": "PCA",
+          "page": "paper-figures",
+          "native": "fig-pca-48"
+        }
+      ]
+    },
+    {
       "label": "Candidates",
       "children": [
         {
-          "label": "North and South value added",
+          "label": "Leverage against scope",
           "page": "paper-figures",
-          "native": "fig-value-added-regimes-scatter"
+          "native": "fig-va-leverage-scope-48"
         },
         {
-          "label": "Regional response distributions",
+          "label": "Core, zoom",
           "page": "paper-figures",
-          "native": "fig-regional-response-distributions"
+          "native": "fig-core-zoom-48"
+        },
+        {
+          "label": "Core, Ward tree",
+          "page": "paper-figures",
+          "native": "fig-core-dendrogram-24"
         },
         {
           "label": "ANOVA, 60 runs (paper Fig. 12)",
@@ -352,6 +357,31 @@
     {
       "label": "Not in the Paper",
       "children": [
+        {
+          "label": "Response profile",
+          "page": "paper-figures",
+          "native": "fig-response-profile-48"
+        },
+        {
+          "label": "Regime grid",
+          "page": "paper-figures",
+          "native": "fig-regime-grid-48"
+        },
+        {
+          "label": "Channel volumes (paper, merged)",
+          "page": "paper-figures",
+          "native": "fig-demand-structure-paper"
+        },
+        {
+          "label": "Imports (paper, merged)",
+          "page": "paper-figures",
+          "native": "fig-import-decomp-paper"
+        },
+        {
+          "label": "North and South value added (first draft)",
+          "page": "paper-figures",
+          "native": "fig-value-added-regimes-scatter"
+        },
         {
           "label": "Effects by regime",
           "page": "paper-figures",
