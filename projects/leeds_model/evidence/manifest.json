@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "a796f47f65579688b2d7f577fbdd0c04c5d8abf0",
+  "commit": "b333d6fa8d6ad8f611d3fcba032a0ae872040edd",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -120,23 +120,23 @@
     },
     "evidence/output/html/site/scenario-highlights-180.html": {
       "source": "output/html/site/scenario-highlights-180.html",
-      "sha256": "2303e1530f875bc6f26f0610e91742d0c4a3c6ae75372a3ed0e7d858fab78949",
-      "bytes": 103770
+      "sha256": "c5fc85a62eb6f0339c7aa5e4349ec929a93d4f845b6c7f9ec995d979c550e192",
+      "bytes": 103875
     },
     "evidence/output/html/site/scenario-regimes-180.html": {
       "source": "output/html/site/scenario-regimes-180.html",
-      "sha256": "e34ae124d31e6a92da89a60843723100257d8c66d52e7e4e90aac4885275acf1",
-      "bytes": 1467262
+      "sha256": "67a1874262061c6ddf47da030cd406f7a31999ccf210f048886697214e1c354e",
+      "bytes": 1814729
     },
     "evidence/output/html/site/scenario-results-180.html": {
       "source": "output/html/site/scenario-results-180.html",
-      "sha256": "63ba47869b159e7154fbb9d3f99467826d65f3a4dc31c5da16b2c541d98daaa3",
-      "bytes": 1860750
+      "sha256": "a84024f9305dec2c6ca89155bde6a2c361af06ae3482284f51ca08516ef02809",
+      "bytes": 1860855
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "c02c1600835becc938704818e85ad82f704bd528e160a542b434269b1c95d08a",
-      "bytes": 2515353
+      "sha256": "bdf79c6f6147da8d92e2b0c174b06da63cf24dbde38cb57e09cfa85e93dd7f69",
+      "bytes": 2520338
     },
     "evidence/output/html/site/analysis-visuals.html": {
       "source": "output/html/site/analysis-visuals.html",
@@ -1058,7 +1058,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "a4e1a57f72e647a9cef27a3e86ebfb70df3eb7aa4a8910613aad5a100c3e24bc",
-    "coverage.json": "b67621b7c73065157f47357f29cc8ad739b8da537b4242f9434475ca6bc56497",
+    "coverage.json": "c4022db3dc12e0c1ca1483c54529ba6623aee655ade9acca56ad5abea134164d",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
