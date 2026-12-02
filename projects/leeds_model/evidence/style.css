@@ -10,3 +10,24 @@ header nav>a{font-size:14px;padding:6px 8px;text-decoration:none}header nav>a[ar
 #section-tabs .tab-group{display:flex;gap:4px}#section-tabs .tab-group>button{font:inherit;font-size:14px;white-space:nowrap;padding:7px 12px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer}#section-tabs .tab-group>button::after{content:' ▸'}#section-tabs .tab-menu{display:none;gap:4px;padding-left:6px;border-left:2px solid var(--accent)}#section-tabs .tab-group:hover>.tab-menu,#section-tabs .tab-group.open>.tab-menu,#section-tabs .tab-group.has-current>.tab-menu{display:flex}#section-tabs .tab-group:hover>button::after,#section-tabs .tab-group.open>button::after,#section-tabs .tab-group.has-current>button::after{content:' ◂'}#section-tabs .tab-group.has-current>button{font-weight:650}
 .variant-toggle{display:flex;gap:0;padding:8px 24px 0;background:var(--paper)}.variant-toggle a.variant{font-size:13px;padding:5px 12px;border:1px solid var(--line);text-decoration:none;background:var(--panel);color:inherit}.variant-toggle a.variant+a.variant{border-left:none}.variant-toggle a.variant[aria-pressed=true]{background:#203832;color:#fff;font-weight:650}@media(max-width:680px){.variant-toggle{padding:8px 16px 0;flex-wrap:wrap}}
 #section-tabs.group-rows{flex-direction:column;align-items:flex-start;overflow-x:visible}#section-tabs.group-rows .tab-group{width:100%;align-items:flex-start}#section-tabs.group-rows .tab-group>button{flex-shrink:0;min-width:11em;text-align:left}#section-tabs.group-rows .tab-menu{display:flex;flex-wrap:wrap}#section-tabs.group-rows .tab-group>button{cursor:default}#section-tabs.group-rows .tab-group>button::after{content:none}
+
+/* Figures: left tree navigation, modelled on the Documentation navbar (2026-12-02). */
+.tree-body{display:flex;flex:1;min-height:0}
+.tree-main{display:flex;flex-direction:column;flex:1;min-width:0;min-height:0}
+.figure-tree{flex:0 0 288px;max-width:288px;overflow:auto;border-right:1px solid var(--line);background:var(--paper);padding:10px 8px 28px}
+.figure-tree .tree-head{position:sticky;top:0;background:var(--paper);padding:2px 4px 8px;z-index:2}
+.figure-tree input{width:100%;font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--line);background:#fff;color:inherit}
+.figure-tree summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:baseline;padding:6px;font-size:13px;font-weight:650}
+.figure-tree summary::-webkit-details-marker{display:none}
+.figure-tree summary::before{content:'\25B8';font-size:10px;color:var(--muted);margin-right:2px}
+.figure-tree details[open]>summary::before{content:'\25BE'}
+.figure-tree summary small{color:var(--muted);font-weight:400;font-size:11px}
+.figure-tree .tree-group>summary{text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;margin-top:6px;border-top:1px solid var(--line)}
+.figure-tree .tree-sub>summary{font-weight:550;font-size:12.5px;padding-left:14px}
+.figure-tree ul{list-style:none;margin:0 0 4px;padding:0 0 0 14px}
+.figure-tree .tree-sub ul{padding-left:12px}
+.figure-tree li{margin:0}
+.figure-tree a{display:block;padding:3px 6px;font-size:12.5px;line-height:1.33;text-decoration:none;border-radius:2px}
+.figure-tree a:hover{background:var(--panel);color:inherit}
+.figure-tree a[aria-current=page]{background:var(--accent);font-weight:600}
+@media(max-width:900px){.tree-body{flex-direction:column}.figure-tree{flex:0 0 auto;max-width:none;max-height:42vh;border-right:0;border-bottom:1px solid var(--line)}}

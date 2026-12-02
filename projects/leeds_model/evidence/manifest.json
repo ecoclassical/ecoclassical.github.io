@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "783cd90613f028f07a4f4367b39870c750d769c2",
+  "commit": "dd8275e84f90a457009977466e4a067dc2eccfe3",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -10,13 +10,13 @@
     },
     "style.css": {
       "source": "web/evidence/style.css",
-      "sha256": "877acd7bef0e13495f880f1ff4a38cc50b1b930389101fa0184441b3ddc4437d",
-      "bytes": 6633
+      "sha256": "81e4feaae5c549a77ff80089518ad20a6db9b26e51efa919d0c53692fd57c242",
+      "bytes": 8472
     },
     "main.mjs": {
       "source": "web/evidence/main.mjs",
-      "sha256": "cdc22b21bd87edf1e2af6e0ae2dac7f70f38e90d9d0f652e4505111c9abece29",
-      "bytes": 9102
+      "sha256": "847a8cf50a1da19793f7ad240a57dd8c39238be35d70d5917c3e38b23d662de2",
+      "bytes": 11133
     },
     "sections.json": {
       "source": "web/evidence/sections.json",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "e912bfa563dd58df75af1749948f6fad0a0720b36748ae056748267f475e0580",
-      "bytes": 20359
+      "sha256": "30bc33f106026ef35c995d8e292549fd47cbf410f94e36dcbfa8e17e3e48bf97",
+      "bytes": 24907
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -202,6 +202,11 @@
       "source": "output/html/reports/2026-10-01-closure-dynamics.html",
       "sha256": "49810ab9b65e7eb4517895737d6a3bd086cc441657952d79e0f2cef255550966",
       "bytes": 7102553
+    },
+    "evidence/output/html/site/discussion-2026-12.html": {
+      "source": "output/html/site/discussion-2026-12.html",
+      "sha256": "25e73ff8afe8906b7f0d079fe7f9fd64adc5ef8269341edb7ae34907ad005f6d",
+      "bytes": 3425545
     },
     "evidence/output/html/site/discussion.html": {
       "source": "output/html/site/discussion.html",
@@ -926,7 +931,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "11ddc7af5fa866b5b805332eae60de51f5d936fe892b1b30396cb57c9a8b0c69",
+    "web/evidence/pages.json": "1be93ce4fcaa64f692742b6650de180d00e27992f7ab3cced29829614ff72a1a",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -937,6 +942,7 @@
     "qmd/site/calibration-section-draft.qmd": "394f3199275395a62b46df500d7e941ccfa7fb07b5ff16ae1d80868db07ad4c8",
     "qmd/site/closure-descriptions.qmd": "e277d0f9e5a6f3ed9f42fb66e085cf09917c12007db1981117273cc5dc591758",
     "qmd/site/cross-border-anova.qmd": "a25395114e6960dfb5800b6f7d74d6a8dfb1522d9327395280217220a1fadfbd",
+    "qmd/site/discussion-2026-12.qmd": "c8502473ced33f017fc00de100a546fadef73d847460850d7527baa74b7da356",
     "qmd/site/discussion.qmd": "691619339a4e86b22c474ab68fb791f3397c1515b544c0d9cd6d150d18c20f3c",
     "qmd/site/findings.qmd": "b111c9896d338a377fb3470c3b4092ac21d9ebf2352a1dce15f812f7131a4742",
     "qmd/site/highfinance-cross-border.qmd": "2d38ebffe411b627f509c8728f1c05ae46bccd240c6373c65a9eafff6b74b586",
@@ -952,7 +958,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "e912bfa563dd58df75af1749948f6fad0a0720b36748ae056748267f475e0580",
+    "web/evidence/section-tabs.json": "30bc33f106026ef35c995d8e292549fd47cbf410f94e36dcbfa8e17e3e48bf97",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -1020,6 +1026,7 @@
     "pages/scenario-grid.html",
     "pages/financial.html",
     "pages/dynamics.html",
+    "pages/discussion-2026-12.html",
     "pages/discussion.html",
     "pages/submitted-discussion.html",
     "pages/version-comparison.html",
@@ -1057,8 +1064,8 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "a4e1a57f72e647a9cef27a3e86ebfb70df3eb7aa4a8910613aad5a100c3e24bc",
-    "coverage.json": "8f99f40adf3a5f3d1ddbb528b9a51e093de954c256feb8b61d2b7d8f640649e6",
+    "pages.json": "0902b8825c3f5a6cc2ca3e1a5842ad840ac7539a2df6dceec63717bdab6348d8",
+    "coverage.json": "501ff36ffcd8c24d0ee9dc06962e84abc037f70847cc4accf1b04108b0889733",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -1093,6 +1100,7 @@
     "pages/scenario-grid.html": "cc716ab9bcdb12ef7558be3b0809e73210cf372413806510a02d3ca6f606fdf8",
     "pages/financial.html": "289868fba68936acc1599fd99a8d3aa2747cb6aae70eb9c43c5cb4350fb8b57d",
     "pages/dynamics.html": "d273950adb786e38b31807efbe6bfc63b4dc3f4c9236b0410a9afa31a0d1fd9d",
+    "pages/discussion-2026-12.html": "d3f029176bbc932f5e5f6366b06e5ddf6d4057c864a30311b8682ba66c5d3389",
     "pages/discussion.html": "1bfcb0e8cccbcee77faf4d0e1e6ba2b2e479adf914e408b51e7c189c511d4c67",
     "pages/submitted-discussion.html": "6daba5c6a5e07c10df6ec53db50fe0de530bae3d21aa6af917656dda25142658",
     "pages/version-comparison.html": "15f81146e6ce246d9e1a48579b8d08df92d315188dbfa04e68df57c22cf71efd",
