@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "6ee247a21dd81ae6f1918f15a218f76e1f13c670",
+  "commit": "66266d308ed952cc3f2d18e50c076c187b023edb",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -280,12 +280,12 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "bf0cd0888ca40cd65b9b8432b1dbf37ff2be6ca22b365985eadd76fa6cc4319f",
-      "bytes": 20552248
+      "sha256": "a5e4cbc1092e27a14eea5b7fc6b73fcd67fd59d3d4597f415ba6a54cdd92a0f3",
+      "bytes": 20571512
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
-      "sha256": "6acd65004bec0c2a3c8ab890ebb8c1ead8769217ad32abfdb8724f67eb5c4ea0",
+      "sha256": "42dee4ccfe3d58477e99ecf775fdff6644a8be8138ec080fa0b4ec74d65887fa",
       "bytes": 3021170
     },
     "evidence/output/html/site/paper-tables.html": {
@@ -330,8 +330,8 @@
     },
     "evidence/output/html/reports/2026-12-02-leverage-size-direction.html": {
       "source": "output/html/reports/2026-12-02-leverage-size-direction.html",
-      "sha256": "c81912030e2e7800efba2f6a5815d3d1d6f76719a4580030248f39d0b4522c55",
-      "bytes": 5582701
+      "sha256": "52ce12f4e244e23fca46fa3f0cb954c4133b9c3fa74942f13ae35703dbc02895",
+      "bytes": 5615025
     },
     "evidence/output/html/tables/reserve_floor_grid.html": {
       "source": "output/html/tables/reserve_floor_grid.html",
@@ -828,7 +828,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "0e840e2a1a2cd7c7bba86c35f958ad4a6d10de2ffa47db48c3151104e814ad8d",
+    "coverage.json": "efa9e688fb4430946cebec068b92bfbef156ab1a86bf5f88ebfad7f408b6b597",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
