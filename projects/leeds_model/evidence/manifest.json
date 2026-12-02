@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "4cb4894e20d8c3780d026508e3560ce96b5dacd3",
+  "commit": "a796f47f65579688b2d7f577fbdd0c04c5d8abf0",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "926ac5f78a1ae37c20ab8162fdc6e6b2f67711dd74cc148fde155c7cafae94f3",
-      "bytes": 15538
+      "sha256": "b8c1d65b9eae6448bb794e17ebba017f8ccaef9e63fef7de062606e4c899d1bd",
+      "bytes": 16069
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -265,8 +265,8 @@
     },
     "evidence/output/html/site/documentation-public.html": {
       "source": "output/html/site/documentation-public.html",
-      "sha256": "5e2f1a31cba3b288f4c261ff245b1d70201982c01fc2538b54681b8e49c01a3c",
-      "bytes": 25574
+      "sha256": "f4819472ed774aa13ac69b874f2e265229f204e942c7948931861d1c7f9639f7",
+      "bytes": 36735
     },
     "evidence/output/html/reports/2026-10-03-evidence-synthesis.html": {
       "source": "output/html/reports/2026-10-03-evidence-synthesis.html",
@@ -280,8 +280,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "aade2addfe4b1b88d523079db580d3cc4c83d185c6cc9f7244bc41a679df616d",
-      "bytes": 28744723
+      "sha256": "15efaf8070c25b3619f99b6988b1149305c2b8bed29946f8c1e968811718fedb",
+      "bytes": 30233613
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -337,6 +337,31 @@
       "source": "output/html/tables/reserve_floor_grid.html",
       "sha256": "ecd767eeab77f00a1fa2eb6b4b4cea0212a178841008c62aea6e698f0daee6ec",
       "bytes": 167245
+    },
+    "evidence/output/html/reports/2026-12-02-regimes-current-prices-vs-volume.html": {
+      "source": "output/html/reports/2026-12-02-regimes-current-prices-vs-volume.html",
+      "sha256": "f076ff5df34e745a7dda516d562b31a9ca9c8d7941164c4165a0fcfb31fa6f47",
+      "bytes": 2572865
+    },
+    "evidence/output/html/reports/2026-12-02-stress-vs-finance-off-regimes.html": {
+      "source": "output/html/reports/2026-12-02-stress-vs-finance-off-regimes.html",
+      "sha256": "419af93ced18e240962d7eeecb044ef27718dcfb472f49e7d5943a749b7b6296",
+      "bytes": 4112123
+    },
+    "evidence/output/html/reports/2026-12-02-reserve-floor-experiments.html": {
+      "source": "output/html/reports/2026-12-02-reserve-floor-experiments.html",
+      "sha256": "401ef4b82f4e6fe7a72b2e3cad58f375af1efa8a27d93f2868aec22c0a387884",
+      "bytes": 2342322
+    },
+    "evidence/output/html/reports/2026-12-02-north-incentive-to-cooperate.html": {
+      "source": "output/html/reports/2026-12-02-north-incentive-to-cooperate.html",
+      "sha256": "031c8abc70000aa6c1eb9787bcd2d4e7ba7bb07aec2372672df8947b6c7f80c7",
+      "bytes": 2313811
+    },
+    "evidence/output/html/reports/2026-12-02-sraffa-pivetti-closure-premium-shaikh.html": {
+      "source": "output/html/reports/2026-12-02-sraffa-pivetti-closure-premium-shaikh.html",
+      "sha256": "3416f418dda6dc383b9fb8bb0a905cf7940dc52c9f08a485b3bb6bd3c4e44c1c",
+      "bytes": 2397530
     },
     "evidence/output/html/reports/2026-09-29-revised-real-scale-leave-one-out.html": {
       "source": "output/html/reports/2026-09-29-revised-real-scale-leave-one-out.html",
@@ -402,6 +427,11 @@
       "source": "output/html/reports/2026-09-09-dynamical-form.html",
       "sha256": "52833d9b7925d25c78e4d9496e34f6bbdf626b1e71c48c9aecf9b98d801c19d5",
       "bytes": 2017547
+    },
+    "evidence/output/html/reports/2026-10-09-financial-constraints-closure-setup-grid.html": {
+      "source": "output/html/reports/2026-10-09-financial-constraints-closure-setup-grid.html",
+      "sha256": "72c56a86b415feab5f7b89ee21e2fdfed93e905f6880f54235310b721b0d8d7a",
+      "bytes": 2011270
     },
     "evidence/output/html/reports/2026-10-03-openflex-alternative-closure.html": {
       "source": "output/html/reports/2026-10-03-openflex-alternative-closure.html",
@@ -488,6 +518,31 @@
       "sha256": "126b61f2faf9d2499fbd0a2db6c3049e3133aecaccc9d96a7207ba9a48dc1e94",
       "bytes": 14764739
     },
+    "evidence/output/html/reports/2026-12-02-positioning-literature-skim.html": {
+      "source": "output/html/reports/2026-12-02-positioning-literature-skim.html",
+      "sha256": "403e31d296931634dc51f2b58d524c5fba8056dddaab91e3acbf75b245284e3c",
+      "bytes": 2305528
+    },
+    "evidence/output/html/reports/2026-12-01-fiscal-rules-literature-skim.html": {
+      "source": "output/html/reports/2026-12-01-fiscal-rules-literature-skim.html",
+      "sha256": "b294af91fdebca2542304840611945ea4220368e9f1b55f520bd81b1e3f0f945",
+      "bytes": 2411818
+    },
+    "evidence/output/html/reports/2026-11-23-eue-literature-skim.html": {
+      "source": "output/html/reports/2026-11-23-eue-literature-skim.html",
+      "sha256": "2e7314313b840742d37649a83c899d5bd7b45c0bb47b971fb3edbaee129ccc42",
+      "bytes": 2305858
+    },
+    "evidence/output/html/reports/2026-11-23-eue-literature-review.html": {
+      "source": "output/html/reports/2026-11-23-eue-literature-review.html",
+      "sha256": "f79c23864d5fbc4eb687b5910d3a563c1eb9600c478561d86bd1933dce9a0d9e",
+      "bytes": 2359596
+    },
+    "evidence/output/html/reports/2026-10-10-firm-finance-in-ecological-sfc-literature.html": {
+      "source": "output/html/reports/2026-10-10-firm-finance-in-ecological-sfc-literature.html",
+      "sha256": "57c4bd9548ce23da26b83f3e562c6606947aed12466769725028e171c060f1d1",
+      "bytes": 1939146
+    },
     "evidence/output/html/reports/2026-09-30-equation-changes-submitted-to-revised.html": {
       "source": "output/html/reports/2026-09-30-equation-changes-submitted-to-revised.html",
       "sha256": "4fe2c123869403fa60302865997f6521de792f9487b4950b2413a80c18c35596",
@@ -532,6 +587,46 @@
       "source": "output/html/reports/arms/view-arms.html",
       "sha256": "037a8a5b23be7fbd9911df939dcf0a38101612a3eba633c6638d0cfd72400ac7",
       "bytes": 19209312
+    },
+    "evidence/output/html/reports/2026-10-26-gross-net-investment-and-replacement-demand.html": {
+      "source": "output/html/reports/2026-10-26-gross-net-investment-and-replacement-demand.html",
+      "sha256": "2679548b3be6fa3e3dd7bd23acb9e24da48cbff5bfe76af78841718c2dd04b06",
+      "bytes": 1979556
+    },
+    "evidence/output/html/reports/2026-10-15-balance-sheet-and-tfm-review.html": {
+      "source": "output/html/reports/2026-10-15-balance-sheet-and-tfm-review.html",
+      "sha256": "a2f199670ef7db47a73092d0930117acdcdc55120b9e4c63eb1a54bedf06343a",
+      "bytes": 2002777
+    },
+    "evidence/output/html/reports/2026-10-14-premium-labour-force-and-audit-fixes.html": {
+      "source": "output/html/reports/2026-10-14-premium-labour-force-and-audit-fixes.html",
+      "sha256": "95a51088ead2dcdcabcf3830e160b76feb6b49c5799bdf4749f7d83ee8e7be75",
+      "bytes": 2014877
+    },
+    "evidence/output/html/reports/2026-10-11-highfinance-stress-arm.html": {
+      "source": "output/html/reports/2026-10-11-highfinance-stress-arm.html",
+      "sha256": "3df0df335fd84cea0c39f4bb06db5011fb415e4a034593faef61f9eeb35b9a12",
+      "bytes": 1923843
+    },
+    "evidence/output/html/reports/2026-10-10-financial-structure-capital-stock-and-finance-feedbacks.html": {
+      "source": "output/html/reports/2026-10-10-financial-structure-capital-stock-and-finance-feedbacks.html",
+      "sha256": "f65e2c31a668b5427cd07a6e9b350fb72fb68d0864ff427acb0639afcce6eb67",
+      "bytes": 1927183
+    },
+    "evidence/output/html/reports/2026-10-10-credit-rationing-and-calibrated-finance.html": {
+      "source": "output/html/reports/2026-10-10-credit-rationing-and-calibrated-finance.html",
+      "sha256": "304c9cbf4fd873761af64cb600e1056512550bb75d43a8e1281248c11995c638",
+      "bytes": 1946863
+    },
+    "evidence/output/html/reports/2026-10-09-anova-scenario-setup-closure-and-investment-finance.html": {
+      "source": "output/html/reports/2026-10-09-anova-scenario-setup-closure-and-investment-finance.html",
+      "sha256": "176470c00eb4f81cc70657e3ed38ae07ece4f6bf197423f9e6b2f6b9f3dcc506",
+      "bytes": 2025813
+    },
+    "evidence/output/html/reports/2026-10-09-financial-constraints-arm-revised-finance.html": {
+      "source": "output/html/reports/2026-10-09-financial-constraints-arm-revised-finance.html",
+      "sha256": "c02e2b37643e7ae2ff4a9fd066972d32696f12d629135c8863b9b9d52454b87d",
+      "bytes": 2018238
     },
     "evidence/output/html/reports/2026-09-28-shp-vs-profit-share-revised.html": {
       "source": "output/html/reports/2026-09-28-shp-vs-profit-share-revised.html",
@@ -598,6 +693,56 @@
       "sha256": "2fc3bd763d31350c17f9b4251552b69efc4ac03fe1a08b8e7275eb14038c9e01",
       "bytes": 4884413
     },
+    "evidence/output/html/reports/2026-12-02-session-recap.html": {
+      "source": "output/html/reports/2026-12-02-session-recap.html",
+      "sha256": "51439f5fafd20feb6efa33755d70c2bedf21a3c7edf133451ef1bb3a3da7521d",
+      "bytes": 2309579
+    },
+    "evidence/output/html/reports/2026-12-01-closing-review.html": {
+      "source": "output/html/reports/2026-12-01-closing-review.html",
+      "sha256": "554ce8a4141ec37d1387333c5bb9d9caf561d440e97b9b5546d7bf2d385e5d43",
+      "bytes": 2313562
+    },
+    "evidence/output/html/reports/2026-11-30-coauthor-revision-priorities.html": {
+      "source": "output/html/reports/2026-11-30-coauthor-revision-priorities.html",
+      "sha256": "166eb2507e0080ee4b1a07498ebdd4c8b28e68ab522b625f3b65c70a20722bc8",
+      "bytes": 2739552
+    },
+    "evidence/output/html/reports/2026-11-10-revision-status-and-team-record.html": {
+      "source": "output/html/reports/2026-11-10-revision-status-and-team-record.html",
+      "sha256": "7ee8683928a930757bce88e03a785a8ffb10c7b17a9c55e777477c5396994a7c",
+      "bytes": 2318909
+    },
+    "evidence/output/html/reports/2026-10-29-limits-and-next-steps-removed-from-conclusions.html": {
+      "source": "output/html/reports/2026-10-29-limits-and-next-steps-removed-from-conclusions.html",
+      "sha256": "bd3e14cf7d2877fa4698bb856db3fd95c30602f8df63d1cc22d4a0dde457e000",
+      "bytes": 1998218
+    },
+    "evidence/output/html/reports/2026-10-21-manuscript-review.html": {
+      "source": "output/html/reports/2026-10-21-manuscript-review.html",
+      "sha256": "d68b595bb0a4f37cbbe6d935f0ca26fdbb27e9a64f9ab9f35d39aed44bc30c47",
+      "bytes": 1919650
+    },
+    "evidence/output/html/reports/2026-10-14-leeds-open-decisions.html": {
+      "source": "output/html/reports/2026-10-14-leeds-open-decisions.html",
+      "sha256": "f5554e47447ce7ba814a54b76ade4c3c3320935cccbd6a60c92b186dc3f64f75",
+      "bytes": 1917051
+    },
+    "evidence/output/html/reports/2026-10-13-baseline-cycle-gamma-test.html": {
+      "source": "output/html/reports/2026-10-13-baseline-cycle-gamma-test.html",
+      "sha256": "7a1d3abdf28910ce73db736a9ce2e409e68d82b5b3bfa717b5a041c6016864bf",
+      "bytes": 2257555
+    },
+    "evidence/output/html/reports/2026-10-13-negative-magnitudes-audit.html": {
+      "source": "output/html/reports/2026-10-13-negative-magnitudes-audit.html",
+      "sha256": "0974f3f7c855bd771181ff8a930c542a3ddf6f2a2fc4e1c2a6073dfd63c8350d",
+      "bytes": 2023754
+    },
+    "evidence/output/html/reports/2026-10-09-financial-structure-decision.html": {
+      "source": "output/html/reports/2026-10-09-financial-structure-decision.html",
+      "sha256": "71afe49fd831a70c18a430d178889a11db0b4147cf569c2f65b4746c377db8f9",
+      "bytes": 1980743
+    },
     "evidence/output/html/reports/2026-09-26-n-region-trade-generalisation.html": {
       "source": "output/html/reports/2026-09-26-n-region-trade-generalisation.html",
       "sha256": "b1cab5817d0f0a3e31beb3160e8abfb688e72916ef8e9e77bb7ba83989484b01",
@@ -643,6 +788,61 @@
       "sha256": "a62739433cc352ec293896e5c457aca39aa503aba0112850ee31ab4c51c9503f",
       "bytes": 4938944
     },
+    "evidence/output/html/reports/scenarios/2026-11-26-paper-and-scenario-evidence.html": {
+      "source": "output/html/reports/scenarios/2026-11-26-paper-and-scenario-evidence.html",
+      "sha256": "2ba123c0e32bbefbadabee701974cf549b3155377a8d9f6498f9d74cc108ef43",
+      "bytes": 2298331
+    },
+    "evidence/output/html/reports/2026-11-26-figures-review-and-findings.html": {
+      "source": "output/html/reports/2026-11-26-figures-review-and-findings.html",
+      "sha256": "2977a0b8570ef5bc814d970871b27c1f2f35cdd6e1cdb21e04a1a48cfee8ea2c",
+      "bytes": 2433042
+    },
+    "evidence/output/html/reports/scenarios/2026-11-23-eu-row-setup-dropped.html": {
+      "source": "output/html/reports/scenarios/2026-11-23-eu-row-setup-dropped.html",
+      "sha256": "9155460fbd547eda7ad16953eb1534fc5845cdc74e313096fb8ffac48852daf9",
+      "bytes": 2300010
+    },
+    "evidence/output/html/reports/scenarios/2026-11-21-who-intervenes-who-adjusts.html": {
+      "source": "output/html/reports/scenarios/2026-11-21-who-intervenes-who-adjusts.html",
+      "sha256": "d532c165e078ecca54a4d522ddff86ceaca86f74739bb6084d6eda159e694444",
+      "bytes": 2675028
+    },
+    "evidence/output/html/reports/scenarios/2026-11-21-analytical-review-180-runs.html": {
+      "source": "output/html/reports/scenarios/2026-11-21-analytical-review-180-runs.html",
+      "sha256": "f4f7244afbc90947c19e107906332507ed9e69245d4d45e043193fe614e2165f",
+      "bytes": 2714953
+    },
+    "evidence/output/html/reports/scenarios/2026-11-21-review-ten-findings-180-runs.html": {
+      "source": "output/html/reports/scenarios/2026-11-21-review-ten-findings-180-runs.html",
+      "sha256": "ee07c206b3bd921453d5b0cefbdc7448e0f66e127ef70cfa298652fad0e75233",
+      "bytes": 2330812
+    },
+    "evidence/output/html/reports/scenarios/2026-11-20-new-research-design-who-adjusts.html": {
+      "source": "output/html/reports/scenarios/2026-11-20-new-research-design-who-adjusts.html",
+      "sha256": "5a5c28534189bcec52cbdc1a2b0792a2449e40b10a83f38a6d02b028d05c191b",
+      "bytes": 2416452
+    },
+    "evidence/output/html/reports/scenarios/2026-11-20-results-who-bears-the-adjustment.html": {
+      "source": "output/html/reports/scenarios/2026-11-20-results-who-bears-the-adjustment.html",
+      "sha256": "0e86d19a0c4c29c992506b69c3830d0593357f704f71f87374b2532769255aef",
+      "bytes": 2564159
+    },
+    "evidence/output/html/reports/closures/2026-10-22-openfixg-fiscal-stance-by-setup-and-regime.html": {
+      "source": "output/html/reports/closures/2026-10-22-openfixg-fiscal-stance-by-setup-and-regime.html",
+      "sha256": "e3ae8e73bf0b6dbf489f6061a3923b3840e701f4637b27254f48d371a654c79e",
+      "bytes": 1931035
+    },
+    "evidence/output/html/reports/2026-10-14-clusters-versus-regimes.html": {
+      "source": "output/html/reports/2026-10-14-clusters-versus-regimes.html",
+      "sha256": "337250ece9de8e35178534654c25e449ef2911d6ec510cc416c54d545706714a",
+      "bytes": 2158432
+    },
+    "evidence/output/html/reports/2026-10-12-scenario-15-eu-recycling-capital-programme.html": {
+      "source": "output/html/reports/2026-10-12-scenario-15-eu-recycling-capital-programme.html",
+      "sha256": "98a769e5a3a3be879d1692ca9e7db9bdbad1cbce3b69897dc88ff798bfb9b4c3",
+      "bytes": 1938660
+    },
     "evidence/output/html/reports/2026-10-03-cross-border-transmission-regimes.html": {
       "source": "output/html/reports/2026-10-03-cross-border-transmission-regimes.html",
       "sha256": "6fcbe51e2fb689bccf32501afd135766056daeff39fd698f59e074694f3a4d34",
@@ -663,10 +863,35 @@
       "sha256": "c70245bafc19f5c848c3e30eaf9d79792db4ad661f7b251f98f33f6c0eb03a6e",
       "bytes": 1937186
     },
+    "evidence/output/html/reports/2026-10-14-clusters-versus-regimes.pdf": {
+      "source": "output/pdf/reports/2026-10-14-clusters-versus-regimes.pdf",
+      "sha256": "b3ce400cdb47528e619bb38d97979dae95dd4dc652ec70de06da027c5cac1216",
+      "bytes": 342161
+    },
     "evidence/output/html/reports/2026-09-11-consistent-price-block-design.pdf": {
       "source": "output/pdf/reports/2026-09-11-consistent-price-block-design.pdf",
       "sha256": "7a1c9a7ddad1a87a49c3e53ff4119ec58a05d81243053e949da4c3955b743970",
       "bytes": 278676
+    },
+    "evidence/output/2026-10-13-negative-magnitudes-audit.pdf": {
+      "source": "output/pdf/reports/2026-10-13-negative-magnitudes-audit.pdf",
+      "sha256": "0f97cd47dbdc1d1747649633ea7d467bfdf05152e3c238760b233114d44b2588",
+      "bytes": 137942
+    },
+    "evidence/output/html/reports/2026-10-13-baseline-cycle-gamma-test.pdf": {
+      "source": "output/pdf/reports/2026-10-13-baseline-cycle-gamma-test.pdf",
+      "sha256": "1a312c9eb47942f8162fb053242300a2618ae0a2c86f8674c17e53080591c3ef",
+      "bytes": 165321
+    },
+    "evidence/output/html/tables/revision_review.html": {
+      "source": "output/html/tables/revision_review.html",
+      "sha256": "4d3d7100a42fcac6d165e6b300ab3c86dc56d5ed2f709aa11a429a60e36a009a",
+      "bytes": 1308502
+    },
+    "evidence/output/2026-10-14-premium-labour-force-and-audit-fixes.pdf": {
+      "source": "output/pdf/reports/2026-10-14-premium-labour-force-and-audit-fixes.pdf",
+      "sha256": "00ed9ca48ed18a53269f55055fcae2d2f7d998167f8a475cb8a348d86180b7d1",
+      "bytes": 336096
     },
     "evidence/output/html/reports/2026-09-29-equation-audit.pdf": {
       "source": "output/pdf/reports/2026-09-29-equation-audit.pdf",
@@ -701,7 +926,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "5b70c01381895316baa1cf59ff63afae4e3ac2ea86ffe7894899bb015a8c2417",
+    "web/evidence/pages.json": "11ddc7af5fa866b5b805332eae60de51f5d936fe892b1b30396cb57c9a8b0c69",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -727,14 +952,14 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "926ac5f78a1ae37c20ab8162fdc6e6b2f67711dd74cc148fde155c7cafae94f3",
+    "web/evidence/section-tabs.json": "b8c1d65b9eae6448bb794e17ebba017f8ccaef9e63fef7de062606e4c899d1bd",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "cb689204d3532978292f6a876cce1f6e72b3ec41e461206f04db8687e0da91b3",
+    "tools/site/generate_paper_pages.R": "80b25080f7acafa4fc12933f643a8e4b391836ef181aceca2969aa0136d8709f",
     "tools/site/generate_appendix_pages.py": "79f292fe81fae58ee19da4bad3629e68af73ee129df1c423eb173431ba0c95b6",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -746,9 +971,9 @@
     "R/scenarios/tree_split_drivers.R": "a9e1fe35eaf5ba26a5b07b7a38fc42a50a78686a9e49e77d395bb851382ecea5",
     "output/calibration/transmission_structure_20261002_xi/tree_splits.json": "8fd0c9e3407556dce99491653b31b280cacf35f6b5a31225cf76e6e6e747836f",
     "R/scenarios/setup_views.R": "aef6f3667bce9e346fa5e6c86dfbce0f0c77ff97b0656dc7966251f4d234783b",
-    "tools/site/audit_report_inventory.py": "a0a45ed926c721e119b4523eabb7f9909d31cf80462da11257f7cb406010227a",
+    "tools/site/audit_report_inventory.py": "336c906f395143bdd213b2b0355eb59c2f4c775e1f96c8761a339ce130a4a07f",
     "tools/site/documentation-viewer.html": "35a87dcf2e80e74741b282cf0063fa69f0837d61aa056cb7a3cc691cb359f4c3",
-    "output/calibration/report_inventory_20261003.json": "07f3abc314e5455d937688c9954c160df5f8dbae126c8b1eef27b61ef228636c",
+    "output/calibration/report_inventory_20261003.json": "0c5217e1e9ef9dc86d841e7443d3db3c65dc4b8f75059aa2969a269cf3e48520",
     "qmd/reports/2026-10-05-scenario-classification-closure-and-setup.qmd": "a4a837ac8262bc1d87eba32cda546387806dba2facb3ed943a4b0e447fa832bf",
     "qmd/reports/2026-10-07-transmission-families-setups-and-hierarchies.qmd": "8387f2f3864e65634c1d21313d3f2e4ba9a9c2a68f50ecc189ac4d0bb39618e6",
     "qmd/reports/2026-10-03-evidence-synthesis.qmd": "7d08b808d1aee3ad823a016d35f94dba2393d744c31c24ffc233ef06d8a6a074",
@@ -823,12 +1048,17 @@
     "pages/findings.html",
     "pages/anova-20261002.html",
     "pages/leverage-size-direction.html",
-    "pages/reserve-floor-grid.html"
+    "pages/reserve-floor-grid.html",
+    "pages/va-basis-regimes.html",
+    "pages/finance-off-regimes.html",
+    "pages/reserve-floor-report.html",
+    "pages/north-cooperation.html",
+    "pages/price-closure-premium.html"
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "4f2f7c8bb0475278e51314a2f0e220996f33bd872f27ddddd84a81513f774f42",
+    "pages.json": "a4e1a57f72e647a9cef27a3e86ebfb70df3eb7aa4a8910613aad5a100c3e24bc",
+    "coverage.json": "b67621b7c73065157f47357f29cc8ad739b8da537b4242f9434475ca6bc56497",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -891,6 +1121,11 @@
     "pages/findings.html": "0f1c6d5392d7071e232cf998b4cfee20ea204339a94d551a8c687a2c3a66097f",
     "pages/anova-20261002.html": "e39d8b7304046c1723a6570fc69661af6582006608726d1e6132ff964cdd1a1a",
     "pages/leverage-size-direction.html": "fbddb9d9a6daabfefa52a20f8441453ae2ac4a1c8a62da4582e355da0b747974",
-    "pages/reserve-floor-grid.html": "226174f6ab024134ea6f85d448c5a10fa0326adb2dd61e77e6cbde6d8db39640"
+    "pages/reserve-floor-grid.html": "226174f6ab024134ea6f85d448c5a10fa0326adb2dd61e77e6cbde6d8db39640",
+    "pages/va-basis-regimes.html": "f49cd24e09af8eb4654f637d473c83db2fbe3893fe8a8c0da4dd863d301db686",
+    "pages/finance-off-regimes.html": "c56ec8c41f8c9a98576e41a472466aaca278973d2d76eeca83214ed5e740b44b",
+    "pages/reserve-floor-report.html": "4f1c184b6687b69a1d1a70d28d80868e3716b870c8337f030b2c1338167dc57e",
+    "pages/north-cooperation.html": "a57e6d60d366f0665fc6b043d95cf1f1bc756d05d4b9408de0a1628da3958ee7",
+    "pages/price-closure-premium.html": "da1ce9960d2cb2eaa35e61cc8691f7852f2286b26783192962893da9f3cca771"
   }
 }

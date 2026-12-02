@@ -146,6 +146,26 @@
           {
             "label": "Reserve floor",
             "page": "reserve-floor-grid"
+          },
+          {
+            "label": "Price vs volume",
+            "page": "va-basis-regimes"
+          },
+          {
+            "label": "Finance on/off",
+            "page": "finance-off-regimes"
+          },
+          {
+            "label": "Reserve floor report",
+            "page": "reserve-floor-report"
+          },
+          {
+            "label": "Cooperation",
+            "page": "north-cooperation"
+          },
+          {
+            "label": "Price closure",
+            "page": "price-closure-premium"
           }
         ]
       },

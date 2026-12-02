@@ -565,5 +565,50 @@
     "description": "Where a floor on the non-issuer's reserves binds, the three responses (spending cut, rate ratchet, devaluation) and the 46-run grid with its status (running, 2026-12-02).",
     "artifact": "evidence/output/html/tables/reserve_floor_grid.html",
     "href": "pages/reserve-floor-grid.html"
+  },
+  {
+    "id": "va-basis-regimes",
+    "section": "Analysis",
+    "title": "Current prices or volume \u2014 the regimes on two bases",
+    "source": "output/html/reports/2026-12-02-regimes-current-prices-vs-volume.html",
+    "description": "What each value-added basis measures with prices of production and a fixed money wage, and why 27 of the 48 runs change regime between them (2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-regimes-current-prices-vs-volume.html",
+    "href": "pages/va-basis-regimes.html"
+  },
+  {
+    "id": "finance-off-regimes",
+    "section": "Analysis",
+    "title": "Stressed finance against finance switched off",
+    "source": "output/html/reports/2026-12-02-stress-vs-finance-off-regimes.html",
+    "description": "Why the finance-off arm puts five of the twelve interventions in dual contraction: a fall in Northern prices, lifted by the margin-driven investment cycle and the premium (2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-stress-vs-finance-off-regimes.html",
+    "href": "pages/finance-off-regimes.html"
+  },
+  {
+    "id": "reserve-floor-report",
+    "section": "Analysis",
+    "title": "Reserve floor and financial stress \u2014 the experiments",
+    "source": "output/html/reports/2026-12-02-reserve-floor-experiments.html",
+    "description": "What each of Godley and Lavoie's three responses to a reserve floor costs over 46 runs; why the devaluation runs are excluded (2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-reserve-floor-experiments.html",
+    "href": "pages/reserve-floor-report.html"
+  },
+  {
+    "id": "north-cooperation",
+    "section": "Analysis",
+    "title": "Does the North gain from cooperating?",
+    "source": "output/html/reports/2026-12-02-north-incentive-to-cooperate.html",
+    "description": "The North's value added is higher when the surplus region adjusts in 12 of 12 interventions; the deficit region's output-gap rule cushions it until its reserves run out (2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-north-incentive-to-cooperate.html",
+    "href": "pages/north-cooperation.html"
+  },
+  {
+    "id": "price-closure-premium",
+    "section": "Analysis",
+    "title": "The Sraffa\u2013Pivetti price closure and the South's premium",
+    "source": "output/html/reports/2026-12-02-sraffa-pivetti-closure-premium-shaikh.html",
+    "description": "How the closure fixes distribution, why a cheaper Northern technique and the South's premium move prices in opposite directions, and who pays the premium (2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-sraffa-pivetti-closure-premium-shaikh.html",
+    "href": "pages/price-closure-premium.html"
   }
 ]
