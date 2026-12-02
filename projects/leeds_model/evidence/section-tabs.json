@@ -94,133 +94,137 @@
         "label": "New: who intervenes × who adjusts (180 runs)",
         "tabs": [
           {
-            "label": "Main Findings",
-            "page": "main-findings"
+            "label": "Design and adjustment",
+            "children": [
+              {
+                "label": "Design",
+                "page": "analysis-adjustment",
+                "native": "design"
+              },
+              {
+                "label": "Who adjusts",
+                "page": "analysis-adjustment",
+                "native": "adjustment"
+              },
+              {
+                "label": "Decomposition",
+                "page": "analysis-adjustment",
+                "native": "decomposition"
+              }
+            ]
           },
           {
-            "label": "ANOVA",
-            "page": "analysis-adjustment",
-            "native": "anova"
+            "label": "Results, 180 runs",
+            "children": [
+              {
+                "label": "Main findings",
+                "page": "main-findings"
+              },
+              {
+                "label": "Regimes",
+                "page": "scenario-regimes-180"
+              },
+              {
+                "label": "Results",
+                "page": "scenario-results-180"
+              },
+              {
+                "label": "Highlights by axis",
+                "page": "scenario-highlights-180"
+              }
+            ]
           },
           {
-            "label": "Regimes",
-            "page": "scenario-regimes-180"
-          },
-          {
-            "label": "Results",
-            "page": "scenario-results-180"
-          },
-          {
-            "label": "Highlights by axis",
-            "page": "scenario-highlights-180"
-          },
-          {
-            "label": "Dendrograms",
-            "page": "analysis-adjustment",
-            "native": "hierarchy"
-          },
-          {
-            "label": "Silhouette",
-            "page": "analysis-adjustment",
-            "native": "silhouette"
-          },
-          {
-            "label": "Groups",
-            "page": "analysis-adjustment",
-            "native": "groups"
-          },
-          {
-            "label": "PCA",
-            "page": "analysis-adjustment",
-            "native": "pca"
-          },
-          {
-            "label": "Who adjusts",
-            "page": "analysis-adjustment",
-            "native": "adjustment"
-          },
-          {
-            "label": "Leverage",
-            "page": "leverage-size-direction"
-          },
-          {
-            "label": "Reserve floor",
-            "page": "reserve-floor-grid"
-          },
-          {
-            "label": "Price vs volume",
-            "page": "va-basis-regimes"
-          },
-          {
-            "label": "Finance on/off",
-            "page": "finance-off-regimes"
-          },
-          {
-            "label": "Reserve floor report",
-            "page": "reserve-floor-report"
-          },
-          {
-            "label": "Cooperation",
-            "page": "north-cooperation"
-          },
-          {
-            "label": "Price closure",
-            "page": "price-closure-premium"
+            "label": "Variance and families",
+            "children": [
+              {
+                "label": "ANOVA",
+                "page": "analysis-adjustment",
+                "native": "anova"
+              },
+              {
+                "label": "Dendrograms",
+                "page": "analysis-adjustment",
+                "native": "hierarchy"
+              },
+              {
+                "label": "Silhouette",
+                "page": "analysis-adjustment",
+                "native": "silhouette"
+              },
+              {
+                "label": "Groups",
+                "page": "analysis-adjustment",
+                "native": "groups"
+              },
+              {
+                "label": "PCA",
+                "page": "analysis-adjustment",
+                "native": "pca"
+              }
+            ]
           }
-        ]
+        ],
+        "tree": true
       },
       {
         "label": "Old: EU/RoW and North/South × 4 closures",
         "tabs": [
           {
-            "label": "Section Draft",
-            "page": "analysis-visuals",
-            "native": "section-draft"
+            "label": "Draft and highlights",
+            "children": [
+              {
+                "label": "Section draft",
+                "page": "analysis-visuals",
+                "native": "section-draft"
+              },
+              {
+                "label": "Main highlights",
+                "page": "analysis-visuals",
+                "native": "main-highlights"
+              },
+              {
+                "label": "Scenario highlights",
+                "page": "scenario-highlights"
+              },
+              {
+                "label": "Scenario results",
+                "page": "regime-table"
+              }
+            ]
           },
           {
-            "label": "Main Highlights",
-            "page": "analysis-visuals",
-            "native": "main-highlights"
+            "label": "Variance and families",
+            "children": [
+              {
+                "label": "ANOVA",
+                "page": "analysis-visuals",
+                "native": "anova"
+              },
+              {
+                "label": "Dendrograms",
+                "page": "analysis-visuals",
+                "native": "hierarchy"
+              },
+              {
+                "label": "Silhouette",
+                "page": "analysis-visuals",
+                "native": "silhouette"
+              },
+              {
+                "label": "Groups",
+                "page": "analysis-visuals",
+                "native": "groups"
+              },
+              {
+                "label": "PCA",
+                "page": "analysis-visuals",
+                "native": "pca"
+              }
+            ]
           },
           {
-            "label": "Scenario Highlights",
-            "page": "scenario-highlights"
-          },
-          {
-            "label": "Scenario Results",
-            "page": "regime-table"
-          },
-          {
-            "label": "ANOVA",
-            "page": "analysis-visuals",
-            "native": "anova"
-          },
-          {
-            "label": "Dendrograms",
-            "page": "analysis-visuals",
-            "native": "hierarchy"
-          },
-          {
-            "label": "Silhouette",
-            "page": "analysis-visuals",
-            "native": "silhouette"
-          },
-          {
-            "label": "Groups",
-            "page": "analysis-visuals",
-            "native": "groups"
-          },
-          {
-            "label": "PCA",
-            "page": "analysis-visuals",
-            "native": "pca"
-          },
-          {
-            "label": "ρ sensitivity",
-            "page": "rho-sensitivity"
-          },
-          {
-            "label": "Other Plots",
+            "label": "Other plots",
             "children": [
               {
                 "label": "Quadrants",
@@ -231,10 +235,15 @@
                 "label": "Heatmap",
                 "page": "analysis-visuals",
                 "native": "heatmap"
+              },
+              {
+                "label": "ρ sensitivity",
+                "page": "rho-sensitivity"
               }
             ]
           }
-        ]
+        ],
+        "tree": true
       }
     ]
   },
@@ -762,6 +771,10 @@
       "label": "Regimes",
       "page": "paper-tables",
       "native": "tab-regimes"
+    },
+    {
+      "label": "Reserve floor grid",
+      "page": "reserve-floor-grid"
     }
   ],
   "Documentation": [
@@ -792,6 +805,35 @@
     {
       "label": "ANOVA 2026-10-02",
       "page": "anova-20261002"
+    },
+    {
+      "label": "December reports, 2 Dec",
+      "children": [
+        {
+          "label": "Leverage, size and direction",
+          "page": "leverage-size-direction"
+        },
+        {
+          "label": "Current prices or volume",
+          "page": "va-basis-regimes"
+        },
+        {
+          "label": "Stressed finance against finance off",
+          "page": "finance-off-regimes"
+        },
+        {
+          "label": "The reserve floor and the stress setting",
+          "page": "reserve-floor-report"
+        },
+        {
+          "label": "Does the North gain from cooperating?",
+          "page": "north-cooperation"
+        },
+        {
+          "label": "The Sraffa–Pivetti closure and the premium",
+          "page": "price-closure-premium"
+        }
+      ]
     }
   ],
   "Appendices": [

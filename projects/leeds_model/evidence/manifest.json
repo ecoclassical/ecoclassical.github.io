@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "dd8275e84f90a457009977466e4a067dc2eccfe3",
+  "commit": "09e77cd0cf2d77af202a1f31540d4bb216c4d50a",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -15,8 +15,8 @@
     },
     "main.mjs": {
       "source": "web/evidence/main.mjs",
-      "sha256": "847a8cf50a1da19793f7ad240a57dd8c39238be35d70d5917c3e38b23d662de2",
-      "bytes": 11133
+      "sha256": "3cc11f28eb2d0daf8876e1a05d410cc1e656b0639d93b06a5299ab4ef035cf4c",
+      "bytes": 11314
     },
     "sections.json": {
       "source": "web/evidence/sections.json",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "30bc33f106026ef35c995d8e292549fd47cbf410f94e36dcbfa8e17e3e48bf97",
-      "bytes": 24907
+      "sha256": "9aefde9eb090972829a6d467bf9c97ecff77c3da1425e5d9f9c1eb6fb943985e",
+      "bytes": 26325
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -931,7 +931,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "1be93ce4fcaa64f692742b6650de180d00e27992f7ab3cced29829614ff72a1a",
+    "web/evidence/pages.json": "7c9700e554130b499605c4c948283d9c57b626fa496ec91936458f5ea9a051aa",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -958,7 +958,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "30bc33f106026ef35c995d8e292549fd47cbf410f94e36dcbfa8e17e3e48bf97",
+    "web/evidence/section-tabs.json": "9aefde9eb090972829a6d467bf9c97ecff77c3da1425e5d9f9c1eb6fb943985e",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -1064,8 +1064,8 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "0902b8825c3f5a6cc2ca3e1a5842ad840ac7539a2df6dceec63717bdab6348d8",
-    "coverage.json": "501ff36ffcd8c24d0ee9dc06962e84abc037f70847cc4accf1b04108b0889733",
+    "pages.json": "d1b779c3f3ca6a8fbfb279b9c0ca03cfcba762c9ba70b037a9a007053cedb570",
+    "coverage.json": "2705bdb73deca9a47957bd94d251a13508f9026b6347be154d9c9c242d771226",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
