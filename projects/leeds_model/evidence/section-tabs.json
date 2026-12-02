@@ -138,6 +138,14 @@
             "label": "Who adjusts",
             "page": "analysis-adjustment",
             "native": "adjustment"
+          },
+          {
+            "label": "Leverage",
+            "page": "leverage-size-direction"
+          },
+          {
+            "label": "Reserve floor",
+            "page": "reserve-floor-grid"
           }
         ]
       },

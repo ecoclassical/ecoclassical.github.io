@@ -547,5 +547,23 @@
     "description": "Dated pre-high-finance analysis preserved as an archival snapshot.",
     "artifact": "evidence/output/html/site/cross-border-anova-20261002.html",
     "href": "pages/anova-20261002.html"
+  },
+  {
+    "id": "leverage-size-direction",
+    "section": "Analysis",
+    "title": "Size, leverage and direction \u2014 Ward trees and the low-response core",
+    "source": "output/html/reports/2026-12-02-leverage-size-direction.html",
+    "description": "Ward trees of 76 runs on size, leverage and direction; the low-response core per unit shifted; the distribution behind the 0.003% band (preliminary, 2026-12-02).",
+    "artifact": "evidence/output/html/reports/2026-12-02-leverage-size-direction.html",
+    "href": "pages/leverage-size-direction.html"
+  },
+  {
+    "id": "reserve-floor-grid",
+    "section": "Analysis",
+    "title": "Reserve floor \u2014 G&L ch. 12 responses, experiment grid",
+    "source": "output/html/tables/reserve_floor_grid.html",
+    "description": "Where a floor on the non-issuer's reserves binds, the three responses (spending cut, rate ratchet, devaluation) and the 46-run grid with its status (running, 2026-12-02).",
+    "artifact": "evidence/output/html/tables/reserve_floor_grid.html",
+    "href": "pages/reserve-floor-grid.html"
   }
 ]

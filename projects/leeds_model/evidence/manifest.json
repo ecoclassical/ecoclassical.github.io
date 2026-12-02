@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
-  "built_date": "2026-12-01",
-  "commit": "9ba12066e5e56bb0d9468c3c680ecba0d953d81e",
+  "built_date": "2026-12-02",
+  "commit": "956407c71e6f673ea5685b9a47a056d71e77a099",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "b722b0f1ef71311baf2a75c3486b2bdefafe2099e070eb6bff1e623108aba7eb",
-      "bytes": 15330
+      "sha256": "1ae3dbdbe184d4338b7a1f4778c19f983f0c034e60f8dd50accfcde6b8e6ee00",
+      "bytes": 15537
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -280,8 +280,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "eb014d947d696f5fb7a8f4a469fd39de22a84403e32653840aee9ec876bcd2f3",
-      "bytes": 20246055
+      "sha256": "bf0cd0888ca40cd65b9b8432b1dbf37ff2be6ca22b365985eadd76fa6cc4319f",
+      "bytes": 20552248
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -327,6 +327,16 @@
       "source": "output/html/site/cross-border-anova-20261002.html",
       "sha256": "fde8e6f0e3909b061ac2dd3f64e7d61de2f9f68b6e80c738215a7623dc4d9f35",
       "bytes": 3027422
+    },
+    "evidence/output/html/reports/2026-12-02-leverage-size-direction.html": {
+      "source": "output/html/reports/2026-12-02-leverage-size-direction.html",
+      "sha256": "0c2f8f0a8bbcbde33209568fa8af90df2de10b7d28d924233dd991f92726898b",
+      "bytes": 4665393
+    },
+    "evidence/output/html/tables/reserve_floor_grid.html": {
+      "source": "output/html/tables/reserve_floor_grid.html",
+      "sha256": "f06e408f51fdd8f0a80cbc26ebf1b1c75fee09e11b00a8cdc52b40827803cd87",
+      "bytes": 167667
     },
     "evidence/output/html/reports/2026-09-29-revised-real-scale-leave-one-out.html": {
       "source": "output/html/reports/2026-09-29-revised-real-scale-leave-one-out.html",
@@ -691,7 +701,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "9a4d79ee20a982a70d7164bd0477434e3dcdd54f1bb8a18d74ad3b0fdcd07157",
+    "web/evidence/pages.json": "5b70c01381895316baa1cf59ff63afae4e3ac2ea86ffe7894899bb015a8c2417",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -717,14 +727,14 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "b722b0f1ef71311baf2a75c3486b2bdefafe2099e070eb6bff1e623108aba7eb",
+    "web/evidence/section-tabs.json": "1ae3dbdbe184d4338b7a1f4778c19f983f0c034e60f8dd50accfcde6b8e6ee00",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "39eaad26fbfda63a7409cf31894dc5806194c99827350013c54d98f4b0edc72e",
+    "tools/site/generate_paper_pages.R": "059440fe278f219d0e134680ccf2593c6e15278ebce0da8f7f2c86d4ecdca83e",
     "tools/site/generate_appendix_pages.py": "f5972c4ac394a13bec2e468cdbb5cffa43e4ced5418422a71252a964d7d464d0",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -811,12 +821,14 @@
     "pages/io-structure.html",
     "pages/scenario-design.html",
     "pages/findings.html",
-    "pages/anova-20261002.html"
+    "pages/anova-20261002.html",
+    "pages/leverage-size-direction.html",
+    "pages/reserve-floor-grid.html"
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "07d7bca7f06b7ee449f5b8215f960c13b4e7d9e22d7dadadf6c54d02fb7f0247",
-    "coverage.json": "b31c144d2b29e9917945096a8ea26567bb504e01dbcb77f77191338232edbbff",
+    "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
+    "coverage.json": "0f3542cc840da441204fdc150b73479fc0a42ecb69d2d2c4b6b6a0523abc268a",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -877,6 +889,8 @@
     "pages/io-structure.html": "6e7e24dc72b4fdbd78c67ca6e9da65cf95c8edb1c9f7825cb5ce4ba36d1a7c65",
     "pages/scenario-design.html": "364d7b466c61ce90053e83a575a3c0cc3043c26953f9f8672a9da0a1d24888c9",
     "pages/findings.html": "0f1c6d5392d7071e232cf998b4cfee20ea204339a94d551a8c687a2c3a66097f",
-    "pages/anova-20261002.html": "e39d8b7304046c1723a6570fc69661af6582006608726d1e6132ff964cdd1a1a"
+    "pages/anova-20261002.html": "e39d8b7304046c1723a6570fc69661af6582006608726d1e6132ff964cdd1a1a",
+    "pages/leverage-size-direction.html": "fbddb9d9a6daabfefa52a20f8441453ae2ac4a1c8a62da4582e355da0b747974",
+    "pages/reserve-floor-grid.html": "226174f6ab024134ea6f85d448c5a10fa0326adb2dd61e77e6cbde6d8db39640"
   }
 }
