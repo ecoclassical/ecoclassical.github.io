@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "ce90e394e9977d11760b78f654867941899ffff8",
+  "commit": "783cd90613f028f07a4f4367b39870c750d769c2",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -135,8 +135,8 @@
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "bdf79c6f6147da8d92e2b0c174b06da63cf24dbde38cb57e09cfa85e93dd7f69",
-      "bytes": 2520338
+      "sha256": "98384eacdd231dab2c19dc935349d2fe50383c8d80eabe53a12df737df12d345",
+      "bytes": 5775616
     },
     "evidence/output/html/site/analysis-visuals.html": {
       "source": "output/html/site/analysis-visuals.html",
@@ -1058,7 +1058,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "a4e1a57f72e647a9cef27a3e86ebfb70df3eb7aa4a8910613aad5a100c3e24bc",
-    "coverage.json": "69176c68880226371b94e616b9f690c673254dbce774817100b382f1e41d0e3e",
+    "coverage.json": "8f99f40adf3a5f3d1ddbb528b9a51e093de954c256feb8b61d2b7d8f640649e6",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
