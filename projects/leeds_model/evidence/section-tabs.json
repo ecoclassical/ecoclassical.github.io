@@ -558,11 +558,6 @@
           "native": "app-a2"
         },
         {
-          "label": "A3 The balance-sheet and transaction-flow matrices",
-          "page": "paper-appendices",
-          "native": "app-a3"
-        },
-        {
           "label": "B1 Calibration, parameters and initial conditions",
           "page": "paper-appendices",
           "native": "app-b1"
@@ -591,11 +586,6 @@
           "label": "D1 Cluster structure of the 48 runs",
           "page": "paper-appendices",
           "native": "app-d1"
-        },
-        {
-          "label": "D2 Scenario highlights",
-          "page": "paper-appendices",
-          "native": "app-d2"
         }
       ]
     },
@@ -603,9 +593,19 @@
       "label": "Candidates",
       "children": [
         {
+          "label": "A3 The balance-sheet and transaction-flow matrices",
+          "page": "paper-appendices",
+          "native": "app-a3"
+        },
+        {
           "label": "C3 List of supplementary tables and figures",
           "page": "paper-appendices",
           "native": "app-c3"
+        },
+        {
+          "label": "D2 Scenario highlights",
+          "page": "paper-appendices",
+          "native": "app-d2"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "fbd8209c1efe6d9e755ad0e7ff07d36b35368312",
+  "commit": "6ee247a21dd81ae6f1918f15a218f76e1f13c670",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "1ae3dbdbe184d4338b7a1f4778c19f983f0c034e60f8dd50accfcde6b8e6ee00",
-      "bytes": 15537
+      "sha256": "926ac5f78a1ae37c20ab8162fdc6e6b2f67711dd74cc148fde155c7cafae94f3",
+      "bytes": 15538
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -135,8 +135,8 @@
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "a6da7846a8e3475d30733df7988a14008f79ac006d7257fc02078805e28a8263",
-      "bytes": 2282036
+      "sha256": "c02c1600835becc938704818e85ad82f704bd528e160a542b434269b1c95d08a",
+      "bytes": 2515353
     },
     "evidence/output/html/site/analysis-visuals.html": {
       "source": "output/html/site/analysis-visuals.html",
@@ -285,8 +285,8 @@
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
-      "sha256": "6a165ba02eb970e28fe83d75cd456cd1b0fa6d0dba82c901ce7052df5524c396",
-      "bytes": 926109
+      "sha256": "6acd65004bec0c2a3c8ab890ebb8c1ead8769217ad32abfdb8724f67eb5c4ea0",
+      "bytes": 3021170
     },
     "evidence/output/html/site/paper-tables.html": {
       "source": "output/html/site/paper-tables.html",
@@ -330,8 +330,8 @@
     },
     "evidence/output/html/reports/2026-12-02-leverage-size-direction.html": {
       "source": "output/html/reports/2026-12-02-leverage-size-direction.html",
-      "sha256": "b70634d6bf76f00e189a527de2f94c32a5c38c66ca839a168b3f1ca7d7f23fb4",
-      "bytes": 5541721
+      "sha256": "c81912030e2e7800efba2f6a5815d3d1d6f76719a4580030248f39d0b4522c55",
+      "bytes": 5582701
     },
     "evidence/output/html/tables/reserve_floor_grid.html": {
       "source": "output/html/tables/reserve_floor_grid.html",
@@ -727,7 +727,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "1ae3dbdbe184d4338b7a1f4778c19f983f0c034e60f8dd50accfcde6b8e6ee00",
+    "web/evidence/section-tabs.json": "926ac5f78a1ae37c20ab8162fdc6e6b2f67711dd74cc148fde155c7cafae94f3",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -828,7 +828,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "e568127cfbf17f676bb04204dbb6453e77c709afcbd1de39fc1aaed73c307f06",
+    "coverage.json": "0e840e2a1a2cd7c7bba86c35f958ad4a6d10de2ffa47db48c3151104e814ad8d",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
