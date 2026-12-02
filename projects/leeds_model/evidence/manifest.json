@@ -280,8 +280,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "c8cb32bb318c33f2338b919d6ca3c026472e377a3e1c70ac6847907870f8229a",
-      "bytes": 24862865
+      "sha256": "aade2addfe4b1b88d523079db580d3cc4c83d185c6cc9f7244bc41a679df616d",
+      "bytes": 28744723
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -734,7 +734,7 @@
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "b2231ad17ae33f4329544108adad011abc572317059d1e6eef1a44fae22d9bbd",
+    "tools/site/generate_paper_pages.R": "cb689204d3532978292f6a876cce1f6e72b3ec41e461206f04db8687e0da91b3",
     "tools/site/generate_appendix_pages.py": "f5972c4ac394a13bec2e468cdbb5cffa43e4ced5418422a71252a964d7d464d0",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -828,7 +828,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "0bd3d3be3023d0c7d9a8717845fbc16f5cf0d9ec2f35701ea993fce4ea0d0eff",
+    "coverage.json": "49edf4e616624b7048a2f392cddcbdaf015f98912f48a36682cf312101bce9c1",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
