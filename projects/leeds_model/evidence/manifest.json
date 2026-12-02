@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "73f1999f2d16d6ce9a30c0727a448a0f2be7b874",
+  "commit": "4cb4894e20d8c3780d026508e3560ce96b5dacd3",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -285,8 +285,8 @@
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
-      "sha256": "42dee4ccfe3d58477e99ecf775fdff6644a8be8138ec080fa0b4ec74d65887fa",
-      "bytes": 3021170
+      "sha256": "3716079100f32a2d6e768babd15b9b7809be929806a0efb49727fcd7477adc4a",
+      "bytes": 3773292
     },
     "evidence/output/html/site/paper-tables.html": {
       "source": "output/html/site/paper-tables.html",
@@ -735,7 +735,7 @@
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
     "tools/site/generate_paper_pages.R": "cb689204d3532978292f6a876cce1f6e72b3ec41e461206f04db8687e0da91b3",
-    "tools/site/generate_appendix_pages.py": "f5972c4ac394a13bec2e468cdbb5cffa43e4ced5418422a71252a964d7d464d0",
+    "tools/site/generate_appendix_pages.py": "79f292fe81fae58ee19da4bad3629e68af73ee129df1c423eb173431ba0c95b6",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
     "R/scenarios/gmm_transmission_grid.R": "630889d47c26f1917f0d8b74c525df64be728358797906860928f475c1893e0d",
@@ -828,7 +828,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "49edf4e616624b7048a2f392cddcbdaf015f98912f48a36682cf312101bce9c1",
+    "coverage.json": "4f2f7c8bb0475278e51314a2f0e220996f33bd872f27ddddd84a81513f774f42",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
