@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "956407c71e6f673ea5685b9a47a056d71e77a099",
+  "commit": "fbd8209c1efe6d9e755ad0e7ff07d36b35368312",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -135,8 +135,8 @@
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "cacd5694a1ab7b9194152db93ff5820e2c1b20dfa19936766b1c7f525c4b0705",
-      "bytes": 1952398
+      "sha256": "a6da7846a8e3475d30733df7988a14008f79ac006d7257fc02078805e28a8263",
+      "bytes": 2282036
     },
     "evidence/output/html/site/analysis-visuals.html": {
       "source": "output/html/site/analysis-visuals.html",
@@ -330,8 +330,8 @@
     },
     "evidence/output/html/reports/2026-12-02-leverage-size-direction.html": {
       "source": "output/html/reports/2026-12-02-leverage-size-direction.html",
-      "sha256": "0c2f8f0a8bbcbde33209568fa8af90df2de10b7d28d924233dd991f92726898b",
-      "bytes": 4665393
+      "sha256": "b70634d6bf76f00e189a527de2f94c32a5c38c66ca839a168b3f1ca7d7f23fb4",
+      "bytes": 5541721
     },
     "evidence/output/html/tables/reserve_floor_grid.html": {
       "source": "output/html/tables/reserve_floor_grid.html",
@@ -828,7 +828,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d34d424895b682fe6cc80453eff923ebc252167012887d59edcfb7008a536cfe",
-    "coverage.json": "0f3542cc840da441204fdc150b73479fc0a42ecb69d2d2c4b6b6a0523abc268a",
+    "coverage.json": "e568127cfbf17f676bb04204dbb6453e77c709afcbd1de39fc1aaed73c307f06",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
