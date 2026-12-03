@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-03",
-  "commit": "67ade9e45d5f81e540fee1dd6a1a4571d0f61fcd",
+  "commit": "b399db5c1519dae5380f0f5e6c9b4d0ab3cbb060",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -120,28 +120,28 @@
     },
     "evidence/output/html/site/scenario-highlights-180.html": {
       "source": "output/html/site/scenario-highlights-180.html",
-      "sha256": "50ae4f419e353f16c1c3289876d141f868035a5522123096a5fa03432c20aed8",
-      "bytes": 103903
+      "sha256": "381da32a91827ec9080cac76f6e4ff6f6b3727c9321d7a30814fc31c05dc0553",
+      "bytes": 103907
     },
     "evidence/output/html/site/scenario-regimes-180.html": {
       "source": "output/html/site/scenario-regimes-180.html",
-      "sha256": "f65376d18022c37f319271da74577335eca94e5876c359834c90a8583c5522fb",
-      "bytes": 1811443
+      "sha256": "7e08571cede0637631369666e72c32de582b299c5a112de786a5100f4b3c7d8f",
+      "bytes": 1796754
     },
     "evidence/output/html/tables/regime_grid_all.html": {
       "source": "output/html/tables/regime_grid_all.html",
-      "sha256": "59679d737b45f00f9771892fda49c7bd815a691ef5de5c03dd61e9a3cd728619",
+      "sha256": "4d83a7fab291ce82723006d786fda50dad31e61825c08e60ed0ca321bd1a0ace",
       "bytes": 290562
     },
     "evidence/output/html/site/scenario-results-180.html": {
       "source": "output/html/site/scenario-results-180.html",
-      "sha256": "88026bb6fa9465020ae0dc6f468600c17920ed510bf357ec9ac1f4d7e050068f",
-      "bytes": 1861037
+      "sha256": "093c03d84aa99b53f98b7d6d51154aa229d2c588234f588be992bf83f57f9744",
+      "bytes": 1861080
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "253e36367020f570e127e9c1bebc7cd0fc50aed13f03aa17e9aa970cdc8281cf",
-      "bytes": 5788404
+      "sha256": "cb7716374439a98d364b01951e2bbbd5c812fccd4056110eace3bb27792ba34a",
+      "bytes": 5807203
     },
     "evidence/output/html/site/analysis-visuals.html": {
       "source": "output/html/site/analysis-visuals.html",
@@ -315,8 +315,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "ab9913869310234ee1fe08548a876e147d16b5095b1f10d6cfa98da590c57eb1",
-      "bytes": 35303823
+      "sha256": "6366d7e9541b9629775d9bde8f5fc24c4f331dc338691646031d6c5a1444bf8a",
+      "bytes": 35316214
     },
     "evidence/output/html/tables/figure_inventory.html": {
       "source": "output/html/tables/figure_inventory.html",
@@ -1000,7 +1000,7 @@
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "79a31c65851e1b4abde28b1a052ac6b4358062a41e8b2a3307429b5efa2b554a",
+    "tools/site/generate_paper_pages.R": "80077f11dfd94dd029f072cd59f12e2ffe1bb04d9053fb9fec0dc4916118662d",
     "tools/site/generate_appendix_pages.py": "79f292fe81fae58ee19da4bad3629e68af73ee129df1c423eb173431ba0c95b6",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -1107,7 +1107,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "5fffce53f09234128e77c5bf13566da7559c410c1ffbf6c43512b1018772558f",
-    "coverage.json": "ae158e89fe74052671bda4fe740e78fd49f0f4462be2debc7419d8de85fa24b8",
+    "coverage.json": "ca9c9e986b13cf6ff177d4325092086e67af81af5bd57dff8a971effc1446588",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
