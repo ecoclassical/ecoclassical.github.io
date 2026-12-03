@@ -91,7 +91,7 @@
   "Analysis": {
     "variants": [
       {
-        "label": "New: who intervenes × who adjusts (180 runs)",
+        "label": "New: who intervenes × who adjusts (180 runs), one-sided premium",
         "tabs": [
           {
             "label": "Design and adjustment",
@@ -164,6 +164,87 @@
               {
                 "label": "PCA",
                 "page": "analysis-adjustment",
+                "native": "pca"
+              }
+            ]
+          }
+        ],
+        "tree": true
+      },
+      {
+        "label": "Same, symmetric premium (archived 2 Dec)",
+        "tabs": [
+          {
+            "label": "Design and adjustment",
+            "children": [
+              {
+                "label": "Design",
+                "page": "analysis-adjustment-symmetric",
+                "native": "design"
+              },
+              {
+                "label": "Who adjusts",
+                "page": "analysis-adjustment-symmetric",
+                "native": "adjustment"
+              },
+              {
+                "label": "Decomposition",
+                "page": "analysis-adjustment-symmetric",
+                "native": "decomposition"
+              }
+            ]
+          },
+          {
+            "label": "Results, 180 runs",
+            "children": [
+              {
+                "label": "Main findings",
+                "page": "main-findings"
+              },
+              {
+                "label": "Regimes",
+                "page": "scenario-regimes-180-symmetric"
+              },
+              {
+                "label": "Regime grid",
+                "page": "regime-grid-all-symmetric"
+              },
+              {
+                "label": "Results",
+                "page": "scenario-results-180-symmetric"
+              },
+              {
+                "label": "Highlights by axis",
+                "page": "scenario-highlights-180-symmetric"
+              }
+            ]
+          },
+          {
+            "label": "Variance and families",
+            "children": [
+              {
+                "label": "ANOVA",
+                "page": "analysis-adjustment-symmetric",
+                "native": "anova"
+              },
+              {
+                "label": "Dendrograms",
+                "page": "analysis-adjustment-symmetric",
+                "native": "hierarchy"
+              },
+              {
+                "label": "Silhouette",
+                "page": "analysis-adjustment-symmetric",
+                "native": "silhouette"
+              },
+              {
+                "label": "Groups",
+                "page": "analysis-adjustment-symmetric",
+                "native": "groups"
+              },
+              {
+                "label": "PCA",
+                "page": "analysis-adjustment-symmetric",
                 "native": "pca"
               }
             ]
@@ -346,15 +427,6 @@
           "label": "Fig. 13 · Trilemma",
           "page": "paper-figures",
           "native": "fig-trilemma-48"
-        }
-      ]
-    },
-    {
-      "label": "Inventory",
-      "children": [
-        {
-          "label": "All figures",
-          "page": "figure-inventory"
         }
       ]
     },

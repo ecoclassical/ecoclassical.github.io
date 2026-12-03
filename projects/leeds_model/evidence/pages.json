@@ -216,6 +216,51 @@
     "href": "pages/rho-sensitivity.html"
   },
   {
+    "id": "analysis-adjustment-symmetric",
+    "section": "Analysis",
+    "title": "Who adjusts: the fiat adjustment grid (symmetric premium, archived 2 Dec)",
+    "source": "output/html/site/symmetric_20261121/analysis-adjustment.html",
+    "description": "As computed on 2 Dec from the runs under the SYMMETRIC premium, before the switch to the one-sided premium (D-103, 3 Dec). The new analysis (2026-11-20): twelve interventions in North/South under fiat settlement, with no fiscal rule or a rule under which the South, the North or both adjust, under either hierarchy. ANOVA, dendrograms, silhouettes, groups, PCA and the adjustment axis.",
+    "artifact": "evidence/output/html/site/symmetric_20261121/analysis-adjustment.html",
+    "href": "pages/analysis-adjustment-symmetric.html"
+  },
+  {
+    "id": "scenario-regimes-180-symmetric",
+    "section": "Analysis",
+    "title": "Regimes \u2014 180 runs (symmetric premium, archived 2 Dec)",
+    "source": "output/html/site/symmetric_20261121/scenario-regimes-180.html",
+    "description": "As computed on 2 Dec from the runs under the SYMMETRIC premium, before the switch to the one-sided premium (D-103, 3 Dec). The value-added regime of each of the 180 runs (12 interventions \u00d7 who intervenes \u00d7 five policies), in scenario order, with regime counts by policy and by intervention.",
+    "artifact": "evidence/output/html/site/symmetric_20261121/scenario-regimes-180.html",
+    "href": "pages/scenario-regimes-180-symmetric.html"
+  },
+  {
+    "id": "regime-grid-all-symmetric",
+    "section": "Analysis",
+    "title": "Regime grid \u2014 every condition explored (353 runs) (symmetric premium, archived 2 Dec)",
+    "source": "output/html/site/symmetric_20261121/regime-grid-all.html",
+    "description": "As computed on 2 Dec from the runs under the SYMMETRIC premium, before the switch to the one-sided premium (D-103, 3 Dec). The regime of each of the twelve interventions under every condition explored: who intervenes and who adjusts, both monies, the output-gap rule, the reserve floor, the finance stress scale, the indexed wage and the one-sided premium; with each intervention's paper, most common and second most common regime. Symmetric premium except the one-sided block; to be regenerated on the one-sided runs.",
+    "artifact": "evidence/output/html/site/symmetric_20261121/regime-grid-all.html",
+    "href": "pages/regime-grid-all-symmetric.html"
+  },
+  {
+    "id": "scenario-results-180-symmetric",
+    "section": "Analysis",
+    "title": "Results \u2014 180 runs (symmetric premium, archived 2 Dec)",
+    "source": "output/html/site/symmetric_20261121/scenario-results-180.html",
+    "description": "As computed on 2 Dec from the runs under the SYMMETRIC premium, before the switch to the one-sided premium (D-103, 3 Dec). The submitted Table 4 rebuilt from the 180 runs: responses by region for a chosen intervening region and policy.",
+    "artifact": "evidence/output/html/site/symmetric_20261121/scenario-results-180.html",
+    "href": "pages/scenario-results-180-symmetric.html"
+  },
+  {
+    "id": "scenario-highlights-180-symmetric",
+    "section": "Analysis",
+    "title": "Highlights by axis \u2014 180 runs (symmetric premium, archived 2 Dec)",
+    "source": "output/html/site/symmetric_20261121/scenario-highlights-180.html",
+    "description": "As computed on 2 Dec from the runs under the SYMMETRIC premium, before the switch to the one-sided premium (D-103, 3 Dec). One row per intervention, one column per axis (economic, social, ecological, external, policy): the response on which the intervention stands out most, computed from the 180 runs.",
+    "artifact": "evidence/output/html/site/symmetric_20261121/scenario-highlights-180.html",
+    "href": "pages/scenario-highlights-180-symmetric.html"
+  },
+  {
     "id": "highfinance-cross-border",
     "section": "Documentation",
     "title": "High-finance cross-border results \u2014 twelve presentation scenarios",
