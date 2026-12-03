@@ -171,6 +171,15 @@
     "href": "pages/scenario-regimes-180.html"
   },
   {
+    "id": "regime-grid-all",
+    "section": "Analysis",
+    "title": "Regime grid \u2014 every condition explored (353 runs)",
+    "source": "output/html/tables/regime_grid_all.html",
+    "description": "The regime of each of the twelve interventions under every condition explored: who intervenes and who adjusts, both monies, the output-gap rule, the reserve floor, the finance stress scale, the indexed wage and the one-sided premium; with each intervention's paper, most common and second most common regime. Symmetric premium except the one-sided block; to be regenerated on the one-sided runs.",
+    "artifact": "evidence/output/html/tables/regime_grid_all.html",
+    "href": "pages/regime-grid-all.html"
+  },
+  {
     "id": "scenario-results-180",
     "section": "Analysis",
     "title": "Results \u2014 180 runs",

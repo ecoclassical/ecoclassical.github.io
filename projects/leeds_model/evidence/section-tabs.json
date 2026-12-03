@@ -125,6 +125,10 @@
                 "page": "scenario-regimes-180"
               },
               {
+                "label": "Regime grid",
+                "page": "regime-grid-all"
+              },
+              {
                 "label": "Results",
                 "page": "scenario-results-180"
               },

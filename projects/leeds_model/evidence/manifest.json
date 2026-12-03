@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "ac603d271a4b96c371228afef77a5b1e7c360f31",
+  "commit": "e0ccf23e53dd7ff2066b57da5e8c3ae579af7ea2",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "e2205594c6e509351639603abc85fd843a2a580c07e6da7acc64d0e17a78dfb7",
-      "bytes": 22927
+      "sha256": "4c1ca10545dc20e5565b400fd71926413880b424351612df3a31e138859ef030",
+      "bytes": 23041
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -127,6 +127,11 @@
       "source": "output/html/site/scenario-regimes-180.html",
       "sha256": "67a1874262061c6ddf47da030cd406f7a31999ccf210f048886697214e1c354e",
       "bytes": 1814729
+    },
+    "evidence/output/html/tables/regime_grid_all.html": {
+      "source": "output/html/tables/regime_grid_all.html",
+      "sha256": "f151cc584a75e22ae4fb5623cb81863c7e76bd4e58208077fee36abc8edc6624",
+      "bytes": 151940
     },
     "evidence/output/html/site/scenario-results-180.html": {
       "source": "output/html/site/scenario-results-180.html",
@@ -931,7 +936,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "7c9700e554130b499605c4c948283d9c57b626fa496ec91936458f5ea9a051aa",
+    "web/evidence/pages.json": "f155bfe9af11bd4fcc42fb50847eaba491bfda83b9d84c808546788924473989",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -958,7 +963,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "e2205594c6e509351639603abc85fd843a2a580c07e6da7acc64d0e17a78dfb7",
+    "web/evidence/section-tabs.json": "4c1ca10545dc20e5565b400fd71926413880b424351612df3a31e138859ef030",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -1011,6 +1016,7 @@
     "pages/main-findings.html",
     "pages/scenario-highlights-180.html",
     "pages/scenario-regimes-180.html",
+    "pages/regime-grid-all.html",
     "pages/scenario-results-180.html",
     "pages/analysis-adjustment.html",
     "pages/analysis-visuals.html",
@@ -1064,8 +1070,8 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "d1b779c3f3ca6a8fbfb279b9c0ca03cfcba762c9ba70b037a9a007053cedb570",
-    "coverage.json": "a5621852883e7c85972346492bcd47ceb27513dc10067549528433aaa2324363",
+    "pages.json": "5c6e4c901668161c8554932e63ed9a07384dc42f8c1f81103b0c7ad6f2960fd2",
+    "coverage.json": "3e1d9b12229fd04d5450433b2164a525a475379727a00a90b9f9c0e71654a02e",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -1085,6 +1091,7 @@
     "pages/main-findings.html": "b31da794774a898c65d5ee1462cc866a0af443f8d5b408b914a3676c74131b6e",
     "pages/scenario-highlights-180.html": "b983493ede5debacfb9c2ba7c6c218e6d29f82f29604dec21687a38b36faa0d1",
     "pages/scenario-regimes-180.html": "a721f8fb8e36005cc25204928a9d530fd2131cda9f841a287b4d5ab51c68d4c2",
+    "pages/regime-grid-all.html": "b02a611feb53811b570bae7d403893bb8d272940fee4d56e2c389e2b0a47f1bb",
     "pages/scenario-results-180.html": "471c17452fd1883419cf2cb0d5ea0a59ae6ee97d996380ec43cc7a9ae7cede84",
     "pages/analysis-adjustment.html": "8d772522d3d1cce6fe64dd817d7c5d5c26afb4c4eedb23be854b416b607cf976",
     "pages/analysis-visuals.html": "e9250def6477b2ac68e87a4a98012558390156250664cfd0465025d9931c30ec",
