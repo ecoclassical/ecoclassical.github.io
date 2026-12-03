@@ -31,3 +31,20 @@ header nav>a{font-size:14px;padding:6px 8px;text-decoration:none}header nav>a[ar
 .figure-tree a:hover{background:var(--panel);color:inherit}
 .figure-tree a[aria-current=page]{background:var(--accent);font-weight:600}
 @media(max-width:900px){.tree-body{flex-direction:column}.figure-tree{flex:0 0 auto;max-width:none;max-height:42vh;border-right:0;border-bottom:1px solid var(--line)}}
+
+/* Shared report navigation */
+.tree-body{flex-direction:row}
+.figure-tree{flex:0 0 clamp(205px,21vw,280px);max-width:none;max-height:none;border-right:1px solid var(--line)}
+.section-menu>summary{font-weight:bold}
+.figure-tree nav[data-section-navigation]{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.figure-tree #section-tabs,.figure-tree .variant-toggle{display:block;padding:6px 0;overflow:visible;border:0}
+.figure-tree #section-tabs a,.figure-tree .variant-toggle a{display:block;white-space:normal;margin:0;border:0;padding:3px 6px;font:inherit;font-size:12.5px;line-height:1.35}
+.figure-tree details details a{margin-left:8px}
+@media(max-width:680px){.tree-body{flex-direction:column}.figure-tree{flex:0 0 auto;max-height:42vh;padding:3px 8px;border-bottom:1px solid var(--line)}}
+.figure-tree #section-tabs [hidden]{display:none}
+@media(min-width:681px){
+ body:not(.report-shell){display:grid;grid-template-columns:clamp(205px,21vw,280px) minmax(0,1fr)}
+ body:not(.report-shell)>header{grid-row:1/3;position:sticky;top:0;align-self:start;height:100vh;margin:0;padding:20px 14px;align-items:stretch;justify-content:flex-start;flex-direction:column;border-right:1px solid var(--line)}
+ body:not(.report-shell)>header nav{flex-direction:column;gap:0}
+ body:not(.report-shell)>main,body:not(.report-shell)>footer{width:100%;grid-column:2}
+}

@@ -3,17 +3,51 @@ export function coverageText(cell){return `${cell.accepted} / ${cell.expected} a
 async function start(){
  const [pages,coverage,manifest,sections,tabConfig]=await Promise.all(['pages.json','coverage.json','manifest.json','sections.json','section-tabs.json'].map(async path=>{const r=await fetch(new URL(path,import.meta.url));if(!r.ok)throw new Error(`${path}: HTTP ${r.status}`);return r.json();}));
  const leavesOf=a=>a.flatMap(t=>t.children?leavesOf(t.children):[t]),firstLeaf=t=>t.children?firstLeaf(t.children[0]):t;const T=s=>{const c=tabConfig[s];return Array.isArray(c)?c:(c.variants?c.variants[0].tabs:c.tree);};const base=new URL('.',import.meta.url),url=path=>new URL(path,base).href,byId=new Map(pages.map(p=>[p.id,p])),current=document.body.dataset.page;
- const href=tab=>(tab=firstLeaf(tab),url(byId.get(tab.page).href)+(tab.native?'#tab='+encodeURIComponent(tab.native):''));
+ const href=tab=>(tab=firstLeaf(tab),url(byId.get(tab.page).href)+(tab.native?'#tab='+encodeURIComponent(tab.native):tab.anchor?'#'+tab.anchor:''));
  for(const nav of document.querySelectorAll('[data-section-navigation]'))for(const section of sections){const a=document.createElement('a');a.href=href(T(section)[0]);a.textContent=section;a.dataset.section=section;if(current&&byId.get(current).section===section)a.setAttribute('aria-current','page');nav.append(a);}
  if(current){
   if(current==='documentation')document.querySelector('.report-toolbar').hidden=true;
-  const page=byId.get(current),frame=document.querySelector('#report'),cfg=tabConfig[page.section],bar=document.querySelector('#section-tabs');let selected;const treeSpec=!Array.isArray(cfg)&&Array.isArray(cfg.tree),variants=Array.isArray(cfg)||treeSpec?null:cfg.variants,nat=new URLSearchParams(location.hash.slice(1)).get('tab'),flatOf=v=>leavesOf(v.tabs);const variant=variants?(variants.find(v=>flatOf(v).some(t=>t.page===current&&(!t.native||t.native===nat)))||variants.find(v=>flatOf(v).some(t=>t.page===current))||variants[0]):null,tabs=variant?variant.tabs:(treeSpec?cfg.tree:cfg);const isTree=treeSpec||!!(variant&&variant.tree);if(variants){const tg=document.createElement('div');tg.className='variant-toggle';tg.setAttribute('role','group');tg.setAttribute('aria-label','Analysis version');for(const v of variants){const a=document.createElement('a');a.textContent=v.label;a.href=href(v.tabs[0]);a.className='variant';if(v===variant)a.setAttribute('aria-pressed','true');tg.append(a);}bar.before(tg);}
-  const flat=leavesOf(tabs),link=tab=>{const a=document.createElement('a');a.textContent=tab.label;a.href=href(tab);a.dataset.page=tab.page;if(tab.native)a.dataset.native=tab.native;return a;};
+  const page=byId.get(current),frame=document.querySelector('#report'),cfg=tabConfig[page.section],bar=document.querySelector('#section-tabs');let selected;const treeSpec=!Array.isArray(cfg)&&Array.isArray(cfg.tree),variants=Array.isArray(cfg)||treeSpec?null:cfg.variants,nat=new URLSearchParams(location.hash.slice(1)).get('tab'),flatOf=v=>leavesOf(v.tabs);const variant=variants?(variants.find(v=>flatOf(v).some(t=>t.page===current&&(!t.native||t.native===nat)))||variants.find(v=>flatOf(v).some(t=>t.page===current))||variants[0]):null,tabs=variant?variant.tabs:(treeSpec?cfg.tree:cfg);if(variants){const tg=document.createElement('div');tg.className='variant-toggle';tg.setAttribute('role','group');tg.setAttribute('aria-label','Analysis version');for(const v of variants){const a=document.createElement('a');a.textContent=v.label;a.href=href(v.tabs[0]);a.className='variant';if(v===variant)a.setAttribute('aria-pressed','true');tg.append(a);}bar.before(tg);}
+  const flat=leavesOf(tabs),link=tab=>{const a=document.createElement('a');a.textContent=tab.label;a.href=href(tab);a.dataset.page=tab.page;if(tab.native)a.dataset.native=tab.native;if(tab.anchor)a.dataset.anchor=tab.anchor;return a;};
   let links=[];
-  if(isTree){bar.hidden=true;const aside=document.createElement('aside');aside.className='figure-tree';const head=document.createElement('div');head.className='tree-head';const inp=document.createElement('input');inp.type='search';inp.placeholder='Filter figures\u2026';inp.setAttribute('aria-label','Filter figures');head.append(inp);aside.append(head);const mk=leaf=>{const li=document.createElement('li');li.append(link(leaf));return li;};for(const group of tabs){const d=document.createElement('details');d.className='tree-group';d.open=true;const sm=document.createElement('summary');sm.innerHTML='<span>'+group.label+'</span><small>'+leavesOf(group.children).length+'</small>';d.append(sm);const loose=[];for(const sub of group.children||[]){if(!sub.children){loose.push(sub);continue;}const sd=document.createElement('details');sd.className='tree-sub';sd.open=true;const ss=document.createElement('summary');ss.innerHTML='<span>'+sub.label+'</span><small>'+sub.children.length+'</small>';const ul=document.createElement('ul');for(const leaf of sub.children)ul.append(mk(leaf));sd.append(ss,ul);d.append(sd);}if(loose.length){const lu=document.createElement('ul');for(const leaf of loose)lu.append(mk(leaf));d.append(lu);}aside.append(d);}inp.addEventListener('input',()=>{const q=inp.value.trim().toLowerCase();for(const g of aside.querySelectorAll('.tree-group')){let shown=0;for(const li of g.querySelectorAll('li')){const hit=!q||li.textContent.toLowerCase().includes(q);li.hidden=!hit;if(hit)shown++;}for(const sd of g.querySelectorAll('.tree-sub')){const any=[...sd.querySelectorAll('li')].some(li=>!li.hidden);sd.hidden=!any;if(q&&any)sd.open=true;}g.hidden=!shown;if(q&&shown)g.open=true;}});const tb=document.querySelector('.report-toolbar'),wrap=document.createElement('div'),main=document.createElement('div');wrap.className='tree-body';main.className='tree-main';tb.before(wrap);wrap.append(aside,main);main.append(tb,frame);links=[...aside.querySelectorAll('a')];}
-  else{if(tabs.length>1&&tabs.every(t=>t.children))bar.classList.add('group-rows');for(const tab of tabs){if(!tab.children){bar.append(link(tab));continue;}const group=document.createElement('div'),button=document.createElement('button'),menu=document.createElement('div');group.className='tab-group';button.type='button';button.textContent=tab.label;button.setAttribute('aria-expanded','false');menu.className='tab-menu';menu.setAttribute('role','group');menu.setAttribute('aria-label',tab.label);for(const child of tab.children)menu.append(link(child));button.addEventListener('click',()=>{const open=!group.classList.contains('open');group.classList.toggle('open',open);button.setAttribute('aria-expanded',String(open));});group.append(button,menu);bar.append(group);}links=[...bar.querySelectorAll('a')];}
-  if(flat.length===1)bar.hidden=true;
-  const select=()=>{const native=new URLSearchParams(location.hash.slice(1)).get('tab');selected=flat.find(t=>t.page===current&&t.native===native)||flat.find(t=>t.page===current)||{page:current};for(const a of links){const active=a.dataset.page===selected.page&&(a.dataset.native||'')===(selected.native||'');if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}for(const g of bar.querySelectorAll('.tab-group'))g.classList.toggle('has-current',!!g.querySelector('a[aria-current]'));};
+  const aside=document.createElement('aside');
+  aside.className='figure-tree';
+  const menu=document.createElement('details');
+  menu.className='section-menu';
+  menu.open=!matchMedia('(max-width:680px)').matches;
+  const summary=document.createElement('summary');
+  summary.textContent='Navigation';
+  menu.append(summary,document.querySelector('[data-section-navigation]'));
+  const variantsMenu=document.querySelector('.variant-toggle');
+  if(variantsMenu)menu.append(variantsMenu);
+  const renderItems=(items,parent)=>{
+    for(const item of items){
+      if(!item.children){parent.append(link(item));continue;}
+      const group=document.createElement('details'),label=document.createElement('summary');
+      group.className='tree-group';group.open=true;label.textContent=item.label;
+      group.append(label);renderItems(item.children,group);parent.append(group);
+    }
+  };
+  bar.replaceChildren();renderItems(tabs,bar);
+  if(flat.length>15){
+    const filter=document.createElement('input');
+    filter.type='search';filter.placeholder='Filter '+page.section.toLowerCase();
+    filter.setAttribute('aria-label',filter.placeholder);
+    filter.addEventListener('input',()=>{
+      const query=filter.value.trim().toLowerCase();
+      for(const leaf of bar.querySelectorAll('a'))leaf.hidden=!leaf.textContent.toLowerCase().includes(query);
+      for(const group of bar.querySelectorAll('details')){
+        group.hidden=!group.querySelector('a:not([hidden])');
+        if(query&&!group.hidden)group.open=true;
+      }
+    });
+    menu.append(filter);
+  }
+  menu.append(bar);aside.append(menu);
+  const toolbar=document.querySelector('.report-toolbar'),wrap=document.createElement('div'),main=document.createElement('div');
+  wrap.className='tree-body';main.className='tree-main';toolbar.before(wrap);
+  wrap.append(aside,main);main.append(toolbar,frame);links=[...bar.querySelectorAll('a')];
+  const select=()=>{const native=new URLSearchParams(location.hash.slice(1)).get('tab');selected=flat.find(t=>t.page===current&&(t.anchor?t.anchor===location.hash.slice(1):t.native===native))||flat.find(t=>t.page===current)||{page:current};for(const a of links){const active=a.dataset.page===selected.page&&(a.dataset.native||'')===(selected.native||'')&&(a.dataset.anchor||'')===(selected.anchor||'');if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}for(const g of bar.querySelectorAll('.tab-group'))g.classList.toggle('has-current',!!g.querySelector('a[aria-current]'));};
   const applyNative=()=>{const doc=frame.contentDocument;if(!doc?.body||!selected.native)return;const tabs=doc.querySelector('#tabs')||doc.querySelector('#visual-tabs');if(tabs){const button=[...tabs.querySelectorAll('button')].find(b=>b.textContent===selected.native||b.dataset.visualTab===selected.native);button?.click();tabs.hidden=true;tabs.style.display='none';}if(current==='equations'||current==='closure-equations'){for(const e of doc.querySelectorAll('.wrap>h1,.wrap>.sub'))e.hidden=true;}};
   document.querySelector('#report-title').textContent=page.section;
   document.querySelector('#standalone').href=url(page.artifact);
@@ -36,7 +70,7 @@ async function start(){
  }
  document.querySelector('#edition').textContent=`Evidence edition · ${manifest.built_date} · source revision ${manifest.commit.slice(0,7)}${manifest.working_tree_dirty?' · local changes':''}`;
  const container=document.querySelector('#pages');
- const descriptions={Background:'The abstract and the introduction.', Model:'The draft model section, the submitted model overview, the equations of every arm and closure, the model, closure and arm descriptions, the changes from submitted to revised, and the switches and edits.',Calibration:'The draft calibration section and the baseline plots.',Scenarios:'Scenario design, definitions and plots, and the demand channels and trade they act on.',Analysis:'Main and scenario highlights, scenario results, ANOVA, dendrograms, silhouette diagnostics, groups, PCA and other plots of the 96 high-finance runs.',Discussion:'The submitted discussion, and its claims tested on the high-finance grid.',Figures:'The paper\'s figures and impact grids on the high-finance arms.',Tables:'Scenario highlights and results, and the scenario, closure, setup and regime summaries.',Appendices:'The appendices of the revised paper.',Documentation:'Supporting reports and plans by topic.'};
+ const descriptions={Background:'Revised and submitted abstracts and the submitted Introduction.', Model:'The draft model section, the submitted model overview, the equations of every arm and closure, the model, closure and arm descriptions, the changes from submitted to revised, and the switches and edits.',Calibration:'Manuscript section 2.7 and the baseline plots.',Scenarios:'Scenario design, definitions and plots, and the demand channels and trade they act on.',Analysis:'Main and scenario highlights, scenario results, ANOVA, dendrograms, silhouette diagnostics, groups, PCA and other plots of the 96 high-finance runs.',Discussion:'The six sections of the December discussion outline.',Figures:'The paper\'s figures and impact grids on the high-finance arms.',Tables:'Scenario highlights and results, and the scenario, closure, setup and regime summaries.',Appendices:'The appendices of the revised paper.',Documentation:'Supporting reports and plans by topic.'};
  for(const section of sections){const group=document.createElement('section');group.className='page-section';group.id=section.toLowerCase().replaceAll(' ','-');const a=document.createElement('a');a.className='page-card';a.href=href(T(section)[0]);a.textContent=section;const description=document.createElement('p');description.className='section-description';description.textContent=descriptions[section];group.append(a,description);container.append(group);}
 }
 if(typeof document!=='undefined')start().catch(error=>{(document.querySelector('#edition')||document.querySelector('#report-title')).textContent=`Evidence could not load: ${error.message}. Serve this folder over HTTP and retry.`;console.error(error);});

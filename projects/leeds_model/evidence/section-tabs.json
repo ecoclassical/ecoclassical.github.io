@@ -58,7 +58,7 @@
   ],
   "Calibration": [
     {
-      "label": "Section Draft",
+      "label": "2.7 Calibration",
       "page": "calibration-section-draft"
     },
     {
@@ -68,24 +68,40 @@
   ],
   "Scenarios": [
     {
-      "label": "Intervention Design",
-      "page": "scenario-design"
+      "label": "3.1 Intervention design",
+      "page": "scenario-design",
+      "anchor": "sec-policy-setup"
     },
     {
-      "label": "Interventions",
-      "page": "scenario-definitions"
+      "label": "3.2 First-order material and emission impact",
+      "page": "scenario-design",
+      "anchor": "sec-first-order"
     },
     {
-      "label": "Adjustment",
-      "page": "scenario-adjustment"
+      "label": "3.3 Fiscal policy design",
+      "page": "scenario-design",
+      "anchor": "sec-fiscal-design"
     },
     {
-      "label": "Plots",
-      "page": "view-scenarios"
-    },
-    {
-      "label": "Channels and trade",
-      "page": "io-structure"
+      "label": "Supporting evidence",
+      "children": [
+        {
+          "label": "Interventions",
+          "page": "scenario-definitions"
+        },
+        {
+          "label": "Adjustment",
+          "page": "scenario-adjustment"
+        },
+        {
+          "label": "Plots",
+          "page": "view-scenarios"
+        },
+        {
+          "label": "Channels and trade",
+          "page": "io-structure"
+        }
+      ]
     }
   ],
   "Analysis": {
@@ -334,24 +350,34 @@
   },
   "Discussion": [
     {
-      "label": "Outline 5.1–5.6",
-      "page": "discussion-2026-12"
+      "label": "5.1 Two-Sided Ecology",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-embodied"
     },
     {
-      "label": "Structural findings",
-      "page": "findings"
+      "label": "5.2 Why food and wood leak and metal and energy displace",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-why"
     },
     {
-      "label": "Revised discussion",
-      "page": "discussion"
+      "label": "5.3 The burden of adjustment: reserve targeting or counter-cyclical fiscal policy?",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-adjust"
     },
     {
-      "label": "Submitted discussion",
-      "page": "submitted-discussion"
+      "label": "5.4 Monetary hierarchy and the issuer’s full-employment privilege",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-money"
     },
     {
-      "label": "Version comparison",
-      "page": "version-comparison"
+      "label": "5.5 Distribution and the premium",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-distribution"
+    },
+    {
+      "label": "5.6 Stability against equity",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-trilemma"
     }
   ],
   "Figures": [

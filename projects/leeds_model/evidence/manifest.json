@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-03",
-  "commit": "b399db5c1519dae5380f0f5e6c9b4d0ab3cbb060",
+  "commit": "e804392ae4c984d3e90b00c08a755bbbd2f7bd3c",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -10,23 +10,23 @@
     },
     "style.css": {
       "source": "web/evidence/style.css",
-      "sha256": "81e4feaae5c549a77ff80089518ad20a6db9b26e51efa919d0c53692fd57c242",
-      "bytes": 8472
+      "sha256": "efed6335e62c43940dc002318cac6d76080f4e5ea7a2b61f138ae25ae19c6a77",
+      "bytes": 9876
     },
     "main.mjs": {
       "source": "web/evidence/main.mjs",
-      "sha256": "3cc11f28eb2d0daf8876e1a05d410cc1e656b0639d93b06a5299ab4ef035cf4c",
-      "bytes": 11314
+      "sha256": "2b76410c69ecb8fcaa1b98ddd1f6bedec4aa19f0cb9088ecb5fc186c926b5857",
+      "bytes": 10495
     },
     "sections.json": {
       "source": "web/evidence/sections.json",
-      "sha256": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
+      "sha256": "0a2da321abdc57d0f072510e4ca25ce6cbf9b4709e1237c360056b160cd65bf5",
       "bytes": 152
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "e7ea415e3b56a71c9453c883b13df714e86e1c1491818521c6482774ddb159e6",
-      "bytes": 26229
+      "sha256": "4949fbeb5b2cde985d46dfc7a9fb3d50ec2c3d17f450ad8da28cdf1c2fe3e9a2",
+      "bytes": 27156
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -65,8 +65,8 @@
     },
     "evidence/output/html/site/calibration-section-draft.html": {
       "source": "output/html/site/calibration-section-draft.html",
-      "sha256": "f8c41b28de6fcd1803d770b77c5d9b5857684d2ccf6e8d534c42343bbd088241",
-      "bytes": 2391071
+      "sha256": "a9351f4fa81b50ee32c91493edb6fffb1a2cccd201229682379be3ebf16230ac",
+      "bytes": 609257
     },
     "evidence/output/html/reports/baselines/view-baselines.html": {
       "source": "output/html/reports/baselines/view-baselines.html",
@@ -355,8 +355,8 @@
     },
     "evidence/output/html/site/scenario-design.html": {
       "source": "output/html/site/scenario-design.html",
-      "sha256": "3d44a0b6ee4a5bd66411a86242ee43a9300361e48d768a711d60f9df2aa665d7",
-      "bytes": 1986162
+      "sha256": "2769162bc68432fb08784f6afc25c9f9ae9e23625bf788417ed36c216e3e7c29",
+      "bytes": 624251
     },
     "evidence/output/html/site/findings.html": {
       "source": "output/html/site/findings.html",
@@ -965,7 +965,7 @@
     }
   },
   "inputs": {
-    "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
+    "web/evidence/sections.json": "0a2da321abdc57d0f072510e4ca25ce6cbf9b4709e1237c360056b160cd65bf5",
     "web/evidence/pages.json": "73b4215e15cce72273816a75e8c745d6241898b41192556e333991e4711b9c85",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
@@ -993,7 +993,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "e7ea415e3b56a71c9453c883b13df714e86e1c1491818521c6482774ddb159e6",
+    "web/evidence/section-tabs.json": "4949fbeb5b2cde985d46dfc7a9fb3d50ec2c3d17f450ad8da28cdf1c2fe3e9a2",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -1107,7 +1107,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "5fffce53f09234128e77c5bf13566da7559c410c1ffbf6c43512b1018772558f",
-    "coverage.json": "ca9c9e986b13cf6ff177d4325092086e67af81af5bd57dff8a971effc1446588",
+    "coverage.json": "dc42c0ec081e199c2545b4a5ae920cabc1a6a04f22d0cd8fa424096fe56cc4ab",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
