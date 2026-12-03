@@ -173,20 +173,11 @@
   {
     "id": "regime-grid-all",
     "section": "Analysis",
-    "title": "Regime grid \u2014 every condition explored (353 runs), contained by size only",
+    "title": "Regime grid \u2014 every condition explored (353 runs): rectangle or size only",
     "source": "output/html/tables/regime_grid_all.html",
-    "description": "The regime of each of the twelve interventions under every condition explored: who intervenes and who adjusts, both monies, the output-gap rule, the reserve floor, the finance stress scale, the indexed wage, and the 60 under the symmetric premium; with each intervention's paper, most common and second most common regime. One-sided premium (D-103). Contained: the South's value added moves by less than 0.003%.",
+    "description": "The regime of each of the twelve interventions under every condition explored, in two readings of 'contained' toggled by tabs. Rectangle (default): the South's value added moves by less than 0.003% and by less than 0.0004% per unit of primary demand shifted; the leverage cutoff lies in the widest empty gap of the joint distribution of the 60 North-intervener runs. Size only: less than 0.003%, a cutoff with neighbours 0.00299% and 0.00303%. With each intervention's paper, most common and second most common regime. One-sided premium (D-103).",
     "artifact": "evidence/output/html/tables/regime_grid_all.html",
     "href": "pages/regime-grid-all.html"
-  },
-  {
-    "id": "regime-grid-all-rect",
-    "section": "Analysis",
-    "title": "Regime grid \u2014 every condition explored (353 runs), contained by size and leverage",
-    "source": "output/html/tables/regime_grid_all_rect.html",
-    "description": "The same 353 tiles with contained redefined as a rectangle in size and leverage. Contained means the South barely responds both in total and per unit of what the intervention shifts: its value added moves by less than 0.003% and by less than 0.0004% per unit of primary demand shifted (0.024% of Southern value added per 1% of Northern gross output shifted). The leverage cutoff is not set by hand: it lies in the widest empty gap of the joint distribution of the 60 runs with the North intervening (between 0.00029% and 0.00053% per unit, 1.9 times apart), and the best straight boundary in log size and log leverage picks out the same eleven runs. Size alone has no such gap: at 0.003% its neighbours are 0.00299% and 0.00303%.",
-    "artifact": "evidence/output/html/tables/regime_grid_all_rect.html",
-    "href": "pages/regime-grid-all-rect.html"
   },
   {
     "id": "scenario-results-180",

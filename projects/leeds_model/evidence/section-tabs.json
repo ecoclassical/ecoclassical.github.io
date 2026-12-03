@@ -125,12 +125,8 @@
                 "page": "scenario-regimes-180"
               },
               {
-                "label": "Regime grid: size only",
+                "label": "Regime grid: rectangle | size",
                 "page": "regime-grid-all"
-              },
-              {
-                "label": "Regime grid: size × leverage",
-                "page": "regime-grid-all-rect"
               },
               {
                 "label": "Results",
