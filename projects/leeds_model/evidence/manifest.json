@@ -15,8 +15,8 @@
     },
     "main.mjs": {
       "source": "web/evidence/main.mjs",
-      "sha256": "6a0d89561417ed9f0caea815407df3d0c0105b8358acbc36f648dc20fe918ba7",
-      "bytes": 10443
+      "sha256": "288c70d943b47bd98c987dfb041970f758634d68ea1e16b7ab1ee63be5c912f8",
+      "bytes": 10701
     },
     "sections.json": {
       "source": "web/evidence/sections.json",
@@ -1107,7 +1107,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "5fffce53f09234128e77c5bf13566da7559c410c1ffbf6c43512b1018772558f",
-    "coverage.json": "010ccf81760339a1e98f2935b4e46e086cc4a117d6371b3f6d37e42176209451",
+    "coverage.json": "1e633a45160c5c8981f4ce25ee2b73529505a9f0381399c37ad5dd839ead1574",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
