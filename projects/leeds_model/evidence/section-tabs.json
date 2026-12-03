@@ -125,8 +125,12 @@
                 "page": "scenario-regimes-180"
               },
               {
-                "label": "Regime grid",
+                "label": "Regime grid: size only",
                 "page": "regime-grid-all"
+              },
+              {
+                "label": "Regime grid: size × leverage",
+                "page": "regime-grid-all-rect"
               },
               {
                 "label": "Results",
@@ -582,6 +586,26 @@
           "label": "Regime of each intervention under every condition explored",
           "page": "paper-figures",
           "native": "fig-regime-grid-all"
+        },
+        {
+          "label": "Regime of each intervention under every condition explored: contained by size and leverage",
+          "page": "paper-figures",
+          "native": "fig-regime-grid-all-rect"
+        },
+        {
+          "label": "Contained as a rectangle: the joint distribution of size and leverage",
+          "page": "paper-figures",
+          "native": "fig-contained-rectangle"
+        },
+        {
+          "label": "Size against leverage, North and South",
+          "page": "paper-figures",
+          "native": "fig-size-leverage-plane"
+        },
+        {
+          "label": "The South's change in value added and the 0.003% band",
+          "page": "paper-figures",
+          "native": "fig-tau-south-distribution"
         },
         {
           "label": "The price level: deflator and consumer price index",
