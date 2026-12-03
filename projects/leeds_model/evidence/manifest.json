@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
   "built_date": "2026-12-02",
-  "commit": "09e77cd0cf2d77af202a1f31540d4bb216c4d50a",
+  "commit": "ac603d271a4b96c371228afef77a5b1e7c360f31",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "9aefde9eb090972829a6d467bf9c97ecff77c3da1425e5d9f9c1eb6fb943985e",
-      "bytes": 26325
+      "sha256": "e2205594c6e509351639603abc85fd843a2a580c07e6da7acc64d0e17a78dfb7",
+      "bytes": 22927
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -285,8 +285,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "b74a95c0508c84decc47d725e367b454d2fe133b48bff0906dc750f6013eec02",
-      "bytes": 30570668
+      "sha256": "9f610a6b17ea6c14ed7493aaefa2ba949b02f074972e788ba7130b543baab976",
+      "bytes": 33330240
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -958,14 +958,14 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "9aefde9eb090972829a6d467bf9c97ecff77c3da1425e5d9f9c1eb6fb943985e",
+    "web/evidence/section-tabs.json": "e2205594c6e509351639603abc85fd843a2a580c07e6da7acc64d0e17a78dfb7",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "f3d99e9f0016e9da2d2a54d78cb4d6d57ff32f43c4059ca330a6fed89c897b1d",
+    "tools/site/generate_paper_pages.R": "3eb53ce1a46557736b5ccfea9f5f7ac819e2454e1f45e30a0296bcbd6e99bc34",
     "tools/site/generate_appendix_pages.py": "79f292fe81fae58ee19da4bad3629e68af73ee129df1c423eb173431ba0c95b6",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -1065,7 +1065,7 @@
   "publication_scope": "public",
   "generated_sha256": {
     "pages.json": "d1b779c3f3ca6a8fbfb279b9c0ca03cfcba762c9ba70b037a9a007053cedb570",
-    "coverage.json": "2705bdb73deca9a47957bd94d251a13508f9026b6347be154d9c9c242d771226",
+    "coverage.json": "a5621852883e7c85972346492bcd47ceb27513dc10067549528433aaa2324363",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",

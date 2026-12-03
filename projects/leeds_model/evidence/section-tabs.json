@@ -269,480 +269,403 @@
       "page": "version-comparison"
     }
   ],
-  "Figures": {
-    "tree": [
-      {
-        "label": "In the Paper",
-        "children": [
-          {
-            "label": "Index",
-            "children": [
-              {
-                "label": "Figure index",
-                "page": "paper-figures",
-                "native": "fig-paper-index"
-              }
-            ]
-          },
-          {
-            "label": "Figures 1–4 · introduction and model",
-            "children": [
-              {
-                "label": "Fig. 1 · Net positions",
-                "page": "paper-figures",
-                "native": "fig-net-positions"
-              },
-              {
-                "label": "Fig. 2 · Demand and imports",
-                "page": "paper-figures",
-                "native": "fig-demand-imports-paper"
-              },
-              {
-                "label": "Fig. 3 · Upstream (paper)",
-                "page": "paper-figures",
-                "native": "fig-leontief-paper"
-              },
-              {
-                "label": "Fig. 4 · Pair intensities",
-                "page": "paper-figures",
-                "native": "fig-pair-intensities"
-              }
-            ]
-          },
-          {
-            "label": "Figures 5–8 · interventions and regimes",
-            "children": [
-              {
-                "label": "Fig. 5 · Intervention effects",
-                "page": "paper-figures",
-                "native": "fig-results-48"
-              },
-              {
-                "label": "Fig. 6 · Regional response distributions",
-                "page": "paper-figures",
-                "native": "fig-regional-response-distributions"
-              },
-              {
-                "label": "Fig. 7 · North and South value added and regimes",
-                "page": "paper-figures",
-                "native": "fig-va-regimes-48"
-              },
-              {
-                "label": "Fig. 8 · Family highlights",
-                "page": "paper-figures",
-                "native": "fig-family-highlights-48"
-              }
-            ]
-          },
-          {
-            "label": "Figures 9–13 · adjustment and the trilemma",
-            "children": [
-              {
-                "label": "Fig. 9 · South content",
-                "page": "paper-figures",
-                "native": "fig-south-content-48"
-              },
-              {
-                "label": "Fig. 10 · Reserve-targeting against counter-cyclical rules",
-                "page": "paper-figures",
-                "native": "fig-countercyclical-paper"
-              },
-              {
-                "label": "Fig. 11 · ANOVA, block composition",
-                "page": "paper-figures",
-                "native": "fig-anova-60-within"
-              },
-              {
-                "label": "Fig. 12 · Who adjusts",
-                "page": "paper-figures",
-                "native": "fig-adjuster-law-48"
-              },
-              {
-                "label": "Fig. 13 · Trilemma",
-                "page": "paper-figures",
-                "native": "fig-trilemma-48"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "label": "In the Appendix",
-        "children": [
-          {
-            "label": "Stress scale",
-            "children": [
-              {
-                "label": "Fig. 14 · Financial channels along the stress scale",
-                "page": "paper-figures",
-                "native": "fig-stress-scale-channels"
-              },
-              {
-                "label": "Fig. 15 · Regimes along the stress scale",
-                "page": "paper-figures",
-                "native": "fig-stress-scale-regimes"
-              }
-            ]
-          },
-          {
-            "label": "Structure and networks",
-            "children": [
-              {
-                "label": "Fig. 16 · Dependency structure of the model",
-                "page": "paper-figures",
-                "native": "fig-dependency-graph"
-              },
-              {
-                "label": "Fig. 17 · Embodied networks",
-                "page": "paper-figures",
-                "native": "fig-networks"
-              }
-            ]
-          },
-          {
-            "label": "Asymmetries and emissions",
-            "children": [
-              {
-                "label": "Fig. 18 · Cross-border asymmetries",
-                "page": "paper-figures",
-                "native": "fig-cross-border-48"
-              },
-              {
-                "label": "Fig. 19 · Emission grid",
-                "page": "paper-figures",
-                "native": "fig-emis-impact"
-              }
-            ]
-          },
-          {
-            "label": "Clustering",
-            "children": [
-              {
-                "label": "Fig. 20 · Silhouettes: size against leverage",
-                "page": "paper-figures",
-                "native": "fig-silhouette-size-leverage"
-              },
-              {
-                "label": "Fig. 21 · Families",
-                "page": "paper-figures",
-                "native": "fig-ward-groups-48"
-              },
-              {
-                "label": "Fig. 22 · PCA",
-                "page": "paper-figures",
-                "native": "fig-pca-48"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "label": "Candidates",
-        "children": [
-          {
-            "label": "Value added per unit shifted",
-            "children": [
-              {
-                "label": "Value added per unit shifted: current prices and volume",
-                "page": "paper-figures",
-                "native": "fig-va-basis-leverage-2x2"
-              },
-              {
-                "label": "Value added per unit shifted: current prices against volume",
-                "page": "paper-figures",
-                "native": "fig-va-basis-leverage-scatter"
-              },
-              {
-                "label": "Value added per unit shifted: one scale",
-                "page": "paper-figures",
-                "native": "fig-va-basis-leverage-common"
-              },
-              {
-                "label": "Value added per unit shifted: zoom by intervention",
-                "page": "paper-figures",
-                "native": "fig-va-basis-leverage-by-intervention"
-              },
-              {
-                "label": "Value added per unit shifted: densities",
-                "page": "paper-figures",
-                "native": "fig-va-density-leverage"
-              }
-            ]
-          },
-          {
-            "label": "Leverage and scope",
-            "children": [
-              {
-                "label": "Leverage against scope",
-                "page": "paper-figures",
-                "native": "fig-va-leverage-scope-48"
-              },
-              {
-                "label": "Cross-border asymmetries per unit shifted",
-                "page": "paper-figures",
-                "native": "fig-cross-border-leverage-48"
-              },
-              {
-                "label": "The contained band: distribution of Southern value added",
-                "page": "paper-figures",
-                "native": "fig-leverage-threshold"
-              }
-            ]
-          },
-          {
-            "label": "Low-response core",
-            "children": [
-              {
-                "label": "Low-response core, zoom",
-                "page": "paper-figures",
-                "native": "fig-core-zoom-48"
-              },
-              {
-                "label": "Low-response core, Ward tree",
-                "page": "paper-figures",
-                "native": "fig-core-dendrogram-24"
-              }
-            ]
-          },
-          {
-            "label": "Clustering",
-            "children": [
-              {
-                "label": "Ward tree on leverage",
-                "page": "paper-figures",
-                "native": "fig-leverage-tree"
-              },
-              {
-                "label": "Ward tree on size",
-                "page": "paper-figures",
-                "native": "fig-leverage-tree-size"
-              },
-              {
-                "label": "Size and leverage groupings compared",
-                "page": "paper-figures",
-                "native": "fig-leverage-agreement"
-              },
-              {
-                "label": "The families on the leverage plane",
-                "page": "paper-figures",
-                "native": "fig-leverage-plane"
-              },
-              {
-                "label": "Ward cuts on size and leverage: silhouettes by k",
-                "page": "paper-figures",
-                "native": "fig-leverage-silhouette"
-              }
-            ]
-          },
-          {
-            "label": "Finance and stress",
-            "children": [
-              {
-                "label": "Value-added plane along the stress scale",
-                "page": "paper-figures",
-                "native": "fig-stress-scale-plane"
-              },
-              {
-                "label": "Stressed against finance-off: the sign plane",
-                "page": "paper-figures",
-                "native": "fig-stress-sign-plane"
-              },
-              {
-                "label": "Stressed against finance-off: response distributions",
-                "page": "paper-figures",
-                "native": "fig-stress-leverage-distributions"
-              }
-            ]
-          },
-          {
-            "label": "Reserve floor and the wage closure",
-            "children": [
-              {
-                "label": "What a reserve floor costs",
-                "page": "paper-figures",
-                "native": "fig-reserve-floor-responses"
-              },
-              {
-                "label": "The Prebisch-core test: money wage pinned or indexed",
-                "page": "paper-figures",
-                "native": "fig-wage-index-scatter"
-              }
-            ]
-          },
-          {
-            "label": "ANOVA",
-            "children": [
-              {
-                "label": "Analysis of variance",
-                "page": "paper-figures",
-                "native": "fig-anova-48"
-              },
-              {
-                "label": "ANOVA, 48 + 24 runs",
-                "page": "paper-figures",
-                "native": "fig-anova-48-old"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "label": "Not in the Paper",
-        "children": [
-          {
-            "label": "Channels and imports",
-            "children": [
-              {
-                "label": "Channel volumes (paper)",
-                "page": "paper-figures",
-                "native": "fig-demand-structure-paper"
-              },
-              {
-                "label": "Imports (paper)",
-                "page": "paper-figures",
-                "native": "fig-import-decomp-paper"
-              },
-              {
-                "label": "Channel volumes",
-                "page": "paper-figures",
-                "native": "fig-channel-volumes"
-              },
-              {
-                "label": "Import decomposition",
-                "page": "paper-figures",
-                "native": "fig-import-decomp"
-              }
-            ]
-          },
-          {
-            "label": "Response profiles and effects",
-            "children": [
-              {
-                "label": "Response profile",
-                "page": "paper-figures",
-                "native": "fig-response-profile-48"
-              },
-              {
-                "label": "Effects by regime group",
-                "page": "paper-figures",
-                "native": "fig-effects-split-48"
-              },
-              {
-                "label": "Response profile, four panels",
-                "page": "paper-figures",
-                "native": "fig-response-profile-rules-48"
-              },
-              {
-                "label": "Effects, all rules",
-                "page": "paper-figures",
-                "native": "fig-results-rules-48"
-              },
-              {
-                "label": "Regime grid",
-                "page": "paper-figures",
-                "native": "fig-regime-grid-48"
-              }
-            ]
-          },
-          {
-            "label": "Regimes",
-            "children": [
-              {
-                "label": "Regime counts",
-                "page": "paper-figures",
-                "native": "fig-regime-counts-48"
-              },
-              {
-                "label": "North and South value added",
-                "page": "paper-figures",
-                "native": "fig-value-added-regimes-scatter"
-              }
-            ]
-          },
-          {
-            "label": "Ecological outcomes",
-            "children": [
-              {
-                "label": "Extraction vs CO2",
-                "page": "paper-figures",
-                "native": "fig-extraction-co2-48"
-              },
-              {
-                "label": "Material grid",
-                "page": "paper-figures",
-                "native": "fig-mat-impact"
-              },
-              {
-                "label": "Land grid",
-                "page": "paper-figures",
-                "native": "fig-land-impact"
-              },
-              {
-                "label": "Water grid",
-                "page": "paper-figures",
-                "native": "fig-water-impact"
-              }
-            ]
-          },
-          {
-            "label": "Networks and trade structure",
-            "children": [
-              {
-                "label": "Industry network",
-                "page": "paper-figures",
-                "native": "fig-industry-network"
-              },
-              {
-                "label": "Upstream requirements",
-                "page": "paper-figures",
-                "native": "fig-upstream"
-              },
-              {
-                "label": "Channel reach",
-                "page": "paper-figures",
-                "native": "fig-portfolio"
-              },
-              {
-                "label": "Embodied balance",
-                "page": "paper-figures",
-                "native": "fig-embodied-48"
-              }
-            ]
-          },
-          {
-            "label": "Comparisons and earlier versions",
-            "children": [
-              {
-                "label": "Intervening region",
-                "page": "paper-figures",
-                "native": "fig-comparison-eu"
-              },
-              {
-                "label": "Partner region",
-                "page": "paper-figures",
-                "native": "fig-comparison-row"
-              },
-              {
-                "label": "Cross-border responses",
-                "page": "paper-figures",
-                "native": "fig-cross-border"
-              },
-              {
-                "label": "Pair intensities, North/South (earlier version)",
-                "page": "paper-figures",
-                "native": "fig-pair-intensities-ns"
-              },
-              {
-                "label": "Families, unannotated",
-                "page": "paper-figures",
-                "native": "fig-ward-48"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
+  "Figures": [
+    {
+      "label": "In the Paper",
+      "children": [
+        {
+          "label": "Figure index",
+          "page": "paper-figures",
+          "native": "fig-paper-index"
+        },
+        {
+          "label": "Fig. 1 · Net positions",
+          "page": "paper-figures",
+          "native": "fig-net-positions"
+        },
+        {
+          "label": "Fig. 2 · Demand and imports",
+          "page": "paper-figures",
+          "native": "fig-demand-imports-paper"
+        },
+        {
+          "label": "Fig. 3 · Upstream (paper)",
+          "page": "paper-figures",
+          "native": "fig-leontief-paper"
+        },
+        {
+          "label": "Fig. 4 · Pair intensities",
+          "page": "paper-figures",
+          "native": "fig-pair-intensities"
+        },
+        {
+          "label": "Fig. 5 · Intervention effects",
+          "page": "paper-figures",
+          "native": "fig-results-48"
+        },
+        {
+          "label": "Fig. 6 · Regional response distributions",
+          "page": "paper-figures",
+          "native": "fig-regional-response-distributions"
+        },
+        {
+          "label": "Fig. 7 · North and South value added and regimes",
+          "page": "paper-figures",
+          "native": "fig-va-regimes-48"
+        },
+        {
+          "label": "Fig. 8 · Family highlights",
+          "page": "paper-figures",
+          "native": "fig-family-highlights-48"
+        },
+        {
+          "label": "Fig. 9 · South content",
+          "page": "paper-figures",
+          "native": "fig-south-content-48"
+        },
+        {
+          "label": "Fig. 10 · Reserve-targeting against counter-cyclical rules",
+          "page": "paper-figures",
+          "native": "fig-countercyclical-paper"
+        },
+        {
+          "label": "Fig. 11 · ANOVA, block composition",
+          "page": "paper-figures",
+          "native": "fig-anova-60-within"
+        },
+        {
+          "label": "Fig. 12 · Who adjusts",
+          "page": "paper-figures",
+          "native": "fig-adjuster-law-48"
+        },
+        {
+          "label": "Fig. 13 · Trilemma",
+          "page": "paper-figures",
+          "native": "fig-trilemma-48"
+        }
+      ]
+    },
+    {
+      "label": "In the Appendix",
+      "children": [
+        {
+          "label": "Fig. 14 · Financial channels along the stress scale",
+          "page": "paper-figures",
+          "native": "fig-stress-scale-channels"
+        },
+        {
+          "label": "Fig. 15 · Regimes along the stress scale",
+          "page": "paper-figures",
+          "native": "fig-stress-scale-regimes"
+        },
+        {
+          "label": "Fig. 16 · Dependency structure of the model",
+          "page": "paper-figures",
+          "native": "fig-dependency-graph"
+        },
+        {
+          "label": "Fig. 17 · Embodied networks",
+          "page": "paper-figures",
+          "native": "fig-networks"
+        },
+        {
+          "label": "Fig. 18 · Cross-border asymmetries",
+          "page": "paper-figures",
+          "native": "fig-cross-border-48"
+        },
+        {
+          "label": "Fig. 19 · Emission grid",
+          "page": "paper-figures",
+          "native": "fig-emis-impact"
+        },
+        {
+          "label": "Fig. 20 · Silhouettes: size against leverage",
+          "page": "paper-figures",
+          "native": "fig-silhouette-size-leverage"
+        },
+        {
+          "label": "Fig. 21 · Families",
+          "page": "paper-figures",
+          "native": "fig-ward-groups-48"
+        },
+        {
+          "label": "Fig. 22 · PCA",
+          "page": "paper-figures",
+          "native": "fig-pca-48"
+        }
+      ]
+    },
+    {
+      "label": "Candidates",
+      "children": [
+        {
+          "label": "Leverage against scope",
+          "page": "paper-figures",
+          "native": "fig-va-leverage-scope-48"
+        },
+        {
+          "label": "Low-response core, zoom",
+          "page": "paper-figures",
+          "native": "fig-core-zoom-48"
+        },
+        {
+          "label": "Low-response core, Ward tree",
+          "page": "paper-figures",
+          "native": "fig-core-dendrogram-24"
+        },
+        {
+          "label": "Value added per unit shifted: current prices and volume",
+          "page": "paper-figures",
+          "native": "fig-va-basis-leverage-2x2"
+        },
+        {
+          "label": "Value added per unit shifted: current prices against volume",
+          "page": "paper-figures",
+          "native": "fig-va-basis-leverage-scatter"
+        },
+        {
+          "label": "Value added per unit shifted: one scale",
+          "page": "paper-figures",
+          "native": "fig-va-basis-leverage-common"
+        },
+        {
+          "label": "Value added per unit shifted: zoom by intervention",
+          "page": "paper-figures",
+          "native": "fig-va-basis-leverage-by-intervention"
+        },
+        {
+          "label": "Ward tree on leverage",
+          "page": "paper-figures",
+          "native": "fig-leverage-tree"
+        },
+        {
+          "label": "Ward tree on size",
+          "page": "paper-figures",
+          "native": "fig-leverage-tree-size"
+        },
+        {
+          "label": "Size and leverage groupings compared",
+          "page": "paper-figures",
+          "native": "fig-leverage-agreement"
+        },
+        {
+          "label": "The families on the leverage plane",
+          "page": "paper-figures",
+          "native": "fig-leverage-plane"
+        },
+        {
+          "label": "The contained band: distribution of Southern value added",
+          "page": "paper-figures",
+          "native": "fig-leverage-threshold"
+        },
+        {
+          "label": "Value added per unit shifted: densities",
+          "page": "paper-figures",
+          "native": "fig-va-density-leverage"
+        },
+        {
+          "label": "Cross-border asymmetries per unit shifted",
+          "page": "paper-figures",
+          "native": "fig-cross-border-leverage-48"
+        },
+        {
+          "label": "The Prebisch-core test: money wage pinned or indexed",
+          "page": "paper-figures",
+          "native": "fig-wage-index-scatter"
+        },
+        {
+          "label": "Value-added plane along the stress scale",
+          "page": "paper-figures",
+          "native": "fig-stress-scale-plane"
+        },
+        {
+          "label": "Value added at current prices against volume",
+          "page": "paper-figures",
+          "native": "fig-va-basis-48"
+        },
+        {
+          "label": "Value added at current prices against volume (regime at current prices)",
+          "page": "paper-figures",
+          "native": "fig-va-basis-48-current"
+        },
+        {
+          "label": "The price channel: premium, rate of profit, prices, wage share",
+          "page": "paper-figures",
+          "native": "fig-price-channel-60"
+        },
+        {
+          "label": "Regime of each intervention under every condition explored",
+          "page": "paper-figures",
+          "native": "fig-regime-grid-all"
+        },
+        {
+          "label": "The price level: deflator and consumer price index",
+          "page": "paper-figures",
+          "native": "fig-price-level-hist-48"
+        },
+        {
+          "label": "How often each intervention lands in each regime",
+          "page": "paper-figures",
+          "native": "fig-regime-counts-all"
+        },
+        {
+          "label": "Stressed against finance-off: the sign plane",
+          "page": "paper-figures",
+          "native": "fig-stress-sign-plane"
+        },
+        {
+          "label": "Stressed against finance-off: response distributions",
+          "page": "paper-figures",
+          "native": "fig-stress-leverage-distributions"
+        },
+        {
+          "label": "Analysis of variance",
+          "page": "paper-figures",
+          "native": "fig-anova-48"
+        },
+        {
+          "label": "ANOVA, 48 + 24 runs",
+          "page": "paper-figures",
+          "native": "fig-anova-48-old"
+        },
+        {
+          "label": "Ward cuts on size and leverage: silhouettes by k",
+          "page": "paper-figures",
+          "native": "fig-leverage-silhouette"
+        },
+        {
+          "label": "What a reserve floor costs",
+          "page": "paper-figures",
+          "native": "fig-reserve-floor-responses"
+        }
+      ]
+    },
+    {
+      "label": "Not in the Paper",
+      "children": [
+        {
+          "label": "Channel volumes (paper)",
+          "page": "paper-figures",
+          "native": "fig-demand-structure-paper"
+        },
+        {
+          "label": "Imports (paper)",
+          "page": "paper-figures",
+          "native": "fig-import-decomp-paper"
+        },
+        {
+          "label": "Response profile",
+          "page": "paper-figures",
+          "native": "fig-response-profile-48"
+        },
+        {
+          "label": "Effects by regime group",
+          "page": "paper-figures",
+          "native": "fig-effects-split-48"
+        },
+        {
+          "label": "Response profile, four panels",
+          "page": "paper-figures",
+          "native": "fig-response-profile-rules-48"
+        },
+        {
+          "label": "Extraction vs CO2",
+          "page": "paper-figures",
+          "native": "fig-extraction-co2-48"
+        },
+        {
+          "label": "Industry network",
+          "page": "paper-figures",
+          "native": "fig-industry-network"
+        },
+        {
+          "label": "North and South value added",
+          "page": "paper-figures",
+          "native": "fig-value-added-regimes-scatter"
+        },
+        {
+          "label": "Regime grid",
+          "page": "paper-figures",
+          "native": "fig-regime-grid-48"
+        },
+        {
+          "label": "Regime counts",
+          "page": "paper-figures",
+          "native": "fig-regime-counts-48"
+        },
+        {
+          "label": "Effects, all rules",
+          "page": "paper-figures",
+          "native": "fig-results-rules-48"
+        },
+        {
+          "label": "Pair intensities, North/South (earlier version)",
+          "page": "paper-figures",
+          "native": "fig-pair-intensities-ns"
+        },
+        {
+          "label": "Embodied balance",
+          "page": "paper-figures",
+          "native": "fig-embodied-48"
+        },
+        {
+          "label": "Families, unannotated",
+          "page": "paper-figures",
+          "native": "fig-ward-48"
+        },
+        {
+          "label": "Channel volumes",
+          "page": "paper-figures",
+          "native": "fig-channel-volumes"
+        },
+        {
+          "label": "Import decomposition",
+          "page": "paper-figures",
+          "native": "fig-import-decomp"
+        },
+        {
+          "label": "Upstream requirements",
+          "page": "paper-figures",
+          "native": "fig-upstream"
+        },
+        {
+          "label": "Channel reach",
+          "page": "paper-figures",
+          "native": "fig-portfolio"
+        },
+        {
+          "label": "Material grid",
+          "page": "paper-figures",
+          "native": "fig-mat-impact"
+        },
+        {
+          "label": "Land grid",
+          "page": "paper-figures",
+          "native": "fig-land-impact"
+        },
+        {
+          "label": "Water grid",
+          "page": "paper-figures",
+          "native": "fig-water-impact"
+        },
+        {
+          "label": "Cross-border responses",
+          "page": "paper-figures",
+          "native": "fig-cross-border"
+        },
+        {
+          "label": "Intervening region",
+          "page": "paper-figures",
+          "native": "fig-comparison-eu"
+        },
+        {
+          "label": "Partner region",
+          "page": "paper-figures",
+          "native": "fig-comparison-row"
+        }
+      ]
+    }
+  ],
   "Tables": [
     {
       "label": "Scenario Highlights",
