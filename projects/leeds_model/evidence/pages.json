@@ -175,7 +175,7 @@
     "section": "Analysis",
     "title": "Regime grid \u2014 every condition explored (353 runs): rectangle or size only",
     "source": "output/html/tables/regime_grid_all.html",
-    "description": "The regime of each of the twelve interventions under every condition explored, in two readings of 'contained' toggled by tabs. Rectangle (default): the South's value added moves by less than 0.003% and by less than 0.0004% per unit of primary demand shifted; the leverage cutoff lies in the widest empty gap of the joint distribution of the 60 North-intervener runs. Size only: less than 0.003%, a cutoff with neighbours 0.00299% and 0.00303%. With each intervention's paper, most common and second most common regime. One-sided premium (D-103).",
+    "description": "The regime of each of the twelve interventions under every condition explored, in two readings of 'contained' toggled by tabs. Rectangle (default): the South's value added moves by less than 0.00275% and by less than 0.0004% per unit of primary demand shifted (the size side at 0.00275% so the runs at 0.00299% and 0.00303% read as outside; same tiles as 0.003%); the leverage cutoff lies in the widest empty gap of the joint distribution of the 60 North-intervener runs. Size only: less than 0.003%, a cutoff with neighbours 0.00299% and 0.00303%. With each intervention's paper, most common and second most common regime. One-sided premium (D-103).",
     "artifact": "evidence/output/html/tables/regime_grid_all.html",
     "href": "pages/regime-grid-all.html"
   },
