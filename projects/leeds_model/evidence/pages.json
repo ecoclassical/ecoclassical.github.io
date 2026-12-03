@@ -468,6 +468,15 @@
     "href": "pages/paper-figures.html"
   },
   {
+    "id": "figure-inventory",
+    "section": "Figures",
+    "title": "Figure inventory \u2014 every figure made, and where it is used",
+    "source": "output/html/tables/figure_inventory.html",
+    "description": "One row per figure under figures/: whether it is in the paper (and its number), a candidate on the Figures page, on another site page, not on the site, or slides; the script that writes it, its formats and date, and the author's decision.",
+    "artifact": "evidence/output/html/tables/figure_inventory.html",
+    "href": "pages/figure-inventory.html"
+  },
+  {
     "id": "paper-appendices",
     "section": "Appendices",
     "title": "Supplementary appendices",

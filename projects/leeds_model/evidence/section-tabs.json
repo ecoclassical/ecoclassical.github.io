@@ -350,6 +350,15 @@
       ]
     },
     {
+      "label": "Inventory",
+      "children": [
+        {
+          "label": "All figures",
+          "page": "figure-inventory"
+        }
+      ]
+    },
+    {
       "label": "In the Appendix",
       "children": [
         {

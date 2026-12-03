@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "4c1ca10545dc20e5565b400fd71926413880b424351612df3a31e138859ef030",
-      "bytes": 23041
+      "sha256": "7ad2b7bd9284b245942fd54aaa86f04138c21cefd6afe83b65cb46f9bfe375bb",
+      "bytes": 23201
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -292,6 +292,11 @@
       "source": "output/html/site/paper-figures.html",
       "sha256": "9f610a6b17ea6c14ed7493aaefa2ba949b02f074972e788ba7130b543baab976",
       "bytes": 33330240
+    },
+    "evidence/output/html/tables/figure_inventory.html": {
+      "source": "output/html/tables/figure_inventory.html",
+      "sha256": "86068e11964ead73f7ffedf515aefffc8e377c76c71d9e2a9328285db53effd4",
+      "bytes": 216789
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -936,7 +941,7 @@
   },
   "inputs": {
     "web/evidence/sections.json": "7c0c54e144510c1e647304b0a5861e1afcad69c009a34434eac6e91abec9a6a9",
-    "web/evidence/pages.json": "f155bfe9af11bd4fcc42fb50847eaba491bfda83b9d84c808546788924473989",
+    "web/evidence/pages.json": "62e8de7f061ce64d3f73e2ab669889c812b61de720134c674148597823551454",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -963,7 +968,7 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "4c1ca10545dc20e5565b400fd71926413880b424351612df3a31e138859ef030",
+    "web/evidence/section-tabs.json": "7ad2b7bd9284b245942fd54aaa86f04138c21cefd6afe83b65cb46f9bfe375bb",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
@@ -1049,6 +1054,7 @@
     "pages/synthesis.html",
     "pages/closure-description.html",
     "pages/paper-figures.html",
+    "pages/figure-inventory.html",
     "pages/paper-appendices.html",
     "pages/tables-scenario-highlights.html",
     "pages/tables-regime-table.html",
@@ -1070,8 +1076,8 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "5c6e4c901668161c8554932e63ed9a07384dc42f8c1f81103b0c7ad6f2960fd2",
-    "coverage.json": "3e1d9b12229fd04d5450433b2164a525a475379727a00a90b9f9c0e71654a02e",
+    "pages.json": "60d174232ecf6067d27d2c7d38933a91a8fee9d9c48e67eddefda0141da76632",
+    "coverage.json": "7e49cf7398999c682dc67e05de754577c36eabfe1dd1ddb9f58312a7b9fb388d",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -1124,6 +1130,7 @@
     "pages/synthesis.html": "3fa7b3c0169d0829f800df447135a323525d809bb227119fe65703f3db628967",
     "pages/closure-description.html": "c23ce0e70e4c68672febd09181f86458d6ae184d597aed31bb72be4ea60f8148",
     "pages/paper-figures.html": "d3090940649ffba1034d6d210738c402cc36352aa328d67d5d09ce29c331a197",
+    "pages/figure-inventory.html": "5aa18c999bbda675de97b742d41fac88ab7b8dcd5a970f15a2b4d79cdaba32fd",
     "pages/paper-appendices.html": "4e083195fa73dd46bea234e72a4b82449354f6a6a90e3924d7f7b76665f87ecc",
     "pages/tables-scenario-highlights.html": "3fab94160604b4f555e45a93c768977e1b630927ed643da4c8808f3e394c41a3",
     "pages/tables-regime-table.html": "1792e33823c6396e04cf3d865a083a99368149a54a5c9585579f7373b3702938",
