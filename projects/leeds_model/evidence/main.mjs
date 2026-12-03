@@ -16,8 +16,8 @@ async function start(){
   menu.className='section-menu';
   menu.open=!matchMedia('(max-width:680px)').matches;
   const summary=document.createElement('summary');
-  summary.textContent='Navigation';
-  menu.append(summary,document.querySelector('[data-section-navigation]'));
+  summary.textContent=page.section;
+  menu.append(summary);
   const variantsMenu=document.querySelector('.variant-toggle');
   if(variantsMenu)menu.append(variantsMenu);
   const renderItems=(items,parent)=>{
