@@ -315,8 +315,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "9d204c7ec11ec96932e8dcb888a847d5d0cc3d7fc643dd741e409f67150fa0bb",
-      "bytes": 35187498
+      "sha256": "8202f8dca86fddf509049459723e9c61d7a5e5c02d69311951bdb8bd80be615a",
+      "bytes": 35186850
     },
     "evidence/output/html/tables/figure_inventory.html": {
       "source": "output/html/tables/figure_inventory.html",
