@@ -385,19 +385,19 @@
       "label": "In the Paper",
       "children": [
         {
-          "label": "Figure index",
+          "label": "Manuscript figure tracker",
           "page": "paper-figures",
           "native": "fig-paper-index"
         },
         {
-          "label": "Fig. 1 · Net positions",
+          "label": "Fig. 1 · Embodied networks",
           "page": "paper-figures",
-          "native": "fig-net-positions"
+          "native": "fig-networks"
         },
         {
-          "label": "Fig. 2 · Demand and imports",
+          "label": "Fig. 2 · Net positions",
           "page": "paper-figures",
-          "native": "fig-demand-imports-paper"
+          "native": "fig-net-positions"
         },
         {
           "label": "Fig. 3 · Upstream (paper)",
@@ -405,52 +405,62 @@
           "native": "fig-leontief-paper"
         },
         {
-          "label": "Fig. 4 · Pair intensities",
+          "label": "Fig. 4 · Demand and imports",
+          "page": "paper-figures",
+          "native": "fig-demand-imports-paper"
+        },
+        {
+          "label": "Fig. 5 · Pair intensities",
           "page": "paper-figures",
           "native": "fig-pair-intensities"
         },
         {
-          "label": "Fig. 5 · Intervention effects",
-          "page": "paper-figures",
-          "native": "fig-results-48"
-        },
-        {
-          "label": "Fig. 6 · Regional response distributions",
-          "page": "paper-figures",
-          "native": "fig-regional-response-distributions"
-        },
-        {
-          "label": "Fig. 7 · North and South value added and regimes",
+          "label": "Fig. 6 · North and South value added and regimes",
           "page": "paper-figures",
           "native": "fig-va-regimes-48"
         },
         {
-          "label": "Fig. 8 · Family highlights",
+          "label": "Fig. 7 · How often each intervention lands in each regime",
+          "page": "paper-figures",
+          "native": "fig-regime-counts-all"
+        },
+        {
+          "label": "Fig. 8 · Intervention effects",
+          "page": "paper-figures",
+          "native": "fig-results-48"
+        },
+        {
+          "label": "Fig. 9 · Regional response distributions",
+          "page": "paper-figures",
+          "native": "fig-regional-response-distributions"
+        },
+        {
+          "label": "Fig. 10 · Family highlights",
           "page": "paper-figures",
           "native": "fig-family-highlights-48"
         },
         {
-          "label": "Fig. 9 · South content",
+          "label": "Fig. 11 · South content",
           "page": "paper-figures",
           "native": "fig-south-content-48"
         },
         {
-          "label": "Fig. 10 · Reserve-targeting against counter-cyclical rules",
+          "label": "Fig. 12 · Reserve-targeting against counter-cyclical rules",
           "page": "paper-figures",
           "native": "fig-countercyclical-paper"
         },
         {
-          "label": "Fig. 11 · ANOVA, block composition",
+          "label": "Fig. 13 · ANOVA, block composition",
           "page": "paper-figures",
           "native": "fig-anova-60-within"
         },
         {
-          "label": "Fig. 12 · Who adjusts",
+          "label": "Fig. 14 · Who adjusts",
           "page": "paper-figures",
           "native": "fig-adjuster-law-48"
         },
         {
-          "label": "Fig. 13 · Trilemma",
+          "label": "Fig. 15 · Trilemma",
           "page": "paper-figures",
           "native": "fig-trilemma-48"
         }
@@ -460,49 +470,54 @@
       "label": "In the Appendix",
       "children": [
         {
-          "label": "Fig. 14 · Financial channels along the stress scale",
+          "label": "Fig. 16 · Financial channels along the stress scale",
           "page": "paper-figures",
           "native": "fig-stress-scale-channels"
         },
         {
-          "label": "Fig. 15 · Regimes along the stress scale",
+          "label": "Fig. 17 · Regimes along the stress scale",
           "page": "paper-figures",
           "native": "fig-stress-scale-regimes"
         },
         {
-          "label": "Fig. 16 · Dependency structure of the model",
+          "label": "Fig. 18 · Dependency structure of the model",
           "page": "paper-figures",
           "native": "fig-dependency-graph"
         },
         {
-          "label": "Fig. 17 · Embodied networks",
-          "page": "paper-figures",
-          "native": "fig-networks"
-        },
-        {
-          "label": "Fig. 18 · Cross-border asymmetries",
+          "label": "Fig. 19 · Cross-border asymmetries",
           "page": "paper-figures",
           "native": "fig-cross-border-48"
         },
         {
-          "label": "Fig. 19 · Emission grid",
+          "label": "Fig. 20 · Emission grid",
           "page": "paper-figures",
           "native": "fig-emis-impact"
         },
         {
-          "label": "Fig. 20 · Silhouettes: size against leverage",
+          "label": "Fig. 21 · Silhouettes: size against leverage",
           "page": "paper-figures",
           "native": "fig-silhouette-size-leverage"
         },
         {
-          "label": "Fig. 21 · Families",
+          "label": "Fig. 22 · Families",
           "page": "paper-figures",
           "native": "fig-ward-groups-48"
         },
         {
-          "label": "Fig. 22 · PCA",
+          "label": "Fig. 23 · PCA",
           "page": "paper-figures",
           "native": "fig-pca-48"
+        },
+        {
+          "label": "Fig. 24 · Contained as a rectangle: the joint distribution of size and leverage",
+          "page": "paper-figures",
+          "native": "fig-contained-rectangle"
+        },
+        {
+          "label": "Fig. 25 · Regime of each intervention under every condition explored: contained by size and leverage",
+          "page": "paper-figures",
+          "native": "fig-regime-grid-all-rect"
         }
       ]
     },
@@ -610,16 +625,6 @@
           "native": "fig-regime-grid-all"
         },
         {
-          "label": "Regime of each intervention under every condition explored: contained by size and leverage",
-          "page": "paper-figures",
-          "native": "fig-regime-grid-all-rect"
-        },
-        {
-          "label": "Contained as a rectangle: the joint distribution of size and leverage",
-          "page": "paper-figures",
-          "native": "fig-contained-rectangle"
-        },
-        {
           "label": "Size against leverage, North and South",
           "page": "paper-figures",
           "native": "fig-size-leverage-plane"
@@ -633,11 +638,6 @@
           "label": "The price level: deflator and consumer price index",
           "page": "paper-figures",
           "native": "fig-price-level-hist-48"
-        },
-        {
-          "label": "How often each intervention lands in each regime",
-          "page": "paper-figures",
-          "native": "fig-regime-counts-all"
         },
         {
           "label": "Stressed against finance-off: the sign plane",
@@ -798,6 +798,11 @@
     }
   ],
   "Tables": [
+    {
+      "label": "Manuscript table tracker",
+      "page": "paper-tables",
+      "native": "tab-paper-index"
+    },
     {
       "label": "Scenario Highlights",
       "page": "tables-scenario-highlights"

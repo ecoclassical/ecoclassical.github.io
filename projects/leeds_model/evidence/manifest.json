@@ -25,8 +25,8 @@
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "4949fbeb5b2cde985d46dfc7a9fb3d50ec2c3d17f450ad8da28cdf1c2fe3e9a2",
-      "bytes": 27156
+      "sha256": "ad165a2d94a87d8d091b43a002cf0c912c1ca891089346defbaf6d70a734a6ab",
+      "bytes": 27322
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -315,8 +315,8 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "6366d7e9541b9629775d9bde8f5fc24c4f331dc338691646031d6c5a1444bf8a",
-      "bytes": 35316214
+      "sha256": "3af6ff7fd0567b6129576f5da2051766ddcfdb12d84706e8b345649222870010",
+      "bytes": 35054287
     },
     "evidence/output/html/tables/figure_inventory.html": {
       "source": "output/html/tables/figure_inventory.html",
@@ -330,8 +330,8 @@
     },
     "evidence/output/html/site/paper-tables.html": {
       "source": "output/html/site/paper-tables.html",
-      "sha256": "0fc3627e14d7e1150b759ddb553fb592ee8fb55ed099f377fe9880214c277845",
-      "bytes": 134229
+      "sha256": "3566e718e23952fd3d07709d90a7b84157c57d5fb0419bfb108e1009a02ff441",
+      "bytes": 142576
     },
     "evidence/output/html/reports/2026-10-08-monetary-rank-by-workbook-2x2-openfixg.html": {
       "source": "output/html/reports/2026-10-08-monetary-rank-by-workbook-2x2-openfixg.html",
@@ -1106,7 +1106,7 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "5fffce53f09234128e77c5bf13566da7559c410c1ffbf6c43512b1018772558f",
+    "pages.json": "d99c558c67f2f76314331f96bacf6213fb1dcc90233f28b5b59156b1f057f17c",
     "coverage.json": "1e633a45160c5c8981f4ce25ee2b73529505a9f0381399c37ad5dd839ead1574",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
