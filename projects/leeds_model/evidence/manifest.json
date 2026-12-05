@@ -1,7 +1,7 @@
 {
   "working_tree_dirty": true,
-  "built_date": "2026-12-03",
-  "commit": "e804392ae4c984d3e90b00c08a755bbbd2f7bd3c",
+  "built_date": "2026-12-05",
+  "commit": "17f82af745dddebd8e11d9ebbeaf3a934619e20a",
   "files": {
     "index.html": {
       "source": "web/evidence/index.html",
@@ -15,18 +15,18 @@
     },
     "main.mjs": {
       "source": "web/evidence/main.mjs",
-      "sha256": "288c70d943b47bd98c987dfb041970f758634d68ea1e16b7ab1ee63be5c912f8",
-      "bytes": 10701
+      "sha256": "48fa88567830a5fe874b3d78a5a8525dcb7c24b950fb3c3dbc8302f85173e9f4",
+      "bytes": 10795
     },
     "sections.json": {
       "source": "web/evidence/sections.json",
-      "sha256": "0a2da321abdc57d0f072510e4ca25ce6cbf9b4709e1237c360056b160cd65bf5",
-      "bytes": 152
+      "sha256": "5d02906e466182bf9e617cfa4f6c1fcf02f02d2628feee00a5a0f278d4754903",
+      "bytes": 175
     },
     "section-tabs.json": {
       "source": "web/evidence/section-tabs.json",
-      "sha256": "ad165a2d94a87d8d091b43a002cf0c912c1ca891089346defbaf6d70a734a6ab",
-      "bytes": 27322
+      "sha256": "5691a06e2bf17405d900ae7bd9746f095a3599767b5fe3c616bda6a54fac630e",
+      "bytes": 28083
     },
     "simulation-manifest.json": {
       "source": "output/calibration/simulation_manifest_20261012_hf.json",
@@ -140,7 +140,7 @@
     },
     "evidence/output/html/site/analysis-adjustment.html": {
       "source": "output/html/site/analysis-adjustment.html",
-      "sha256": "cb7716374439a98d364b01951e2bbbd5c812fccd4056110eace3bb27792ba34a",
+      "sha256": "1a92775ebb27c7509b32081ea11dd3d7e5a6fec605186418ab728dbda5bdaebd",
       "bytes": 5807203
     },
     "evidence/output/html/site/analysis-visuals.html": {
@@ -315,13 +315,13 @@
     },
     "evidence/output/html/site/paper-figures.html": {
       "source": "output/html/site/paper-figures.html",
-      "sha256": "8202f8dca86fddf509049459723e9c61d7a5e5c02d69311951bdb8bd80be615a",
-      "bytes": 35186850
+      "sha256": "5638f3701cdb52237836ae7f14bd8927862b3e9f5584a996bfd8e944161ce28b",
+      "bytes": 35933961
     },
     "evidence/output/html/tables/figure_inventory.html": {
       "source": "output/html/tables/figure_inventory.html",
-      "sha256": "ac6396f0c05b2764290e3107063b8cc1739932286af5172c40dec65b01b3d823",
-      "bytes": 216789
+      "sha256": "49ee2e2d2e06314db07b826d0663f8f9a67dcbdb8256b154ae31f4421fd2eac5",
+      "bytes": 233297
     },
     "evidence/output/html/site/paper-appendices.html": {
       "source": "output/html/site/paper-appendices.html",
@@ -330,8 +330,8 @@
     },
     "evidence/output/html/site/paper-tables.html": {
       "source": "output/html/site/paper-tables.html",
-      "sha256": "3566e718e23952fd3d07709d90a7b84157c57d5fb0419bfb108e1009a02ff441",
-      "bytes": 142576
+      "sha256": "d1344168600e104a3848269b4d38b981f533bf6fe99d80fc4ed85ba933a49992",
+      "bytes": 142582
     },
     "evidence/output/html/reports/2026-10-08-monetary-rank-by-workbook-2x2-openfixg.html": {
       "source": "output/html/reports/2026-10-08-monetary-rank-by-workbook-2x2-openfixg.html",
@@ -965,8 +965,8 @@
     }
   },
   "inputs": {
-    "web/evidence/sections.json": "0a2da321abdc57d0f072510e4ca25ce6cbf9b4709e1237c360056b160cd65bf5",
-    "web/evidence/pages.json": "73b4215e15cce72273816a75e8c745d6241898b41192556e333991e4711b9c85",
+    "web/evidence/sections.json": "5d02906e466182bf9e617cfa4f6c1fcf02f02d2628feee00a5a0f278d4754903",
+    "web/evidence/pages.json": "ec2e9e98dd57742e682e9a410ffeb47a1abc1b5a3f899ca3559d796824c3d8ca",
     "tools/site/build_evidence_site.py": "302e7e810db16b612e9ec5aa9ef7d93f13d8291db6adba8b621d7c967ed8618f",
     "tools/site/comparison-viewer.html": "161eb304d803ddc6a641d801cc3dc798e2fe90351cb599dd195ae89cbe86371f",
     "tools/site/cluster-explorer.html": "6fdfd52d50b5c361ab4eb0ebcda56c966d42d09150624573f693787c2b082ffe",
@@ -993,14 +993,14 @@
     "tools/site/dendrogram-explorer.html": "a503f1a4e9ec188c9ddb825a26e8c42665916bcc3e69757610c103234aabea98",
     "tools/site/silhouette-grid.html": "db963cf748ef03871fb83645123697e25a4e0f8923fe2df983d15db8b80238bc",
     "R/scenarios/silhouette_pooled_vs_separate.R": "869c85c5ddf047db8c2666302b5aed635207f65e4bda2849545f4b2d93c06dda",
-    "web/evidence/section-tabs.json": "4949fbeb5b2cde985d46dfc7a9fb3d50ec2c3d17f450ad8da28cdf1c2fe3e9a2",
+    "web/evidence/section-tabs.json": "5691a06e2bf17405d900ae7bd9746f095a3599767b5fe3c616bda6a54fac630e",
     "tools/site/generate_analysis_visuals.R": "833d1bc925296a3d42ac3e2ba73591a5528df641b4a02aa51cdb59850cfe61f6",
     "tools/site/analysis-visuals.js": "f40d901d01f9cac30e47b7675075b30870581a18ff2b8e48adab091bba53969d",
     "tools/site/regime-table.html": "546540ff015f64dfe3161eee8f6ec7627e7b5ed9ba3c7fc7dbc06c39e5265d4b",
     "tools/site/group-table.html": "2cefa19447ef72bd5f1585cab6f370a39c810784b7831d8a7f31ecbb5033604c",
     "tools/site/regime-map.html": "90da69218dd66544037eecd8a35d956fc356999e8eb91b9c0ff4099885cbce75",
     "tools/site/quadrant-grid.html": "8547dd567580d6192a302f7a83dd3d5577ad67ca27232efd6dfc6db04fb860e4",
-    "tools/site/generate_paper_pages.R": "80077f11dfd94dd029f072cd59f12e2ffe1bb04d9053fb9fec0dc4916118662d",
+    "tools/site/generate_paper_pages.R": "bb0e9993d0e04d755fe614053d0ab6397dc12452e99e4301cb7ca074f14bdc43",
     "tools/site/generate_appendix_pages.py": "79f292fe81fae58ee19da4bad3629e68af73ee129df1c423eb173431ba0c95b6",
     "R/figures/plot_revised_paper_figures.R": "e29b1557de79080b677f631516533bf4cf23c342650cb8deacda8c72ad21f202",
     "R/scenarios/table3_revised.R": "be136f98be02281dd328a0cbc02b8fdc0b9dc0a0671048a40021b46edbce23b9",
@@ -1106,8 +1106,8 @@
   ],
   "publication_scope": "public",
   "generated_sha256": {
-    "pages.json": "d99c558c67f2f76314331f96bacf6213fb1dcc90233f28b5b59156b1f057f17c",
-    "coverage.json": "1e633a45160c5c8981f4ce25ee2b73529505a9f0381399c37ad5dd839ead1574",
+    "pages.json": "62f988ae0b4721016cb4e469af993efdfb4799df0c341d0074bb858f6b2a6870",
+    "coverage.json": "fc41a1135c7a1828ebfb33b0a4f73d181f3d864cbb6639b3b201dcf328c8a371",
     "pages/background.html": "c088ca43f00abda36776a471cf654f73337d3c6fcf2ee5a3287c6435694fb52f",
     "pages/model-section-draft.html": "ba3e613fcd8c071c095ae07b73317d5a79fb682129c44c9535660b1ff38ccfb3",
     "pages/model-overview-submitted.html": "b7c43d69313bb016fbc96d0784baf6c517b9d15781e37d985359868edc7e6d66",
@@ -1169,7 +1169,7 @@
     "pages/paper-appendices.html": "4e083195fa73dd46bea234e72a4b82449354f6a6a90e3924d7f7b76665f87ecc",
     "pages/tables-scenario-highlights.html": "3fab94160604b4f555e45a93c768977e1b630927ed643da4c8808f3e394c41a3",
     "pages/tables-regime-table.html": "1792e33823c6396e04cf3d865a083a99368149a54a5c9585579f7373b3702938",
-    "pages/paper-tables.html": "4d9f9cf71242361b6fbd7e1af6ed2e4678d51525f12dd16acfd52939af750189",
+    "pages/paper-tables.html": "2dac008f304a6b76c4b4bdbbf3f81ea0a610be24b353f74834015167e4d934cb",
     "pages/hierarchy-2x2.html": "ed6caca7eadf41f7adedefa05195fb0633bb9b804d4b0357fcfeda5f2786bf9b",
     "pages/capital-matrix-K.html": "c5fbe411dcabae396e2d5c008bc5c829336afd04d16aa0043115d4f92f2d73f3",
     "pages/advances-banks-firms.html": "edd925cc2fa4fd654b9fc40994894d40cf33edc2fdb7897b636ed3f17fb81e86",

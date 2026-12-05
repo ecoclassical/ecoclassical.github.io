@@ -1,4 +1,10 @@
 {
+  "Introduction": [
+    {
+      "label": "Abstract and introduction",
+      "page": "background"
+    }
+  ],
   "Background": [
     {
       "label": "Background",
@@ -56,29 +62,19 @@
       "native": "edits"
     }
   ],
-  "Calibration": [
+  "Design": [
     {
-      "label": "2.7 Calibration",
-      "page": "calibration-section-draft"
-    },
-    {
-      "label": "Baseline plots",
-      "page": "view-baselines"
-    }
-  ],
-  "Scenarios": [
-    {
-      "label": "3.1 Intervention design",
+      "label": "Intervention design",
       "page": "scenario-design",
       "anchor": "sec-policy-setup"
     },
     {
-      "label": "3.2 First-order material and emission impact",
+      "label": "First-order material and emission impact",
       "page": "scenario-design",
       "anchor": "sec-first-order"
     },
     {
-      "label": "3.3 Fiscal policy design",
+      "label": "Fiscal policy design",
       "page": "scenario-design",
       "anchor": "sec-fiscal-design"
     },
@@ -104,7 +100,17 @@
       ]
     }
   ],
-  "Analysis": {
+  "Calibration": [
+    {
+      "label": "Calibration",
+      "page": "calibration-section-draft"
+    },
+    {
+      "label": "Baseline plots",
+      "page": "view-baselines"
+    }
+  ],
+  "Results": {
     "variants": [
       {
         "label": "New: who intervenes × who adjusts (180 runs), one-sided premium",
@@ -350,32 +356,27 @@
   },
   "Discussion": [
     {
-      "label": "5.1 Two-Sided Ecology",
-      "page": "discussion-2026-12",
-      "anchor": "sec-5-embodied"
-    },
-    {
-      "label": "5.2 Why food and wood leak and metal and energy displace",
+      "label": "7.1 Why food and wood leak and metal and energy displace",
       "page": "discussion-2026-12",
       "anchor": "sec-5-why"
     },
     {
-      "label": "5.3 The burden of adjustment: reserve targeting or counter-cyclical fiscal policy?",
+      "label": "7.2 The burden of adjustment: reserve-targeting or counter-cyclical fiscal policy?",
       "page": "discussion-2026-12",
       "anchor": "sec-5-adjust"
     },
     {
-      "label": "5.4 Monetary hierarchy and the issuer’s full-employment privilege",
-      "page": "discussion-2026-12",
-      "anchor": "sec-5-money"
-    },
-    {
-      "label": "5.5 Distribution and the premium",
+      "label": "7.3 Distribution: the rate of interest, the technique and the composition of output",
       "page": "discussion-2026-12",
       "anchor": "sec-5-distribution"
     },
     {
-      "label": "5.6 Stability against equity",
+      "label": "7.4 Monetary hierarchy and the issuer’s privilege",
+      "page": "discussion-2026-12",
+      "anchor": "sec-5-money"
+    },
+    {
+      "label": "7.5 Stability against equity",
       "page": "discussion-2026-12",
       "anchor": "sec-5-trilemma"
     }
@@ -420,47 +421,57 @@
           "native": "fig-va-regimes-48"
         },
         {
-          "label": "Fig. 7 · How often each intervention lands in each regime",
+          "label": "Fig. 7 · The regime grid and its counts (paper Figure 7)",
           "page": "paper-figures",
           "native": "fig-regime-counts-all"
         },
         {
-          "label": "Fig. 8 · Intervention effects",
+          "label": "Fig. 8 · Intervention effects under production leakage and competitive displacement",
           "page": "paper-figures",
           "native": "fig-results-48"
         },
         {
-          "label": "Fig. 9 · Regional response distributions",
+          "label": "Fig. 9 · Intervention effects under contained expansion and dual contraction",
+          "page": "paper-figures",
+          "native": "fig-results-ce-dc-48"
+        },
+        {
+          "label": "Fig. 10 · Regional response distributions",
           "page": "paper-figures",
           "native": "fig-regional-response-distributions"
         },
         {
-          "label": "Fig. 10 · Family highlights",
+          "label": "Fig. 11 · Family highlights",
           "page": "paper-figures",
           "native": "fig-family-highlights-48"
         },
         {
-          "label": "Fig. 11 · South content",
+          "label": "Fig. 12 · South content",
           "page": "paper-figures",
           "native": "fig-south-content-48"
         },
         {
-          "label": "Fig. 12 · Reserve-targeting against counter-cyclical rules",
+          "label": "Fig. 13 · Reserve-targeting against counter-cyclical rules",
           "page": "paper-figures",
           "native": "fig-countercyclical-paper"
         },
         {
-          "label": "Fig. 13 · ANOVA, block composition",
+          "label": "Fig. 14 · ANOVA, block composition",
           "page": "paper-figures",
           "native": "fig-anova-60-within"
         },
         {
-          "label": "Fig. 14 · Who adjusts",
+          "label": "Fig. 15 · Who adjusts",
           "page": "paper-figures",
           "native": "fig-adjuster-law-48"
         },
         {
-          "label": "Fig. 15 · Trilemma",
+          "label": "Fig. 16 · Northern income, production and employment under wage adjustment",
+          "page": "paper-figures",
+          "native": "fig-distribution-wage"
+        },
+        {
+          "label": "Fig. 17 · Trilemma",
           "page": "paper-figures",
           "native": "fig-trilemma-48"
         }
@@ -470,52 +481,52 @@
       "label": "In the Appendix",
       "children": [
         {
-          "label": "Fig. 16 · Financial channels along the stress scale",
+          "label": "Fig. 18 · Financial channels along the stress scale",
           "page": "paper-figures",
           "native": "fig-stress-scale-channels"
         },
         {
-          "label": "Fig. 17 · Regimes along the stress scale",
+          "label": "Fig. 19 · Regimes along the stress scale",
           "page": "paper-figures",
           "native": "fig-stress-scale-regimes"
         },
         {
-          "label": "Fig. 18 · Dependency structure of the model",
+          "label": "Fig. 20 · Dependency structure of the model",
           "page": "paper-figures",
           "native": "fig-dependency-graph"
         },
         {
-          "label": "Fig. 19 · Cross-border asymmetries",
+          "label": "Fig. 21 · Cross-border asymmetries",
           "page": "paper-figures",
           "native": "fig-cross-border-48"
         },
         {
-          "label": "Fig. 20 · Emission grid",
+          "label": "Fig. 22 · Emission grid",
           "page": "paper-figures",
           "native": "fig-emis-impact"
         },
         {
-          "label": "Fig. 21 · Silhouettes: size against leverage",
+          "label": "Fig. 23 · Silhouettes: size against leverage",
           "page": "paper-figures",
           "native": "fig-silhouette-size-leverage"
         },
         {
-          "label": "Fig. 22 · Families",
+          "label": "Fig. 24 · Families",
           "page": "paper-figures",
           "native": "fig-ward-groups-48"
         },
         {
-          "label": "Fig. 23 · PCA",
+          "label": "Fig. 25 · PCA",
           "page": "paper-figures",
           "native": "fig-pca-48"
         },
         {
-          "label": "Fig. 24 · Contained as a rectangle: the joint distribution of size and leverage",
+          "label": "Fig. 26 · Contained as a rectangle: the joint distribution of size and leverage",
           "page": "paper-figures",
           "native": "fig-contained-rectangle"
         },
         {
-          "label": "Fig. 25 · Regime of each intervention under every condition explored: contained by size and leverage",
+          "label": "Fig. 27 · Regime of each intervention under every condition explored: contained by size and leverage",
           "page": "paper-figures",
           "native": "fig-regime-grid-all-rect"
         }
@@ -797,104 +808,6 @@
       ]
     }
   ],
-  "Tables": [
-    {
-      "label": "Manuscript table tracker",
-      "page": "paper-tables",
-      "native": "tab-paper-index"
-    },
-    {
-      "label": "Scenario Highlights",
-      "page": "tables-scenario-highlights"
-    },
-    {
-      "label": "Scenario Results",
-      "page": "tables-regime-table"
-    },
-    {
-      "label": "Scenario summary",
-      "page": "paper-tables",
-      "native": "tab-scenarios"
-    },
-    {
-      "label": "Closures",
-      "page": "paper-tables",
-      "native": "tab-closures"
-    },
-    {
-      "label": "Setup and closure",
-      "page": "paper-tables",
-      "native": "tab-setup-closure"
-    },
-    {
-      "label": "Regimes",
-      "page": "paper-tables",
-      "native": "tab-regimes"
-    },
-    {
-      "label": "Reserve floor grid",
-      "page": "reserve-floor-grid"
-    }
-  ],
-  "Documentation": [
-    {
-      "label": "Reports by topic",
-      "page": "documentation"
-    },
-    {
-      "label": "High-finance results (96 cells)",
-      "page": "highfinance-cross-border"
-    },
-    {
-      "label": "Scenario classification report",
-      "page": "regime-report"
-    },
-    {
-      "label": "Families and hierarchies report",
-      "page": "hierarchy-report"
-    },
-    {
-      "label": "Monetary rank 2×2",
-      "page": "hierarchy-2x2"
-    },
-    {
-      "label": "Current ANOVA",
-      "page": "anova-current"
-    },
-    {
-      "label": "ANOVA 2026-10-02",
-      "page": "anova-20261002"
-    },
-    {
-      "label": "December reports, 2 Dec",
-      "children": [
-        {
-          "label": "Leverage, size and direction",
-          "page": "leverage-size-direction"
-        },
-        {
-          "label": "Current prices or volume",
-          "page": "va-basis-regimes"
-        },
-        {
-          "label": "Stressed finance against finance off",
-          "page": "finance-off-regimes"
-        },
-        {
-          "label": "The reserve floor and the stress setting",
-          "page": "reserve-floor-report"
-        },
-        {
-          "label": "Does the North gain from cooperating?",
-          "page": "north-cooperation"
-        },
-        {
-          "label": "The Sraffa–Pivetti closure and the premium",
-          "page": "price-closure-premium"
-        }
-      ]
-    }
-  ],
   "Appendices": [
     {
       "label": "In the Paper",
@@ -983,6 +896,109 @@
           "label": "B7 Scenario highlights (removed)",
           "page": "paper-appendices",
           "native": "app-b7-highlights-96"
+        }
+      ]
+    }
+  ],
+  "Tables": [
+    {
+      "label": "Manuscript table tracker",
+      "page": "paper-tables",
+      "native": "tab-paper-index"
+    },
+    {
+      "label": "Scenario Highlights",
+      "page": "tables-scenario-highlights"
+    },
+    {
+      "label": "Scenario Results",
+      "page": "tables-regime-table"
+    },
+    {
+      "label": "Scenario summary",
+      "page": "paper-tables",
+      "native": "tab-scenarios"
+    },
+    {
+      "label": "Closures",
+      "page": "paper-tables",
+      "native": "tab-closures"
+    },
+    {
+      "label": "Setup and closure",
+      "page": "paper-tables",
+      "native": "tab-setup-closure"
+    },
+    {
+      "label": "Regimes",
+      "page": "paper-tables",
+      "native": "tab-regimes"
+    },
+    {
+      "label": "Reserve floor grid",
+      "page": "reserve-floor-grid"
+    }
+  ],
+  "Supplementary Material": [
+    {
+      "label": "Documentation",
+      "children": [
+        {
+          "label": "Reports by topic",
+          "page": "documentation"
+        },
+        {
+          "label": "High-finance results (96 cells)",
+          "page": "highfinance-cross-border"
+        },
+        {
+          "label": "Scenario classification report",
+          "page": "regime-report"
+        },
+        {
+          "label": "Families and hierarchies report",
+          "page": "hierarchy-report"
+        },
+        {
+          "label": "Monetary rank 2×2",
+          "page": "hierarchy-2x2"
+        },
+        {
+          "label": "Current ANOVA",
+          "page": "anova-current"
+        },
+        {
+          "label": "ANOVA 2026-10-02",
+          "page": "anova-20261002"
+        },
+        {
+          "label": "December reports, 2 Dec",
+          "children": [
+            {
+              "label": "Leverage, size and direction",
+              "page": "leverage-size-direction"
+            },
+            {
+              "label": "Current prices or volume",
+              "page": "va-basis-regimes"
+            },
+            {
+              "label": "Stressed finance against finance off",
+              "page": "finance-off-regimes"
+            },
+            {
+              "label": "The reserve floor and the stress setting",
+              "page": "reserve-floor-report"
+            },
+            {
+              "label": "Does the North gain from cooperating?",
+              "page": "north-cooperation"
+            },
+            {
+              "label": "The Sraffa–Pivetti closure and the premium",
+              "page": "price-closure-premium"
+            }
+          ]
         }
       ]
     }
