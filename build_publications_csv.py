@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Regenerate _data/publications.csv from the single source of truth,
-~/Documents/R/personal/agenda/deliverables.csv.
+~/Documents/R/personal/agenda/research-output.csv (deliverables.csv until 2026-12-08).
 
 The research-track order and display names live in
 ~/Documents/R/personal/agenda/tracks.csv — edit that file, re-run this
@@ -8,7 +8,7 @@ script, and the publications page picks it up.
 
 Column contract (written to _data/publications.csv):
     research_line  machine key   (e.g. "classical_eco"); read from the `track` column of
-                   deliverables.csv (renamed from `research_line` on 2026-10-14). The output name
+                   research-output.csv (renamed from `research_line` on 2026-10-14). The output name
                    is kept so the site's templates need no change.
     label          display name  (e.g. "Growth and Distribution")
     year, type, status, authors, title, venue, volume, issue, pages, url, pdf, notes
@@ -22,7 +22,7 @@ from __future__ import annotations
 import csv
 from pathlib import Path
 
-DELIVERABLES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "deliverables.csv"
+DELIVERABLES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "research-output.csv"
 RESEARCH_LINES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "tracks.csv"
 OUT = Path(__file__).resolve().parent / "_data" / "publications.csv"
 
