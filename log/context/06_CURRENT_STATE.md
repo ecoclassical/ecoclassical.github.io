@@ -1,21 +1,34 @@
 # Measured repository state
 
-> **Compiled:** 2026-11-27 at `2dece7e8`.
-> **Evidence tier:** A. This repository has dated logs, implementation notes and more than 1,000 commits.
-> **Provenance:** Repository files and local Git history. Maintained with `/update-project-context`.
+> **Compiled:** 2026-12-15 at `e148797c` (first compiled 2026-11-27 at `2dece7e8`).
+> **Evidence tier:** A. Three dated session logs, a project `CLAUDE.md`, period rollups and 1,067 commits; most site edits since mid-November were made from other projects' sessions and are documented here only through commit messages.
+> **Provenance:** repository files, local Git history, `curl` checks of the live site on 2026-12-15, and statements by the maintainer where attributed. Unverified items are marked ⚠️ UNCERTAIN. Maintained with `/update-project-context`.
 
-At the November 27 snapshot, local `master` and the local `origin/master` tracking reference both pointed to `2dece7e8`. The working tree was clean. `git rev-list --count HEAD` returned 1,029 and `git ls-files` returned 626 tracked files before this documentation pass.
+Measured 2026-12-15 after `git fetch origin`.
 
-| Measured item | Result |
-|---|---:|
-| Tracked source files in `_pages/` | 16 |
-| Header links in `_data/navigation.yml` | 5 |
-| Publication data rows in `_data/publications.csv` | 32 |
-| Rows with `show=true` | 25 |
-| Direct project directories under `projects/` | 6 |
-| Tracked paths under `projects/leeds_model/evidence/` | 201 |
-| Dated site session logs | 3 |
+| Measured item | Result | Command |
+|---|---:|---|
+| Local `master` | `e148797c` (2026-12-08) | `git rev-parse --short HEAD` |
+| `origin/master` | `70454200` (2026-12-05) | `git log origin/master -1` |
+| Unpushed commits | 1 (`e148797c`, a path change in `build_publications_csv.py`; no page output changed) | `git status -sb` |
+| Uncommitted paths before this refresh | 0 | `git status --short` |
+| Commits | 1,067 | `git rev-list --count HEAD` |
+| Tracked files | 705 | `git ls-files \| wc -l` |
+| Tracked files in `_pages/` | 16 | |
+| Header links in `_data/navigation.yml` | 5 | |
+| Rows in `_data/publications.csv` | 32, of which 25 with `show=true` | |
+| Directories under `projects/` | 6 | |
+| Tracked paths under `projects/leeds_model/evidence/` | 271 (201 on 2026-11-27) | `git ls-files … \| wc -l` |
+| Commits since 2026-11-27 (`2dece7e8`) | 38, of which 36 touch `projects/leeds_model/` | |
+| Dated site session logs | 3 (2026-10-16, 10-20, 11-11) | |
 
-The November 27 Leeds changes designated intervention effects per unit substituted as Figure 7 (`30496478`), then put the emission grid in a static paper table (`eb9876cc`). The next commit promoted the redrawn Response Profile to Figure 13 and placed its older four-panel version under “Not in the Paper” (`2dece7e8`). The site records these editorial selections. The Leeds repository owns the underlying model results.
+## Live site (curl, 2026-12-15)
 
-The newest dated log covers November 11. Subsequent source history shows the Publications grid move (`8a457721`), the Ricardo retitle (`5b7f698d`) and the Leeds evidence updates. Deployment of this snapshot was not independently checked during the documentation pass.
+- HTTP 200 for `/`, `/research/`, `/publications/`, `/projects/leeds_model/`, `/files/research_grid.html`.
+- The served `/research/` contains the script that redirects `#grid` to `/publications/#grid`.
+- Last GitHub Pages build: success, 2026-12-05 18:10 UTC (`gh run list`), i.e. the build of `70454200`.
+- ⚠️ UNCERTAIN — the grid's appearance and behaviour on desktop and phone widths has not been checked in a browser on the live site; `curl` only shows the pages are served.
+
+## Public status labels for the two disputed papers
+
+At `e148797c`, `_pages/research.md`, `_data/publications.csv` and `personal/agenda/research_grid_public.json` all show the Ricardo paper and the Işıkara–Mokre review as **in preparation**. Their tracker rows have stage `revising` and form `draft`. See [open problems](07_OPEN_PROBLEMS.md).

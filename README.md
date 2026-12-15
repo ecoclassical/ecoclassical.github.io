@@ -4,16 +4,52 @@ The site brings together my CV, research, publications, talks and teaching. Brow
 
 ## Working on this repository
 
-Start with the [measured project state](log/context/06_CURRENT_STATE.md), [source map](log/context/04_CODEBASE_MAP.md) and [open evidence checks](log/context/07_OPEN_PROBLEMS.md). The [overview](log/context/00_PROJECT_OVERVIEW.md) explains how the site relates to the companion research repositories.
+This section is the orchestrator for anyone, human or agent, working on the repository. The detail lives in the knowledge base under `log/context/`, which Jekyll does not publish.
 
-| Task | Where to work |
-|---|---|
-| Edit public prose or navigation | `_pages/` and `_data/navigation.yml` |
-| Update the publications list or grid | Follow the two generation paths in the source map. The grid is on `/publications/#grid`. |
-| Refresh project figures | Refresh the producing project's outputs before updating the public copy in `projects/`. |
-| Preview pages | With dependencies installed, run `bundle exec jekyll serve` from the repository root and check the affected paths and incoming links at `http://localhost:4000`. |
+### Start here
 
-Everything in `files/` can be accessed directly by URL. Keep public copies there. The local Jekyll build excludes `log/`, where dated logs, period rollups and the maintained project context live. GitHub Pages builds the site from `master`.
+1. [Measured state](log/context/06_CURRENT_STATE.md) — sync with `origin`, counts, live-site checks.
+2. [Open problems](log/context/07_OPEN_PROBLEMS.md) — grouped by what blocks each one.
+3. [Where to make each change](log/context/04_CODEBASE_MAP.md).
+4. [Overview and terms](log/context/00_PROJECT_OVERVIEW.md) — how the site relates to the companion repositories.
+5. Period reports in `log/rollup/`; dated session logs in `log/`; `CLAUDE.md` for layout and hidden pages.
+
+### Invariants
+
+1. **Pushing `master` publishes the site.** GitHub Pages rebuilds on every push; there is no staging branch. Commit freely; push only when the maintainer wants the change public.
+2. **Anything not listed under `exclude:` in `_config.yml` is published**, including root-level scripts (`build_publications_csv.py` is served). Keep internal notes in `log/`, which is excluded; never create a root `context/` or `docs/` folder for internal material.
+3. **Everything in `files/` is public by URL**, even when nothing links to it.
+4. **Generated files are edited at their source.** `_data/publications.csv` comes from `personal/agenda/research-output.csv`; the Publications grid from `personal/agenda/research_grid_public.json`; `projects/leeds_model/` from the Leeds repository; `files/timbuktu.html` from `timbuktu/`.
+5. **When removing or renaming a heading, check incoming links** (for example the bio's links into `/research/#…`), not only the links on the edited page.
+6. **Never stage with `git add -A`**; other sessions often leave work in the tree.
+
+### Task → files
+
+| Task | Where to work | Read first |
+|---|---|---|
+| Edit public prose or navigation | `_pages/` and `_data/navigation.yml` | Invariant 5 |
+| Update the publications list | edit the tracker row, then `python3 build_publications_csv.py` | [Codebase map](log/context/04_CODEBASE_MAP.md) |
+| Update the publications grid (`/publications/#grid`) | edit `research_grid_public.json`, then `python3 ~/Documents/R/personal/tools/research_grid_public.py` | [Codebase map](log/context/04_CODEBASE_MAP.md) |
+| Refresh Leeds or other project figures | the producing project first, then the copy under `projects/` | the producing project's `CLAUDE.md` |
+| Preview pages | `bundle exec jekyll serve` from the root, then `http://localhost:4000` | see below |
+
+### Commands
+
+```bash
+python3 build_publications_csv.py                                   # regenerate _data/publications.csv
+python3 ~/Documents/R/personal/tools/research_grid_public.py        # regenerate the grid
+bundle exec jekyll serve                                            # local preview (Homebrew Ruby; system Ruby 2.6 cannot read Gemfile.lock)
+git status -sb                                                      # ahead/behind origin before any push
+gh run list -L 3                                                    # last GitHub Pages builds
+```
+
+### State of play
+
+As of 2026-12-15 local `master` is one commit ahead of `origin/master` (`e148797c`, a script path change); the live site was last built from `70454200` on 2026-12-05. Most recent work is the Leeds evidence site for the Ecological Economics revision. Details and numbers: [measured state](log/context/06_CURRENT_STATE.md).
+
+### Session hygiene
+
+Work is logged with `/save` into `log/session_YYYYMMDD.md`, summarised by `/rollup` into `log/rollup/`, and distilled into `log/context/` by `/update-project-context`. Edits made from another project's session should still get a short log here, or the site's own record goes silent — as it did from 2026-11-12 to 2026-12-15.
 
 ## Template and installation reference
 
