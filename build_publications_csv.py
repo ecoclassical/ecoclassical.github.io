@@ -3,7 +3,7 @@
 ~/Documents/R/personal/agenda/research-output.csv (deliverables.csv until 2026-12-08).
 
 The research-track order and display names live in
-~/Documents/R/personal/agenda/tracks.csv — edit that file, re-run this
+~/Documents/R/personal/agenda/lines.csv — edit that file, re-run this
 script, and the publications page picks it up.
 
 Column contract (written to _data/publications.csv):
@@ -23,12 +23,12 @@ import csv
 from pathlib import Path
 
 DELIVERABLES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "research-output.csv"
-RESEARCH_LINES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "tracks.csv"
+RESEARCH_LINES = Path.home() / "Documents" / "R" / "personal" / "agenda" / "lines.csv"   # research lines; tracks.csv until 2026-12-15
 OUT = Path(__file__).resolve().parent / "_data" / "publications.csv"
 
 
 def load_line_order():
-    """Read (order, key, label) from tracks.csv; return (order, pos)."""
+    """Read (order, key, label) from lines.csv; return (order, pos)."""
     with open(RESEARCH_LINES, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     order = [(r["key"], r["label"]) for r in rows]
@@ -79,7 +79,7 @@ def main() -> None:
 
     out_rows = []
     for r in rows:
-        key = r.get("track", "").strip()
+        key = (r.get("line") if "website_line" in r else r.get("track", "")).strip()   # column renamed track -> line 2026-12-15
         title = r.get("title", "").strip()
         year = r.get("year", "").strip()
         line_pos = LINE_POS.get(key, len(LINE_ORDER))
