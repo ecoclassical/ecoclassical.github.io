@@ -1,6 +1,6 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-23 16:21",
+  "built": "2026-12-23 16:28",
   "commit": "e04ac3b",
   "dirty": true,
   "sections": [
@@ -25,7 +25,12 @@ window.SITE={
   ],
   "us_public": [
    "tent-gamma-summary",
-   "us-firms"
+   "us-firms",
+   "us-gamma",
+   "us-industries",
+   "us-losses",
+   "us-overhead",
+   "us-tent"
   ],
   "subjects": [
    [
@@ -365,6 +370,56 @@ window.SITE={
    "source": "output/html/reports/2026-11-07-foley-jiang-liquidity-literature-review.html",
    "description": "Review of spending and credit rules.",
    "pdf": "data/2026-11-07-foley-jiang-liquidity-literature-review.pdf"
+  },
+  {
+   "id": "us-tent",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "The tent by firm size and decade",
+   "href": "pages/us-tent.html",
+   "source": "output/us-firms/",
+   "description": "Interactive. The width and shape of each side, by size of firm, decade and profit rate. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "us-gamma",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "The Gamma, by profit rate and weight",
+   "href": "pages/us-gamma.html",
+   "source": "output/us-firms/",
+   "description": "Interactive. Which profit rate follows a Gamma, and which curve fits best. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "us-overhead",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "Overhead",
+   "href": "pages/us-overhead.html",
+   "source": "output/us-firms/",
+   "description": "Interactive. Overhead by decade and sector, and what firms with more of it earn. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "us-losses",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "The long tail of losses",
+   "href": "pages/us-losses.html",
+   "source": "output/us-firms/loss-tail/",
+   "description": "Interactive. Who the firms far below the peak are, how they get there and who pays. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "us-industries",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "Inside industries",
+   "href": "pages/us-industries.html",
+   "source": "output/us-firms/industries-key-figures.csv",
+   "description": "Interactive. Concentration, the rise and fall of the largest firms, and the tent within industries. Compustat data.",
+   "pdf": null
   },
   {
    "id": "us-firms",
