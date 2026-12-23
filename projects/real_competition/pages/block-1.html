@@ -1,0 +1,487 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Block 1: Costs, normal price, and profitability</title><style>:root{--ink:#1d2a2b;--muted:#586a6b;--line:#d5dedd;--brand:#0d4a46;--panel:#eff4f3;--accent:#bfe3dc}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+main.doc,body>header#title-block-header,body>nav#TOC{max-width:960px;margin:0 auto;padding:0 32px}
+body:has(nav#TOC){}main.doc{padding-top:24px;padding-bottom:48px}
+body>header#title-block-header{padding-top:28px}
+body>p,body>h1,body>h2,body>h3,body>h4,body>ul,body>ol,body>table,body>pre,body>blockquote,body>hr,body>div{max-width:960px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+h1{font:500 34px/1.15 Georgia,serif;letter-spacing:-.02em;color:var(--brand);margin:.4em 0}
+h2{font-size:21px;margin:1.8em 0 .5em;padding-top:.5em;border-top:1px solid var(--line)}h3{font-size:17px;margin:1.4em 0 .4em}
+.subtitle{color:var(--muted);font-size:18px;margin-top:-.3em}
+.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0}
+.lead{font-size:17px;color:var(--muted)}.small{font-size:13.5px;color:var(--muted)}.muted{fill:#8a968d;color:#8a968d}
+code{font:13px/1.4 ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 4px;border-radius:3px}
+pre{background:var(--panel);padding:12px;overflow:auto;border-radius:4px}pre code{background:none;padding:0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;width:auto}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:2px solid var(--line)}
+.tablewrap{overflow:auto;max-width:100%}.tablewrap.wide table{font-size:12.5px}.tablewrap.wide td{min-width:110px;max-width:420px}
+table.kv td:first-child{white-space:nowrap;width:1%}tr.total td{font-weight:700}
+blockquote{border-left:3px solid var(--accent);margin:1em 0;padding:.2em 1em;color:var(--muted)}
+nav#TOC{font-size:14px;padding-top:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}nav#TOC ul{padding-left:18px;margin:4px 0}
+.banner{background:#fff4d6;border:1px solid #e9c46a;border-left:5px solid #d99a00;padding:12px 16px;border-radius:4px;font-size:14.5px;margin:16px 0}
+.chart{width:100%;max-width:760px;height:auto;display:block;margin:4px 0 6px;background:#fff}
+.chart .lab{font-size:13px;fill:#1d2a2b}.chart .seg{font-size:11px;fill:#fff;font-weight:600}.chart .val{font-size:12px;fill:#586a6b}
+.chart .zero{stroke:#b7c0b9;stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:6px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+details{margin:8px 0 16px}summary{cursor:pointer;font-size:14px;color:var(--muted)}
+.st{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:10px;margin:2px 2px;border:1px solid var(--line)}
+.st.ok{background:#e3f4e6;border-color:#9bd3a6}.st.warn{background:#fff1d6;border-color:#e8c77a}.st.bad{background:#fde3e3;border-color:#eba2a2}
+input[type=search]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;width:min(420px,100%);margin:6px 0}
+math{font-size:1.05em}
+
+a{color:var(--link,#12635e)}
+#TOC{border-bottom:0}
+</style></head><body><main class="doc"><p class="eyebrow">Model · model description</p><h1>Block 1: Costs, normal price, and profitability</h1><style>.eqn{display:flex;align-items:center;gap:12px;margin:14px 0}.eqn>p{flex:1;margin:0;overflow-x:auto;overflow-y:hidden;padding:6px 0}.eqn>span,.eqn>p:last-child{flex:none;overflow:visible;color:var(--muted)}</style><p><em>For expository clarity, the plant subscript
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+is suppressed while costs are defined. It is restored after the
+regulating price (<a href="#eq-reg-price">Equation 9</a>), where
+individual plants are compared with the regulating capital.</em></p>
+<p>Each plant has normal capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Y</mi><mi>n</mi></msup><annotation encoding="application/x-tex">Y^n</annotation></semantics></math>
+and produces realized output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>,
+so its capacity utilization rate is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>Y</mi><mi>/</mi><msup><mi>Y</mi><mi>n</mi></msup><mo>∈</mo><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mspace width="0.167em"></mspace><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">u = Y / Y^n \in [0,\, u_{\max}]</annotation></semantics></math>
+(with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">u_{\max} = 1.25</annotation></semantics></math>
+and normal capacity utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mi>n</mi></msup><mo>=</mo><msup><mi>Y</mi><mi>n</mi></msup><mi>/</mi><msup><mi>Y</mi><mi>n</mi></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u^n = Y^n / Y^n = 1</annotation></semantics></math>).
+Output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+sells at price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>,
+generating sales revenue
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>p</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">S = p Y</annotation></semantics></math>,
+operating costs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>,
+and operating profit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Π</mi><mo>=</mo><mi>S</mi><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\Pi = S - c</annotation></semantics></math>.
+Following Shaikh’s framework (<em>Capitalism</em>, 2016, Chapter 4,
+Section V.1, p. 151 n. 25; Chapter 7, pp. 259–262; Note on
+Abbreviations, pp. 901–911), operating costs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+are the sum of variable (prime) costs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+and fixed costs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mi>v</mi><mo>+</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">c = v + f</annotation></semantics></math>,
+explicitly excluding both profit (rejecting the neoclassical convention
+of counting “normal profit” as a fixed cost) and interest. Dividing by
+actual output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+gives <strong>average cost</strong> (unit operating cost,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">ac</annotation></semantics></math>):</p>
+<div id="eq-shaikh-ac" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi><mo>=</mo><mfrac><mi>c</mi><mi>Y</mi></mfrac><mo>=</mo><mi>a</mi><mi>v</mi><mi>c</mi><mo>+</mo><mi>a</mi><mi>f</mi><mi>c</mi><mo>=</mo><mfrac><mi>v</mi><mi>Y</mi></mfrac><mo>+</mo><mfrac><mi>f</mi><mi>Y</mi></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ac = \frac{c}{Y} = avc + afc = \frac{v}{Y} + \frac{f}{Y},
+</annotation></semantics></math></p>
+<p><span>(1)</span></p>
+</div>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+is average variable cost (unit prime cost: materials and direct labor
+per unit of output) and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>f</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">afc</annotation></semantics></math>
+is average fixed cost. Total variable cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is proportional to output, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+is constant for a given plant. Because fixed costs do not vary with
+realized output, average fixed cost varies inversely with capacity
+utilization:</p>
+<div id="eq-afc" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>f</mi><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mi>f</mi><mi>Y</mi></mfrac><mo>=</mo><mfrac><mrow><mi>f</mi><mi>/</mi><msup><mi>Y</mi><mi>n</mi></msup></mrow><mi>u</mi></mfrac><mo>=</mo><mfrac><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><mi>u</mi></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+afc(u) = \frac{f}{Y} = \frac{f / Y^n}{u} = \frac{afc^n}{u},
+</annotation></semantics></math></p>
+<p><span>(2)</span></p>
+</div>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup><mo>=</mo><mi>f</mi><mi>/</mi><msup><mi>Y</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">afc^n = f / Y^n</annotation></semantics></math>
+is fixed cost per unit of normal capacity. Actual average cost as a
+function of capacity utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u &gt; 0</annotation></semantics></math>
+is therefore:</p>
+<div id="eq-ac-general" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>a</mi><mi>v</mi><mi>c</mi><mo>+</mo><mfrac><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><mi>u</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ac(u) = avc + \frac{afc^n}{u}.
+</annotation></semantics></math></p>
+<p><span>(3)</span></p>
+</div>
+<p>In Shaikh (2016, p. 151 n. 25), fixed cost at the simplest level of
+abstraction is depreciation alone,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mi>δ</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">f = \delta K</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+is the depreciation rate and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+is the capital stock valued at current replacement cost. For a plant,
+current replacement capital stock is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><msup><mi>κ</mi><mi>n</mi></msup><msup><mi>Y</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">K = \kappa^n Y^n</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>κ</mi><mi>n</mi></msup><mo>=</mo><msub><mi>p</mi><mi>K</mi></msub><mi>k</mi></mrow><annotation encoding="application/x-tex">\kappa^n = p_K k</annotation></semantics></math>
+is nominal replacement capital per unit of normal capacity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+is physical machinery per unit of normal capacity and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>K</mi></msub><mo>=</mo><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mi>/</mi><msup><mi>k</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p_K = k_0\, avc^* / k^*</annotation></semantics></math>
+is the current price of capital goods, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_0 = 2</annotation></semantics></math>).
+This price of capital goods is an assumption: capital goods become
+cheaper as fast as the regulating technique uses more of them, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>K</mi></msub><msup><mi>k</mi><mo>*</mo></msup><mo>=</mo><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p_K k^* = k_0\, avc^*</annotation></semantics></math>
+in every year. The value of regulating capital per unit of prime cost
+never changes, and the model is therefore silent on the tendency of the
+general rate of profit to fall. Fixed cost per unit of normal capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">afc^n</annotation></semantics></math>
+has <strong>two</strong> parts:</p>
+<div id="eq-afc-plant" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup><mo>=</mo><munder><munder><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">fixed operating overhead</mtext></munder><mo>+</mo><munder><munder><mrow><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">depreciation</mtext></munder><mi>.</mi></mrow><annotation encoding="application/x-tex">
+afc^n = \underbrace{\phi\, avc^*}_{\text{fixed operating overhead}} + \underbrace{\delta\,\kappa^n}_{\text{depreciation}}.
+</annotation></semantics></math></p>
+<p><span>(4)</span></p>
+</div>
+<p>Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>
+is the average variable (prime) cost of the regulating capital and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\phi = 0.10</annotation></semantics></math>
+is a constant, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\phi\, avc^*</annotation></semantics></math>
+is a non-depreciation fixed operating overhead (administration, baseline
+utilities, and site upkeep per unit of capacity) that is common across
+all plants in year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+The second term,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\delta\,\kappa^n</annotation></semantics></math>,
+is depreciation per unit of normal capacity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>K</mi><mi>/</mi><msup><mi>Y</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\delta K / Y^n</annotation></semantics></math>),
+which varies across plants whenever their capital–output ratios
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>κ</mi><mi>n</mi></msup><annotation encoding="application/x-tex">\kappa^n</annotation></semantics></math>
+differ. Substituting <a href="#eq-afc-plant">Equation 4</a> into
+<a href="#eq-ac-general">Equation 3</a> gives a plant’s <strong>actual
+average cost</strong> for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u &gt; 0</annotation></semantics></math>:</p>
+<div id="eq-ac-plant" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><munder><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><mo accent="true">⏟</mo></munder><mtable><mtr><mtd columnalign="center" style="text-align: center"><mtext mathvariant="normal">average variable cost</mtext></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mrow><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">materials + direct labor</mtext><mo stretchy="false" form="postfix">)</mo></mrow></mtd></mtr></mtable></munder><mo>+</mo><mfrac><mover><mover><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup></mrow><mo accent="true">⏞</mo></mover><mrow><mi>a</mi><mi>f</mi><msup><mi>c</mi><mi>n</mi></msup><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> (fixed overhead + depreciation)</mtext></mrow></mrow></mover><mi>u</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ac(u) = \underbrace{avc}_{\substack{\text{average variable cost}\\(\text{materials + direct labor})}} + \frac{\overbrace{\phi\, avc^* + \delta\,\kappa^n}^{afc^n\text{ (fixed overhead + depreciation)}}}{u}.
+</annotation></semantics></math></p>
+<p><span>(5)</span></p>
+</div>
+<p>At normal capacity utilization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u = 1</annotation></semantics></math>),
+<a href="#eq-ac-plant">Equation 5</a> becomes:</p>
+<div id="eq-ac-normal" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>=</mo><mi>a</mi><mi>v</mi><mi>c</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ac^n = avc + \phi\, avc^* + \delta\,\kappa^n.
+</annotation></semantics></math></p>
+<p><span>(6)</span></p>
+</div>
+<p>Per unit of normal capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Y</mi><mi>n</mi></msup><annotation encoding="application/x-tex">Y^n</annotation></semantics></math>,
+the fixed overhead charge
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\phi\, avc^*</annotation></semantics></math>
+is common across all plants in year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+(overhead scales with capacity,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><msup><mi>Y</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\phi\, avc^* Y^n</annotation></semantics></math>,
+while overhead per unit of output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mi>/</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">\phi\, avc^* / u</annotation></semantics></math>
+varies across plants with utilization). Indexing overhead to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>
+keeps it a constant share of prevailing costs as technical progress
+lowers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>K</mi></msub><annotation encoding="application/x-tex">p_K</annotation></semantics></math>
+over time, and ensures that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\phi\, avc^*</annotation></semantics></math>
+cancels out of normal-capacity cost differences across plants while
+preserving operating leverage when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u &lt; 1</annotation></semantics></math>.</p>
+<h2
+id="regulating-average-cost-and-the-spectrum-of-costs-across-capitals">Regulating
+average cost and the spectrum of costs across capitals</h2>
+<p>For the regulating technique
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>,</mo><mspace width="0.167em"></mspace><msup><mi>k</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc^*,\, k^*)</annotation></semantics></math>,
+the replacement capital–output ratio at normal capacity is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>κ</mi><mo>*</mo></msup><mo>=</mo><msub><mi>p</mi><mi>K</mi></msub><msup><mi>k</mi><mo>*</mo></msup><mo>=</mo><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\kappa^* = p_K k^* = k_0\, avc^*</annotation></semantics></math>
+(with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_0 = 2</annotation></semantics></math>).
+Its <strong>normal-capacity average cost</strong> is therefore:</p>
+<div id="eq-ac-reg" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>=</mo><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mo>*</mo></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ϕ</mi><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msub><mi>k</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ac^* = avc^* + \phi\, avc^* + \delta\,\kappa^* = (1 + \phi + \delta\, k_0)\, avc^*,
+</annotation></semantics></math></p>
+<p><span>(7)</span></p>
+</div>
+<p>which equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.20</mn><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">1.20\, avc^*</annotation></semantics></math>
+in the benchmark calibration
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\phi = 0.10</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\delta = 0.05</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_0 = 2</annotation></semantics></math>).</p>
+<p>Comparing any installed plant against the regulating capital at
+normal capacity defines the <strong>spectrum of costs across
+capitals</strong>:</p>
+<div id="eq-cost-adv" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>≡</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>−</mo><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><mi>c</mi><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\Delta ac^n \equiv ac^* - ac^n = (avc^* + \delta\,\kappa^*) - (avc + \delta\,\kappa^n),
+</annotation></semantics></math></p>
+<p><span>(8)</span></p>
+</div>
+<p>where the common fixed overhead
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\phi\, avc^*</annotation></semantics></math>
+cancels identically. Plants with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac^n &gt; 0</annotation></semantics></math>
+have a cost advantage ahead of the regulating capital,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac^n = 0</annotation></semantics></math>
+marks the regulating cost, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac^n &lt; 0</annotation></semantics></math>
+marks higher-cost capitals behind it.</p>
+<p>In the model, this spectrum is generated by three sources of
+heterogeneity:</p>
+<ul>
+<li><strong>vintage obsolescence</strong> (older plants keep higher
+historical
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+as technical progress lowers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>);</li>
+<li><strong>innovation and imperfect copying</strong> (new plants search
+for lower-cost techniques or imitate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>,</mo><msup><mi>k</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc^*, k^*)</annotation></semantics></math>
+with noise);</li>
+<li><strong>plant scale</strong> (larger plants achieve lower
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+at higher
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>κ</mi><mi>n</mi></msup><annotation encoding="application/x-tex">\kappa^n</annotation></semantics></math>).</li>
+</ul>
+<p>Away from normal capacity, utilization differences
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+widen the spectrum of actual average costs further.</p>
+<p>Notice the economic reason why two different cost margins govern
+forward-looking decisions versus existing plants:</p>
+<ul>
+<li><strong>Investment and price-cutting decisions use normal average
+cost
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">ac^n</annotation></semantics></math>
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">ac^*</annotation></semantics></math>,
+<a href="#eq-cost-adv">Equation 8</a>).</strong> When deciding whether
+to adopt a candidate technique or whether a low-cost plant can undercut
+rivals, a firm must include depreciation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mspace width="0.167em"></mspace><msup><mi>κ</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\delta\,\kappa^n</annotation></semantics></math>:
+a more capital-intensive technique can reduce prime cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+while raising depreciation so much that average cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">ac^n</annotation></semantics></math>
+actually rises. Thus, searchers adopt a technique if and only if it has
+a lower average cost than the regulating technique in a plant of the
+size to be built
+(<a target="_top" href="../index.html#/block-5">Equation 46</a>), and a
+plant cuts its price whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac^n &gt; 0</annotation></semantics></math>
+(even if higher capital intensity puts the plant’s own normal price
+above the industry reference price — Shaikh 2016, Tables 7.1–7.2,
+p. 263).</li>
+<li><strong>Scrapping and below-cost selling of existing plants are
+measured on prime cost
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">avc</annotation></semantics></math>
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>).</strong>
+Once a plant is built, its fixed capital is sunk, and keeping it running
+contributes toward overhead and depreciation as long as its price covers
+its prime cost
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≥</mo><mi>a</mi><mi>v</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">p \ge avc</annotation></semantics></math>).
+The scrapping hazard increases with the prime-cost gap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><mi>c</mi><mi>/</mi><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>−</mo><mn>1</mn><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">(avc / avc^* - 1)_+</annotation></semantics></math>,
+reflecting the direct operating handicap of older, less
+capital-intensive vintages.</li>
+</ul>
+<h2
+id="regulating-price-profits-and-the-general-profit-rate-of-capital">Regulating
+price, profits, and the general profit rate of capital</h2>
+<p>In classical real competition, no capital is assured of any profit at
+all — only the <strong>regulating capital</strong> tends (turbulently,
+over time) to earn the economy-wide general rate of profit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>.
+By definition, the <strong>regulating price</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>
+is the price that yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>
+on the regulating capital at normal capacity utilization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u = 1</annotation></semantics></math>):</p>
+<div id="eq-reg-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>−</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><msup><mi>κ</mi><mo>*</mo></msup></mfrac><mo>=</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><msup><mi>κ</mi><mo>*</mo></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>δ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>κ</mi><mo>*</mo></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{p^* - ac^*}{\kappa^*} = \bar r \quad \Longleftrightarrow \quad p^* = ac^* + \bar r\,\kappa^* = (1 + \phi)\, avc^* + (\bar r + \delta)\,\kappa^*.
+</annotation></semantics></math></p>
+<p><span>(9)</span></p>
+</div>
+<p>In the benchmark calibration,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">avc_1^* = 1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>k</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><msub><mi>k</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_1^* = k_0 = 2</annotation></semantics></math>
+(so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mrow><mi>K</mi><mo>,</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p_{K,1} = 1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>κ</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\kappa_1^* = 2</annotation></semantics></math>),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\phi = 0.10</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\bar r = 0.10</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\delta = 0.05</annotation></semantics></math>,
+giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msubsup><mi>c</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1.20</mn></mrow><annotation encoding="application/x-tex">ac_1^* = 1.20</annotation></semantics></math>
+and the opening regulating price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>p</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1.20</mn><mo>+</mo><mn>0.10</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>1.40</mn></mrow><annotation encoding="application/x-tex">p_1^* = 1.20 + 0.10\times 2 = 1.40</annotation></semantics></math>.</p>
+<p>Analogously, for any plant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>,
+adding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>r</mi><mo accent="true">‾</mo></mover><msub><mi>K</mi><mi>j</mi></msub><mi>/</mi><msub><mi>Y</mi><mi>j</mi></msub><mo>=</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mi>/</mi><msub><mi>u</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\bar r K_j / Y_j = \bar r\,\kappa_j^n / u_j</annotation></semantics></math>
+to <a href="#eq-ac-plant">Equation 5</a> gives the benchmark price that
+<em>would</em> yield
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>
+at utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_j &gt; 0</annotation></semantics></math>
+(Shaikh 2016, p. 151 n. 25):</p>
+<div id="eq-price-u" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>j</mi></msub><mo>;</mo><mspace width="0.167em"></mspace><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>a</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mfrac><mrow><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mrow><msub><mi>u</mi><mi>j</mi></msub></mfrac><mo>=</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo>+</mo><mfrac><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>δ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mrow><msub><mi>u</mi><mi>j</mi></msub></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+p_j(u_j;\, \bar r) = ac_j(u_j) + \frac{\bar r\,\kappa_j^n}{u_j} = avc_j + \frac{\phi\, avc^* + (\bar r + \delta)\,\kappa_j^n}{u_j},
+</annotation></semantics></math></p>
+<p><span>(10)</span></p>
+</div>
+<p>which at normal capacity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_j = 1</annotation></semantics></math>)
+gives the plant’s <strong>normal benchmark price</strong> (the
+single-sector counterpart of Shaikh’s price of production, Appendix 6.2,
+Eq. 6.2.1, p. 797):</p>
+<div id="eq-normal-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>+</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>δ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+p_j^n = ac_j^n + \bar r\,\kappa_j^n = avc_j + \phi\, avc^* + (\bar r + \delta)\,\kappa_j^n.
+</annotation></semantics></math></p>
+<p><span>(11)</span></p>
+</div>
+<p>For non-regulating plants,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">p_j^n</annotation></semantics></math>
+is a trial pricing benchmark, not an entitlement or guaranteed return
+(Shaikh 2016, Chapter 7, Section VI.1, pp. 272–284): low-cost plants use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mo>&lt;</mo><msub><mi>p</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">p_j^n &lt; p_t</annotation></semantics></math>
+to judge room for price cuts, whereas high-cost followers cannot charge
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">p_j^n</annotation></semantics></math>
+without losing customers, so their realized profits are strictly
+residuals.</p>
+<p>We can now derive <strong>operating profits
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Π</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\Pi_j</annotation></semantics></math></strong>
+and the <strong>profit rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>j</mi></msub><annotation encoding="application/x-tex">r_j</annotation></semantics></math>
+of any plant</strong> directly from the regulating price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>
+(<a href="#eq-reg-price">Equation 9</a>) and the cost spectrum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">\Delta ac_j^n</annotation></semantics></math>
+(<a href="#eq-cost-adv">Equation 8</a>).</p>
+<p><strong>Benchmark case (common regulating price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>=</mo><msup><mi>p</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p_j = p^*</annotation></semantics></math>
+and normal utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_j = 1</annotation></semantics></math>).</strong>
+Substituting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>+</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><msup><mi>κ</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p^* = ac^* + \bar r\,\kappa^*</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">ac_j^n = ac^* - \Delta ac_j^n</annotation></semantics></math>
+into
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>p</mi><mo>*</mo></msup><mo>−</mo><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">r_j^n = (p^* - ac_j^n) / \kappa_j^n</annotation></semantics></math>
+yields:</p>
+<div id="eq-profit-bench" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mfrac><msup><mi>κ</mi><mo>*</mo></msup><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo>+</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+r_j^n = \bar r\,\frac{\kappa^*}{\kappa_j^n} + \frac{\Delta ac_j^n}{\kappa_j^n},
+</annotation></semantics></math></p>
+<p><span>(12)</span></p>
+</div>
+<p>or, expressed as the deviation from the general rate of profit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>:</p>
+<div id="eq-profit-bench-gap" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_j^n - \bar r = \frac{\Delta ac_j^n - \bar r\,(\kappa_j^n - \kappa^*)}{\kappa_j^n}.
+</annotation></semantics></math></p>
+<p><span>(13)</span></p>
+</div>
+<p><a href="#eq-profit-bench-gap">Equation 13</a> shows Shaikh’s core
+intra-industry result (2016, Table 7.1, p. 263) in one line: at the
+regulating price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>,
+a plant’s profit-rate differential depends on its average cost advantage
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">\Delta ac_j^n</annotation></semantics></math>
+<em>net of</em> the general return on its extra capital intensity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bar r\,(\kappa_j^n - \kappa^*)</annotation></semantics></math>.
+A lower-cost, more capital-intensive technique
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac_j^n &gt; 0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>&gt;</mo><msup><mi>κ</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\kappa_j^n &gt; \kappa^*</annotation></semantics></math>)
+therefore earns <em>less</em> than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>
+at the regulating price whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>&lt;</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta ac_j^n &lt; \bar r\,(\kappa_j^n - \kappa^*)</annotation></semantics></math>.</p>
+<p><strong>General case (arbitrary selling price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_j</annotation></semantics></math>
+and utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_j \ge 0</annotation></semantics></math>).</strong>
+For any actual selling price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_j</annotation></semantics></math>
+and any capacity utilization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><msub><mi>Y</mi><mi>j</mi></msub><mi>/</mi><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_j = Y_j / Y_j^n \ge 0</annotation></semantics></math>,
+a plant’s <strong>annual operating profit</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Π</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\Pi_j</annotation></semantics></math>
+is sales revenue minus operating costs
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>j</mi></msub><mo>=</mo><msub><mi>v</mi><mi>j</mi></msub><mo>+</mo><msub><mi>f</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">c_j = v_j + f_j</annotation></semantics></math>):</p>
+<div id="eq-profit-level" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Π</mi><mi>j</mi></msub><mo>=</mo><msub><mi>p</mi><mi>j</mi></msub><msub><mi>Y</mi><mi>j</mi></msub><mo>−</mo><msub><mi>c</mi><mi>j</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>Y</mi><mi>j</mi></msub><mo>−</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><mi>δ</mi><mspace width="0.167em"></mspace><msub><mi>K</mi><mi>j</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\Pi_j = p_j Y_j - c_j = (p_j - avc_j)\, Y_j - \phi\, avc^* Y_j^n - \delta\, K_j,
+</annotation></semantics></math></p>
+<p><span>(14)</span></p>
+</div>
+<p>and its <strong>realized rate of profit</strong> on current
+replacement capital
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>j</mi></msub><mo>=</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">K_j = \kappa_j^n Y_j^n</annotation></semantics></math>
+is:</p>
+<div id="eq-profit-rate" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>=</mo><mfrac><msub><mi mathvariant="normal">Π</mi><mi>j</mi></msub><msub><mi>K</mi><mi>j</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>Y</mi><mi>j</mi></msub><mo>−</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><mi>δ</mi><mspace width="0.167em"></mspace><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo>−</mo><mi>δ</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_j = \frac{\Pi_j}{K_j} = \frac{(p_j - avc_j)\, Y_j - \phi\, avc^* Y_j^n - \delta\,\kappa_j^n Y_j^n}{\kappa_j^n Y_j^n} = \frac{(p_j - avc_j)\, u_j - \phi\, avc^*}{\kappa_j^n} - \delta.
+</annotation></semantics></math></p>
+<p><span>(15)</span></p>
+</div>
+<p>Writing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>f</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>p</mi><mo>*</mo></msup><mo>−</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup><mo>−</mo><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msup><mi>p</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(p_j - avc_j)\, u_j - afc_j^n = (p^* - ac^*) + (ac^* - ac_j^n) + (p_j - p^*) + (p_j - avc_j)(u_j - 1)</annotation></semantics></math>
+and substituting <a href="#eq-reg-price">Equation 9</a> and
+<a href="#eq-cost-adv">Equation 8</a> gives an exact decomposition of
+every plant’s profit rate around the general rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>:</p>
+<div id="eq-profit-decomp" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mn>1</mn><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">[</mo><munder><munder><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">cost spectrum</mtext></munder><mo>−</mo><munder><munder><mrow><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">capital-intensity gap</mtext></munder><mo>+</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msup><mi>p</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">price deviation</mtext></munder><mo>+</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">utilization effect</mtext></munder><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">]</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_j - \bar r = \frac{1}{\kappa_j^n}\Big[\underbrace{\Delta ac_j^n}_{\text{cost spectrum}} - \underbrace{\bar r\,(\kappa_j^n - \kappa^*)}_{\text{capital-intensity gap}} + \underbrace{(p_j - p^*)}_{\text{price deviation}} + \underbrace{(p_j - avc_j)(u_j - 1)}_{\text{utilization effect}}\Big].
+</annotation></semantics></math></p>
+<p><span>(16)</span></p>
+</div>
+<p><a href="#eq-profit-decomp">Equation 16</a> holds identically for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_j</annotation></semantics></math>
+and all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_j \ge 0</annotation></semantics></math>
+(including
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_j = 0</annotation></semantics></math>,
+where it reduces to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>=</mo><mi>−</mi><mi>a</mi><mi>f</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mi>/</mi><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">r_j = -afc_j^n / \kappa_j^n</annotation></semantics></math>),
+and isolates all four forces separating a plant’s realized return from
+the general rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>:
+its position on the cost spectrum
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">\Delta ac_j^n</annotation></semantics></math>),
+its relative capital intensity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">\kappa_j^n - \kappa^*</annotation></semantics></math>),
+its selling price relative to the regulating price
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msup><mi>p</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p_j - p^*</annotation></semantics></math>,
+driven by both industry demand pressure and competitive price-cutting),
+and its capacity utilization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_j - 1</annotation></semantics></math>).
+Because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>j</mi></msub><annotation encoding="application/x-tex">K_j</annotation></semantics></math>
+and depreciation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><msub><mi>K</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\delta K_j</annotation></semantics></math>
+are revalued every year at the current capital-goods price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>K</mi></msub><annotation encoding="application/x-tex">p_K</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>j</mi></msub><annotation encoding="application/x-tex">r_j</annotation></semantics></math>
+is a real rate of profit (Shaikh 2016, Appendix 6.2, Eqs. 6.2.2–6.2.3,
+p. 798).</p>
+<hr><p class="small">Next: <a target="_top" href="../index.html#/block-2">Block 2: Pricing and demand allocation</a></p></main></body></html>

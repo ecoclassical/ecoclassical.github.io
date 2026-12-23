@@ -1,0 +1,3 @@
+rule,shape,entry,peak,tent,size,utilization,decision,decides
+current_large,pass,pass,pass,pass,pass,fail,fail,FALSE
+follow_25_large,pass,pass,pass,pass,pass,pass,pass,TRUE

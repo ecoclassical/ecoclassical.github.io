@@ -1,0 +1,370 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Block 2: Pricing and demand allocation</title><style>:root{--ink:#1d2a2b;--muted:#586a6b;--line:#d5dedd;--brand:#0d4a46;--panel:#eff4f3;--accent:#bfe3dc}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+main.doc,body>header#title-block-header,body>nav#TOC{max-width:960px;margin:0 auto;padding:0 32px}
+body:has(nav#TOC){}main.doc{padding-top:24px;padding-bottom:48px}
+body>header#title-block-header{padding-top:28px}
+body>p,body>h1,body>h2,body>h3,body>h4,body>ul,body>ol,body>table,body>pre,body>blockquote,body>hr,body>div{max-width:960px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+h1{font:500 34px/1.15 Georgia,serif;letter-spacing:-.02em;color:var(--brand);margin:.4em 0}
+h2{font-size:21px;margin:1.8em 0 .5em;padding-top:.5em;border-top:1px solid var(--line)}h3{font-size:17px;margin:1.4em 0 .4em}
+.subtitle{color:var(--muted);font-size:18px;margin-top:-.3em}
+.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0}
+.lead{font-size:17px;color:var(--muted)}.small{font-size:13.5px;color:var(--muted)}.muted{fill:#8a968d;color:#8a968d}
+code{font:13px/1.4 ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 4px;border-radius:3px}
+pre{background:var(--panel);padding:12px;overflow:auto;border-radius:4px}pre code{background:none;padding:0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;width:auto}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:2px solid var(--line)}
+.tablewrap{overflow:auto;max-width:100%}.tablewrap.wide table{font-size:12.5px}.tablewrap.wide td{min-width:110px;max-width:420px}
+table.kv td:first-child{white-space:nowrap;width:1%}tr.total td{font-weight:700}
+blockquote{border-left:3px solid var(--accent);margin:1em 0;padding:.2em 1em;color:var(--muted)}
+nav#TOC{font-size:14px;padding-top:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}nav#TOC ul{padding-left:18px;margin:4px 0}
+.banner{background:#fff4d6;border:1px solid #e9c46a;border-left:5px solid #d99a00;padding:12px 16px;border-radius:4px;font-size:14.5px;margin:16px 0}
+.chart{width:100%;max-width:760px;height:auto;display:block;margin:4px 0 6px;background:#fff}
+.chart .lab{font-size:13px;fill:#1d2a2b}.chart .seg{font-size:11px;fill:#fff;font-weight:600}.chart .val{font-size:12px;fill:#586a6b}
+.chart .zero{stroke:#b7c0b9;stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:6px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+details{margin:8px 0 16px}summary{cursor:pointer;font-size:14px;color:var(--muted)}
+.st{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:10px;margin:2px 2px;border:1px solid var(--line)}
+.st.ok{background:#e3f4e6;border-color:#9bd3a6}.st.warn{background:#fff1d6;border-color:#e8c77a}.st.bad{background:#fde3e3;border-color:#eba2a2}
+input[type=search]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;width:min(420px,100%);margin:6px 0}
+math{font-size:1.05em}
+
+a{color:var(--link,#12635e)}
+#TOC{border-bottom:0}
+</style></head><body><main class="doc"><p class="eyebrow">Model · model description</p><h1>Block 2: Pricing and demand allocation</h1><style>.eqn{display:flex;align-items:center;gap:12px;margin:14px 0}.eqn>p{flex:1;margin:0;overflow-x:auto;overflow-y:hidden;padding:6px 0}.eqn>span,.eqn>p:last-child{flex:none;overflow:visible;color:var(--muted)}</style><p>In this block, plants set individual offer prices relative to the
+opening industry reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>,
+compete for aggregate industry demand subject to capacity ceilings, and
+update the reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">p_{t+1}</annotation></semantics></math>
+for the next year.</p>
+<p><strong>Normal and actual output.</strong> The model uses two bases,
+each for a different purpose. <em>Decisions</em> about prices and
+techniques are made at normal output
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_j = 1</annotation></semantics></math>):
+the cost spectrum, the normal price, the choice of who cuts prices, and
+the adoption of new techniques. A plant sets its price before it knows
+its orders, and techniques can only be compared at a common rate of
+utilization. <em>Results</em> are measured at actual output: sales,
+profits, the profit rates of plants and firms, the regulating rate of
+profit that guides investment, and the next reference price. The
+difference between the two is the utilization effect in
+<a target="_top" href="../index.html#/block-1">Equation 16</a>.</p>
+<h2 id="plant-price-setting-rule">Plant price-setting rule</h2>
+<p><strong>Role of the rule.</strong> The rule turns differences in cost
+into differences in price. Plants set their own prices instead of taking
+a market price. They do so by reference to a common price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>,
+inherited from last year, which keeps their offers close to one another.
+The rule sorts plants into three groups:</p>
+<ul>
+<li><strong>Cutters</strong> have lower costs. They sell below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+to win orders, but pass on only part of their advantage and keep the
+rest as profit.</li>
+<li><strong>Followers</strong> have higher costs. They recover only a
+small part of their extra cost through a higher price, so most of it
+reduces their profit rate.</li>
+<li><strong>Entrants</strong>, in their first two years, give a further
+discount to win customers from established plants, whatever their
+cost.</li>
+</ul>
+<p>The offer price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_j</annotation></semantics></math>
+then acts on profit twice: directly, through the margin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">p_j - avc_j</annotation></semantics></math>,
+and indirectly, through the orders the plant receives and hence its
+utilization. No plant calculates the price that would maximize its
+profit. The classification has one further use: the sales of followers
+enter the regulating rate of profit in Block 3.</p>
+<p>At the start of year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+each plant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+compares its normal benchmark price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">p_j^n</annotation></semantics></math>
+(<a target="_top" href="../index.html#/block-1">Equation 11</a>) and
+normal average cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">ac_j^n</annotation></semantics></math>
+against the prevailing reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+and regulating average cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">ac^*</annotation></semantics></math>.
+A plant is eligible to <strong>cut price</strong>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\chi_j = 1</annotation></semantics></math>)
+if either its normal price lies below the reference price or it holds a
+positive cost advantage
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac_j^n &gt; 0</annotation></semantics></math>
+(<a target="_top" href="../index.html#/block-1">Equation 8</a>):</p>
+<div id="eq-cut-elig" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn mathvariant="bold">𝟏</mn><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mo>&lt;</mo><msub><mi>p</mi><mi>t</mi></msub><mspace width="0.278em"></mspace><mo>∨</mo><mspace width="0.278em"></mspace><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>&gt;</mo><mn>0</mn><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\chi_j = \mathbf{1}\!\big\{p_j^n &lt; p_t \;\lor\; \Delta ac_j^n &gt; 0\big\}.
+</annotation></semantics></math></p>
+<p><span>(17)</span></p>
+</div>
+<p>For an eligible cutter
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\chi_j = 1</annotation></semantics></math>),
+the <strong>target price</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>j</mi></msub><annotation encoding="application/x-tex">T_j</annotation></semantics></math>
+is the lower of its own normal price and the reference price minus its
+average cost advantage:</p>
+<div id="eq-target-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>j</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+T_j = \min\!\big(p_j^n,\; p_t - \Delta ac_j^n\big).
+</annotation></semantics></math></p>
+<p><span>(18)</span></p>
+</div>
+<p>At the second target,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">p_t - \Delta ac_j^n</annotation></semantics></math>,
+the plant has the same unit margin at normal capacity as the regulating
+capital selling at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>,
+since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>=</mo><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p_t - \Delta ac_j^n - ac_j^n = p_t - ac^*</annotation></semantics></math>.
+This target is the lower of the two whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><msup><mi>p</mi><mo>*</mo></msup><mo>&lt;</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msup><mi>κ</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p_t - p^* &lt; \bar r\,(\kappa_j^n - \kappa^*)</annotation></semantics></math>,
+that is, for plants that are sufficiently more capital-intensive than
+the regulating capital. In that case a plant with a cost advantage aims
+at a price below its own normal price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">p_j^n</annotation></semantics></math>.</p>
+<p>Each plant then forms its <strong>pre-introductory price
+quote</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mi>j</mi></msub><annotation encoding="application/x-tex">q_j</annotation></semantics></math>:
+cutters move a fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mtext mathvariant="normal">cut</mtext></msub><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">\lambda_{\text{cut}} = 0.35</annotation></semantics></math>
+from the reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+toward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>j</mi></msub><annotation encoding="application/x-tex">T_j</annotation></semantics></math>,
+whereas non-cutters
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\chi_j = 0</annotation></semantics></math>,
+higher-cost followers) pass through a fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mtext mathvariant="normal">high</mtext></msub><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\lambda_{\text{high}} = 0.10</annotation></semantics></math>
+of their log normal-price premium, capped at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>:</p>
+<div id="eq-quote" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>j</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><msub><mi>λ</mi><mtext mathvariant="normal">cut</mtext></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><msub><mi>T</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><msub><mi>p</mi><mi>t</mi></msub><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">(</mo><msub><mi>λ</mi><mtext mathvariant="normal">high</mtext></msub><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mi>/</mi><msub><mi>p</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="0.278em"></mspace><mn>0.5</mn><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">)</mo><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>0</mn><mi>.</mi></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">
+q_j = \begin{cases}
+p_t - \lambda_{\text{cut}}\,(p_t - T_j), &amp; \chi_j = 1, \\[4pt]
+p_t \exp\!\Big(\lambda_{\text{high}}\,\min\!\big\{\log(p_j^n / p_t),\; 0.5\big\}\Big), &amp; \chi_j = 0.
+\end{cases}
+</annotation></semantics></math></p>
+<p><span>(19)</span></p>
+</div>
+<p>Young plants — those in their first two calendar years of operation
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>j</mi></msub><mo>=</mo><mi>t</mi><mo>−</mo><msub><mi>τ</mi><mi>j</mi></msub><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">a_j = t - \tau_j &lt; 2</annotation></semantics></math>)
+— apply an additional <strong>introductory discount</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ι</mi><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">\iota = 0.04</annotation></semantics></math>
+to win customers from incumbents, yielding the plant’s <strong>offer
+price</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_j</annotation></semantics></math>:</p>
+<div id="eq-offer-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>=</mo><msub><mi>q</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ι</mi><mspace width="0.167em"></mspace><msub><mn mathvariant="bold">𝟏</mn><mrow><msub><mi>a</mi><mi>j</mi></msub><mo>&lt;</mo><mn>2</mn></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+p_j = q_j\,\big(1 - \iota\,\mathbf{1}_{a_j &lt; 2}\big).
+</annotation></semantics></math></p>
+<p><span>(20)</span></p>
+</div>
+<h2
+id="aggregate-demand-and-capacity-constrained-sales-allocation">Aggregate
+demand and capacity-constrained sales allocation</h2>
+<p><strong>Summary.</strong> Sales are determined in two stages: first
+how much the industry sells, then who sells it.</p>
+<ol type="1">
+<li><strong>Average offer.</strong> The offer prices of all plants are
+averaged, with capacity as the weight, into
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">\bar p_t</annotation></semantics></math>.</li>
+<li><strong>Total demand.</strong> This average determines the quantity
+demanded from the whole industry,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>t</mi></msub><annotation encoding="application/x-tex">D_t</annotation></semantics></math>.
+Demand grows by 3 percent a year and falls when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">\bar p_t</annotation></semantics></math>
+rises relative to the regulating prime cost. At this stage buyers
+respond only to the average, not to any single plant.</li>
+<li><strong>Division among plants.</strong> Orders are divided in
+proportion to capacity, adjusted for relative price and customer
+preference. With equal preferences, a plant 1 percent cheaper than the
+average receives about 2 percent more orders per unit of capacity than a
+plant at the average price.</li>
+<li><strong>Capacity ceiling.</strong> No plant can produce more than
+125 percent of its normal capacity. Orders above that ceiling are passed
+on to plants with room left, in the same proportions.</li>
+</ol>
+<p><strong>How utilization is determined.</strong> No plant selects its
+utilization rate, and there is no target rate. The plant sets a price,
+its capacity was fixed when it was built, and output equals the orders
+it receives up to the ceiling. Utilization is the ratio of that output
+to normal capacity. It is therefore the result of three things: total
+demand relative to the capacity of the industry, the plant’s price
+relative to those of its rivals, and the preference of its customers.
+<a href="#eq-util-rel">Equation 26</a> states this for years in which no
+plant reaches the ceiling.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">\bar p_t</annotation></semantics></math>
+be the <strong>capacity-weighted industry offer price</strong>:</p>
+<div id="eq-pbar" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msub><mi>p</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\bar p_t = \frac{\sum_{j \in J_t} p_j\, Y_j^n}{\sum_{j \in J_t} Y_j^n}.
+</annotation></semantics></math></p>
+<p><span>(21)</span></p>
+</div>
+<p>Aggregate industry demand
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>t</mi></msub><annotation encoding="application/x-tex">D_t</annotation></semantics></math>
+grows at an exogenous trend rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">g = 0.03</annotation></semantics></math>
+and responds to the industry offer price relative to regulating prime
+cost with price elasticity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mi>D</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\varepsilon_D = 1</annotation></semantics></math>:</p>
+<div id="eq-demand" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>t</mi></msub><mo>=</mo><msub><mi>D</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>g</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msup><mspace width="0.167em"></mspace><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><msub><mi>ε</mi><mi>D</mi></msub></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msubsup><mi>p</mi><mn>1</mn><mo>*</mo></msubsup><msup><mo stretchy="false" form="postfix">)</mo><msub><mi>ε</mi><mi>D</mi></msub></msup><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mn>1</mn></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>,</mo></mrow><annotation encoding="application/x-tex">
+D_t = D_0\,(1 + g)^{t-1}\,\left(\frac{\bar p_t}{avc_t^*}\right)^{-\varepsilon_D}, \qquad D_0 = (p_1^*)^{\varepsilon_D}\sum_{j \in J_1} Y_j^n,
+</annotation></semantics></math></p>
+<p><span>(22)</span></p>
+</div>
+<p>where the scale constant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>0</mn></msub><annotation encoding="application/x-tex">D_0</annotation></semantics></math>
+sets demand equal to opening capacity when the average offer is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mn>1</mn><mo>*</mo></msubsup><annotation encoding="application/x-tex">p_1^*</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">avc_1^* = 1</annotation></semantics></math>.
+Because demand responds to the ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">\bar p_t / avc_t^*</annotation></semantics></math>,
+technical progress that lowers price and regulating cost in the same
+proportion leaves the quantity demanded on its trend.</p>
+<p>Buyers allocate orders across plants according to <strong>customer
+demand weights</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>j</mi></msub><annotation encoding="application/x-tex">w_j</annotation></semantics></math>
+that scale with normal capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">Y_j^n</annotation></semantics></math>,
+penalize above-average prices with sensitivity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>c</mi></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta_c = 2</annotation></semantics></math>,
+and include a persistent plant-specific customer preference
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">z_{j,t}</annotation></semantics></math>:</p>
+<div id="eq-weights" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>j</mi></msub><mo>=</mo><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><msub><mi>β</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>p</mi><mi>j</mi></msub><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub></mfrac><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>z</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+w_j = Y_j^n\,\exp\!\left[-\beta_c\left(\frac{p_j}{\bar p_t} - 1\right) + z_{j,t}\right],
+</annotation></semantics></math></p>
+<p><span>(23)</span></p>
+</div>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">z_{j,t}</annotation></semantics></math>
+follows a stationary AR(1) process updated at the close of each year
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>z</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><msqrt><mn>0.75</mn></msqrt><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>z</mi></msub><msub><mi>ν</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">z_{j,t+1} = 0.5\, z_{j,t} + \sqrt{0.75}\,\sigma_z \nu_{j,t}</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>∼</mo><mi mathvariant="script">𝒩</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\nu_{j,t} \sim \mathcal{N}(0, 1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>z</mi></msub><mo>=</mo><mn>0.015</mn></mrow><annotation encoding="application/x-tex">\sigma_z = 0.015</annotation></semantics></math>).</p>
+<p>Because each plant’s realized output is bounded above by engineering
+capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">u_{\max} Y_j^n</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">u_{\max} = 1.25</annotation></semantics></math>),
+demand
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>t</mi></msub><annotation encoding="application/x-tex">D_t</annotation></semantics></math>
+is allocated in rounds. Starting from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Y</mi><mi>j</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Y_j^{(0)} = 0</annotation></semantics></math>
+and unfilled orders
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>Q</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><msub><mi>D</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Q^{(0)} = D_t</annotation></semantics></math>,
+each round
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">\rho = 1, 2, \dots</annotation></semantics></math>
+divides the unfilled orders among the plants that still have room,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>ρ</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub><mo>:</mo><msubsup><mi>Y</mi><mi>j</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>&lt;</mo><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">O_\rho = \{j \in J_t : Y_j^{(\rho-1)} &lt; u_{\max} Y_j^n\}</annotation></semantics></math>:</p>
+<div id="eq-alloc" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msubsup><mi>Y</mi><mi>j</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">{</mo><msub><mi>u</mi><mi mathvariant="normal">max</mi></msub><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>−</mo><msubsup><mi>Y</mi><mi>j</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>,</mo><mspace width="0.278em"></mspace><msup><mi>Q</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mspace width="0.167em"></mspace><mfrac><msub><mi>w</mi><mi>j</mi></msub><mrow><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi>O</mi><mi>ρ</mi></msub></mrow></munder><msub><mi>w</mi><mi>m</mi></msub></mrow></mfrac><mo stretchy="true" form="postfix">}</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>Q</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><msub><mi>D</mi><mi>t</mi></msub><mo>−</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\Delta Y_j^{(\rho)} = \min\!\left\{u_{\max} Y_j^n - Y_j^{(\rho-1)},\; Q^{(\rho-1)}\,\frac{w_j}{\sum_{m \in O_\rho} w_m}\right\}, \qquad Q^{(\rho)} = D_t - \sum_{j \in J_t} Y_j^{(\rho)},
+</annotation></semantics></math></p>
+<p><span>(24)</span></p>
+</div>
+<p>until all orders are filled, which takes at most three rounds in the
+simulations. This yields each plant’s realized output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>j</mi></msub><annotation encoding="application/x-tex">Y_j</annotation></semantics></math>,
+<strong>plant capacity utilization</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>j</mi></msub><annotation encoding="application/x-tex">u_j</annotation></semantics></math>,
+and <strong>industry capacity utilization</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>t</mi></msub><annotation encoding="application/x-tex">u_t</annotation></semantics></math>:</p>
+<div id="eq-util" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><mfrac><msub><mi>Y</mi><mi>j</mi></msub><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msub><mi>Y</mi><mi>j</mi></msub></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+u_j = \frac{Y_j}{Y_j^n}, \qquad u_t = \frac{\sum_{j \in J_t} Y_j}{\sum_{j \in J_t} Y_j^n}.
+</annotation></semantics></math></p>
+<p><span>(25)</span></p>
+</div>
+<p>When no plant reaches the ceiling, each plant sells
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>j</mi></msub><mi>/</mi><msub><mo>∑</mo><mi>m</mi></msub><msub><mi>w</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">D_t\, w_j / \sum_m w_m</annotation></semantics></math>,
+and its utilization is the product of industry utilization and its own
+relative attractiveness to buyers:</p>
+<div id="eq-util-rel" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><msub><mi>u</mi><mi>t</mi></msub><mspace width="0.278em"></mspace><mfrac><mrow><msub><mi>w</mi><mi>j</mi></msub><mi>/</mi><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msub><mi>w</mi><mi>m</mi></msub><mi minsize="120%" maxsize="120%" stretchy="true">/</mi><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>m</mi><mi>n</mi></msubsup></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><mfrac><msub><mi>D</mi><mi>t</mi></msub><mrow><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>m</mi><mi>n</mi></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+u_j = u_t\;\frac{w_j / Y_j^n}{\sum_{m \in J_t} w_m \big/ \sum_{m \in J_t} Y_m^n}, \qquad u_t = \frac{D_t}{\sum_{m \in J_t} Y_m^n}.
+</annotation></semantics></math></p>
+<p><span>(26)</span></p>
+</div>
+<p>The first factor is common to all plants and depends on past
+investment (Block 4) and current demand. The second depends on the
+plant’s own price and customer preference. The ceiling seldom binds. In
+40 histories of 800 years, about one plant-year in 900 reached it. But
+at least one plant did so in 81 percent of the years. In those years
+<a href="#eq-util-rel">Equation 26</a> is an approximation, because the
+orders those plants could not fill go to the others.</p>
+<h2 id="reference-price-adjustment">Reference price adjustment</h2>
+<p>The <strong>reference price</strong> changes for two reasons: the
+state of capacity, and the cost of the regulating technique.</p>
+<p><strong>The reference cost.</strong> For Shaikh, the regulating
+capitals are the price leaders, and “their price becomes the benchmark
+for market prices” (2016, p. 268). Rivals do not match a lower cost at
+once. The industry’s prices are therefore based on a <strong>reference
+cost</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow><annotation encoding="application/x-tex">avc_t^{\text{ref}}</annotation></semantics></math>,
+which each year closes a fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mi>c</mi></msub><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\lambda_c = 0.25</annotation></semantics></math>
+of its log distance from the prime cost of the regulating technique:</p>
+<div id="eq-ref-cost" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mtext mathvariant="normal">ref</mtext></msubsup><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>λ</mi><mi>c</mi></msub></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mtext mathvariant="normal">ref</mtext></msubsup><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mo>*</mo></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+avc_{t+1}^{\text{ref}} = avc_t^{\text{ref}}\left(\frac{avc_{t+1}^*}{avc_t^{\text{ref}}}\right)^{\lambda_c}, \qquad avc_1^{\text{ref}} = avc_1^* .
+</annotation></semantics></math></p>
+<p><span>(27)</span></p>
+</div>
+<p>A fall in regulating cost thus reaches prices with a mean delay of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>λ</mi><mi>c</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msub><mi>λ</mi><mi>c</mi></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">(1-\lambda_c)/\lambda_c = 3</annotation></semantics></math>
+years. The value of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mi>c</mi></msub><annotation encoding="application/x-tex">\lambda_c</annotation></semantics></math>
+is a modelling choice, not an estimate. It equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mi>p</mi></msub><annotation encoding="application/x-tex">\lambda_p</annotation></semantics></math>
+below, so prices respond to costs and to capacity at the same speed.</p>
+<p><strong>The reference price.</strong> At the end of the year, once
+diffusion (Block 5) has determined
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_{t+1}^*</annotation></semantics></math>,
+the reference price moves in proportion to the reference cost and
+adjusts toward capacity balance with speed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mi>p</mi></msub><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\lambda_p = 0.25</annotation></semantics></math>:</p>
+<div id="eq-ref-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>p</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>λ</mi><mi>p</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>t</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mspace width="0.167em"></mspace><mfrac><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mtext mathvariant="normal">ref</mtext></msubsup></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+p_{t+1} = p_t\,\big(1 + \lambda_p\,(u_t - 1)\big)\,\frac{avc_{t+1}^{\text{ref}}}{avc_t^{\text{ref}}}.
+</annotation></semantics></math></p>
+<p><span>(28)</span></p>
+</div>
+<p>Excess utilization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_t &gt; 1</annotation></semantics></math>)
+pushes next year’s reference price upward relative to cost; excess
+capacity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_t &lt; 1</annotation></semantics></math>)
+pushes it downward. Neither term pulls the price toward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>
+directly. That happens only through investment: when the price is high,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">r_t^*</annotation></semantics></math>
+exceeds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>r</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar r</annotation></semantics></math>,
+capacity grows faster than demand, utilization falls and the price
+follows (Block 4). The result is the turbulent gravitation of the price
+around the regulating price.</p>
+<p><strong>Utilization is normal on average.</strong> In the long run
+the reference cost falls as fast as the regulating cost. The price can
+therefore keep pace with falling costs without excess capacity, and
+utilization fluctuates around its normal level, as Shaikh expects (2016,
+p. 363). In the simulations (years 761–800, mean of 40 histories),
+regulating cost falls by 1.7 percent a year and mean utilization is
+100.0 percent. The reference price averages
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.413</mn><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">1.413\,avc^*</annotation></semantics></math>
+against
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mn>1.40</mn><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p^* = 1.40\,avc^*</annotation></semantics></math>,
+and it is below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>
+in 43 percent of years.</p>
+<hr><p class="small">Previous: <a target="_top" href="../index.html#/block-1">Block 1: Costs, normal price, and profitability</a> · Next: <a target="_top" href="../index.html#/block-3">Block 3: Firm accounts and the regulating rate of profit</a></p></main></body></html>

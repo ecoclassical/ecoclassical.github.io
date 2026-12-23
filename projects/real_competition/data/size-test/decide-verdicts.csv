@@ -1,0 +1,17 @@
+rule,M,population,centre,tolerance,shape,entry,peak,joint
+benchmark,0,all,fitted,0.05,inconclusive,pass,pass,inconclusive
+benchmark,0,all,fitted,0.1,pass,pass,pass,pass
+benchmark,0,all,regulating,0.05,fail,pass,pass,
+benchmark,0,all,regulating,0.1,inconclusive,pass,pass,
+benchmark,0,producing,fitted,0.05,inconclusive,pass,pass,inconclusive
+benchmark,0,producing,fitted,0.1,pass,pass,pass,pass
+benchmark,0,producing,regulating,0.05,fail,pass,pass,
+benchmark,0,producing,regulating,0.1,inconclusive,pass,pass,
+not_dearer,0,all,fitted,0.05,inconclusive,pass,pass,inconclusive
+not_dearer,0,all,fitted,0.1,pass,pass,pass,pass
+not_dearer,0,all,regulating,0.05,fail,pass,pass,
+not_dearer,0,all,regulating,0.1,fail,pass,pass,
+not_dearer,0,producing,fitted,0.05,inconclusive,pass,pass,inconclusive
+not_dearer,0,producing,fitted,0.1,pass,pass,pass,pass
+not_dearer,0,producing,regulating,0.05,fail,pass,pass,
+not_dearer,0,producing,regulating,0.1,fail,pass,pass,

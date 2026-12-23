@@ -1,0 +1,165 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Block 6: Plant scale and owner-linked investment</title><style>:root{--ink:#1d2a2b;--muted:#586a6b;--line:#d5dedd;--brand:#0d4a46;--panel:#eff4f3;--accent:#bfe3dc}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+main.doc,body>header#title-block-header,body>nav#TOC{max-width:960px;margin:0 auto;padding:0 32px}
+body:has(nav#TOC){}main.doc{padding-top:24px;padding-bottom:48px}
+body>header#title-block-header{padding-top:28px}
+body>p,body>h1,body>h2,body>h3,body>h4,body>ul,body>ol,body>table,body>pre,body>blockquote,body>hr,body>div{max-width:960px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+h1{font:500 34px/1.15 Georgia,serif;letter-spacing:-.02em;color:var(--brand);margin:.4em 0}
+h2{font-size:21px;margin:1.8em 0 .5em;padding-top:.5em;border-top:1px solid var(--line)}h3{font-size:17px;margin:1.4em 0 .4em}
+.subtitle{color:var(--muted);font-size:18px;margin-top:-.3em}
+.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0}
+.lead{font-size:17px;color:var(--muted)}.small{font-size:13.5px;color:var(--muted)}.muted{fill:#8a968d;color:#8a968d}
+code{font:13px/1.4 ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 4px;border-radius:3px}
+pre{background:var(--panel);padding:12px;overflow:auto;border-radius:4px}pre code{background:none;padding:0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;width:auto}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:2px solid var(--line)}
+.tablewrap{overflow:auto;max-width:100%}.tablewrap.wide table{font-size:12.5px}.tablewrap.wide td{min-width:110px;max-width:420px}
+table.kv td:first-child{white-space:nowrap;width:1%}tr.total td{font-weight:700}
+blockquote{border-left:3px solid var(--accent);margin:1em 0;padding:.2em 1em;color:var(--muted)}
+nav#TOC{font-size:14px;padding-top:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}nav#TOC ul{padding-left:18px;margin:4px 0}
+.banner{background:#fff4d6;border:1px solid #e9c46a;border-left:5px solid #d99a00;padding:12px 16px;border-radius:4px;font-size:14.5px;margin:16px 0}
+.chart{width:100%;max-width:760px;height:auto;display:block;margin:4px 0 6px;background:#fff}
+.chart .lab{font-size:13px;fill:#1d2a2b}.chart .seg{font-size:11px;fill:#fff;font-weight:600}.chart .val{font-size:12px;fill:#586a6b}
+.chart .zero{stroke:#b7c0b9;stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:6px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+details{margin:8px 0 16px}summary{cursor:pointer;font-size:14px;color:var(--muted)}
+.st{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:10px;margin:2px 2px;border:1px solid var(--line)}
+.st.ok{background:#e3f4e6;border-color:#9bd3a6}.st.warn{background:#fff1d6;border-color:#e8c77a}.st.bad{background:#fde3e3;border-color:#eba2a2}
+input[type=search]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;width:min(420px,100%);margin:6px 0}
+math{font-size:1.05em}
+
+a{color:var(--link,#12635e)}
+#TOC{border-bottom:0}
+</style></head><body><main class="doc"><p class="eyebrow">Model · model description</p><h1>Block 6: Plant scale and owner-linked investment</h1><style>.eqn{display:flex;align-items:center;gap:12px;margin:14px 0}.eqn>p{flex:1;margin:0;overflow-x:auto;overflow-y:hidden;padding:6px 0}.eqn>span,.eqn>p:last-child{flex:none;overflow:visible;color:var(--muted)}</style><p>Plants within the same installation vintage differ in capacity,
+larger owners tend to install larger plants, and larger plants embody
+lower prime cost at higher capital intensity. No firm builds a plant so
+large that it would cost more per unit than a typical one.</p>
+<h2
+id="owner-linked-scale-draw-size-limit-and-capacity-split">Owner-linked
+scale draw, size limit and capacity split</h2>
+<p>For each project slot
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">s = 1, \dots, M</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>s</mi></msub><annotation encoding="application/x-tex">x_s</annotation></semantics></math>
+compare the assigned owner’s capital before scrapping,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mrow><mi>i</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><annotation encoding="application/x-tex">K_{i(s)}</annotation></semantics></math>
+(<a target="_top" href="../index.html#/block-3">Equation 29</a>), with
+the median
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>K</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub><mo>=</mo><msub><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></mrow><mi>i</mi></msub><msub><mi>K</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\widetilde K_t = \mathrm{median}_i K_i</annotation></semantics></math>
+across all owners. It is zero for newly founded firms. Since all
+machinery is valued at the same price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>K</mi></msub><annotation encoding="application/x-tex">p_K</annotation></semantics></math>,
+this ratio of values is also the ratio of the quantities of machinery
+owned:</p>
+<div id="eq-owner-rel" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>s</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msub><mi>K</mi><mrow><mi>i</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mi>/</mi><msub><mover><mi>K</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mtext mathvariant="normal">incumbent slot</mtext><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><mn>0</mn><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mtext mathvariant="normal">new-firm slot</mtext><mi>.</mi></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">
+x_s = \begin{cases}
+\log\!\big(K_{i(s)} / \widetilde K_t\big), &amp; \text{incumbent slot}, \\[4pt]
+0, &amp; \text{new-firm slot}.
+\end{cases}
+</annotation></semantics></math></p>
+<p><span>(51)</span></p>
+</div>
+<p>Each slot draws a clipped log relative scale
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>s</mi></msub><annotation encoding="application/x-tex">d_s</annotation></semantics></math>
+with owner elasticity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mtext mathvariant="normal">scale</mtext></msub><mo>=</mo><mn>0.20</mn></mrow><annotation encoding="application/x-tex">\beta_{\text{scale}} = 0.20</annotation></semantics></math>
+and idiosyncratic dispersion
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>q</mi></msub><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">\sigma_q = 0.40</annotation></semantics></math>,
+which is centered to mean zero across the year’s
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+projects and then limited to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>l</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar l</annotation></semantics></math>:</p>
+<div id="eq-scale-draw" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>s</mi></msub><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><msub><mi>β</mi><mtext mathvariant="normal">scale</mtext></msub><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>s</mi></msub><mo>+</mo><msub><mi>σ</mi><mi>q</mi></msub><msub><mi>ε</mi><mi>s</mi></msub><msubsup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo><mrow><mi>−</mi><mn>1.5</mn></mrow><mn>1.5</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>ε</mi><mi>s</mi></msub><mover><mo>∼</mo><mtext mathvariant="normal">i.i.d.</mtext></mover><mi mathvariant="script">𝒩</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>l</mi><mi>s</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">{</mo><msub><mi>d</mi><mi>s</mi></msub><mo>−</mo><mfrac><mn>1</mn><mi>M</mi></mfrac><munderover><mo>∑</mo><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><mi>M</mi></munderover><msub><mi>d</mi><mi>m</mi></msub><mo>,</mo><mspace width="0.278em"></mspace><mspace width="0.278em"></mspace><mover><mi>l</mi><mo accent="true">‾</mo></mover><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+d_s = \big[\beta_{\text{scale}}\, x_s + \sigma_q \varepsilon_s\big]_{-1.5}^{1.5}, \qquad \varepsilon_s \stackrel{\text{i.i.d.}}{\sim} \mathcal{N}(0, 1), \qquad l_s = \min\!\Big\{d_s - \frac{1}{M}\sum_{m=1}^{M} d_m,\;\; \bar l\Big\}.
+</annotation></semantics></math></p>
+<p><span>(52)</span></p>
+</div>
+<p><strong>The size limit.</strong> The limit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>l</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\bar l &gt; 0</annotation></semantics></math>
+is the size at which the regulating technique costs as much per unit as
+in a typical plant:</p>
+<div id="eq-scale-limit" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mo>;</mo><mspace width="0.167em"></mspace><mover><mi>l</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mo>;</mo><mspace width="0.167em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mover><mi>l</mi><mo accent="true">‾</mo></mover></mrow></msup><mo>+</mo><mi>δ</mi><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><msub><mi>γ</mi><mi>k</mi></msub><mover><mi>l</mi><mo accent="true">‾</mo></mover></mrow></msup><mo>=</mo><mn>1</mn><mo>+</mo><mi>δ</mi><msub><mi>k</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C(avc_t^*, k_t^*;\, \bar l) = C(avc_t^*, k_t^*;\, 0) \quad \Longleftrightarrow \quad e^{-\gamma_{avc} \bar l} + \delta k_0\, e^{\gamma_k \bar l} = 1 + \delta k_0.
+</annotation></semantics></math></p>
+<p><span>(53)</span></p>
+</div>
+<p>The second form follows from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>K</mi></msub><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mo>=</mo><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">p_K k_t^* = k_0\, avc_t^*</annotation></semantics></math>
+and shows that the limit is the same every year. It depends only on
+parameters already given:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>l</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>1.12</mn></mrow><annotation encoding="application/x-tex">\bar l = 1.12</annotation></semantics></math>,
+or 3.07 times the typical size. Average cost is lowest at 1.8 times the
+typical size, where it is about 1 percent of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>
+below that of a typical plant. Beyond that point the additional
+depreciation exceeds the saving in prime cost, and at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>l</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar l</annotation></semantics></math>
+it has used up the whole saving.</p>
+<p>The limit extends Shaikh’s criterion of lower cost from the technique
+to the plant as it is built. It binds owners who could build a smaller
+and cheaper plant. It does not require them to choose the cheapest size,
+and it does not help small owners: plants below the typical size cost
+more per unit, but their owners lack the capital to build larger. In the
+simulations (years 761–800, mean of 40 histories), 4.5 percent of new
+plants are at the limit, with 11 percent of new capacity.</p>
+<p>Gross new capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mi>t</mi></msub><annotation encoding="application/x-tex">I_t</annotation></semantics></math>
+(<a target="_top" href="../index.html#/block-4">Equation 39</a>) is
+partitioned across the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+projects in proportion to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><msub><mi>l</mi><mi>s</mi></msub></msup><annotation encoding="application/x-tex">e^{l_s}</annotation></semantics></math>,
+so that capacity not built by owners at the limit is spread over all
+plants of the year:</p>
+<div id="eq-scale-cap" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Y</mi><mi>s</mi><mi>n</mi></msubsup><mo>=</mo><msub><mi>I</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><mfrac><msup><mi>e</mi><msub><mi>l</mi><mi>s</mi></msub></msup><mrow><munderover><mo>∑</mo><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><mi>M</mi></munderover><msup><mi>e</mi><msub><mi>l</mi><mi>m</mi></msub></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+Y_s^n = I_t\,\frac{e^{l_s}}{\sum_{m=1}^{M} e^{l_m}}.
+</annotation></semantics></math></p>
+<p><span>(54)</span></p>
+</div>
+<h2
+id="scale-dependent-embodied-technique-and-stock-transition">Scale-dependent
+embodied technique and stock transition</h2>
+<p>Each plant’s installed prime cost and physical capital per unit of
+normal capacity adjust with its log scale
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>l</mi><mi>s</mi></msub><annotation encoding="application/x-tex">l_s</annotation></semantics></math>
+according to elasticities
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mo>=</mo><mn>0.09</mn></mrow><annotation encoding="application/x-tex">\gamma_{avc} = 0.09</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mi>k</mi></msub><mo>=</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">\gamma_k = 0.60</annotation></semantics></math>,
+and remain fixed for life:</p>
+<div id="eq-scale-tech" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>s</mi></msub><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>s</mi><mn>0</mn></msubsup><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><msub><mi>l</mi><mi>s</mi></msub></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>k</mi><mi>s</mi></msub><mo>=</mo><msubsup><mi>k</mi><mi>s</mi><mn>0</mn></msubsup><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><msub><mi>γ</mi><mi>k</mi></msub><msub><mi>l</mi><mi>s</mi></msub></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+avc_s = avc_s^0\, e^{-\gamma_{avc} l_s}, \qquad k_s = k_s^0\, e^{\gamma_k l_s}.
+</annotation></semantics></math></p>
+<p><span>(55)</span></p>
+</div>
+<p>Larger installations therefore economize on variable prime cost while
+requiring more physical machinery per unit of normal capacity (in
+addition to their larger capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>Y</mi><mi>s</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">Y_s^n</annotation></semantics></math>).
+Both base
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>s</mi><mn>0</mn></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>s</mi><mn>0</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_s^0, k_s^0)</annotation></semantics></math>
+and installed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>s</mi></msub><mo>,</mo><msub><mi>k</mi><mi>s</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_s, k_s)</annotation></semantics></math>
+coefficients are stored: installed coefficients govern pricing,
+accounts, and scrapping (Blocks 1–4), while base coefficients govern
+emulation (Block 5).</p>
+<p>New plants enter the stock with commissioning year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>τ</mi><mi>s</mi></msub><mo>=</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\tau_s = t + 1</annotation></semantics></math>
+and a fresh customer preference draw
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mrow><mi>s</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>∼</mo><mi mathvariant="script">𝒩</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><msubsup><mi>σ</mi><mi>z</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">z_{s,t} \sim \mathcal{N}(0, \sigma_z^2)</annotation></semantics></math>,
+first selling in year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t + 1</annotation></semantics></math>.
+Installed industry capacity evolves according to:</p>
+<div id="eq-stock-trans" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>G</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>+</mo><msub><mi>I</mi><mi>t</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+Y_{t+1}^n = \sum_{j \in J_t} (1 - G_j)\, Y_j^n + I_t.
+</annotation></semantics></math></p>
+<p><span>(56)</span></p>
+</div>
+<hr><p class="small">Previous: <a target="_top" href="../index.html#/block-5">Block 5: Technical change and diffusion</a> · Next: <a target="_top" href="../index.html#/parameters">Initialization and benchmark parameters</a></p></main></body></html>

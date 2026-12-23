@@ -1,0 +1,486 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Compact description: nine equations</title><style>:root{--ink:#1d2a2b;--muted:#586a6b;--line:#d5dedd;--brand:#0d4a46;--panel:#eff4f3;--accent:#bfe3dc}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+main.doc,body>header#title-block-header,body>nav#TOC{max-width:960px;margin:0 auto;padding:0 32px}
+body:has(nav#TOC){}main.doc{padding-top:24px;padding-bottom:48px}
+body>header#title-block-header{padding-top:28px}
+body>p,body>h1,body>h2,body>h3,body>h4,body>ul,body>ol,body>table,body>pre,body>blockquote,body>hr,body>div{max-width:960px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+h1{font:500 34px/1.15 Georgia,serif;letter-spacing:-.02em;color:var(--brand);margin:.4em 0}
+h2{font-size:21px;margin:1.8em 0 .5em;padding-top:.5em;border-top:1px solid var(--line)}h3{font-size:17px;margin:1.4em 0 .4em}
+.subtitle{color:var(--muted);font-size:18px;margin-top:-.3em}
+.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0}
+.lead{font-size:17px;color:var(--muted)}.small{font-size:13.5px;color:var(--muted)}.muted{fill:#8a968d;color:#8a968d}
+code{font:13px/1.4 ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 4px;border-radius:3px}
+pre{background:var(--panel);padding:12px;overflow:auto;border-radius:4px}pre code{background:none;padding:0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;width:auto}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:2px solid var(--line)}
+.tablewrap{overflow:auto;max-width:100%}.tablewrap.wide table{font-size:12.5px}.tablewrap.wide td{min-width:110px;max-width:420px}
+table.kv td:first-child{white-space:nowrap;width:1%}tr.total td{font-weight:700}
+blockquote{border-left:3px solid var(--accent);margin:1em 0;padding:.2em 1em;color:var(--muted)}
+nav#TOC{font-size:14px;padding-top:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}nav#TOC ul{padding-left:18px;margin:4px 0}
+.banner{background:#fff4d6;border:1px solid #e9c46a;border-left:5px solid #d99a00;padding:12px 16px;border-radius:4px;font-size:14.5px;margin:16px 0}
+.chart{width:100%;max-width:760px;height:auto;display:block;margin:4px 0 6px;background:#fff}
+.chart .lab{font-size:13px;fill:#1d2a2b}.chart .seg{font-size:11px;fill:#fff;font-weight:600}.chart .val{font-size:12px;fill:#586a6b}
+.chart .zero{stroke:#b7c0b9;stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:6px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+details{margin:8px 0 16px}summary{cursor:pointer;font-size:14px;color:var(--muted)}
+.st{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:10px;margin:2px 2px;border:1px solid var(--line)}
+.st.ok{background:#e3f4e6;border-color:#9bd3a6}.st.warn{background:#fff1d6;border-color:#e8c77a}.st.bad{background:#fde3e3;border-color:#eba2a2}
+input[type=search]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;width:min(420px,100%);margin:6px 0}
+math{font-size:1.05em}
+
+a{color:var(--link,#12635e)}
+#TOC{border-bottom:0}
+</style></head><body><main class="doc"><p class="eyebrow">Model · compact description</p><h1>Compact description: nine equations</h1><style>.eqn{display:flex;align-items:center;gap:12px;margin:14px 0}.eqn>p{flex:1;margin:0;overflow-x:auto;overflow-y:hidden;padding:6px 0}.eqn>span,.eqn>p:last-child{flex:none;overflow:visible;color:var(--muted)}</style><p>The full model description has 56 equations because it follows every
+plant and every firm. Most of them do not drive the industry. This
+document gives the nine that do, shows how they were obtained, and
+compares their results with those of the full model. All symbols and
+parameter values are those of the full description. All results are
+simulated.</p>
+<p>The dynamics consist of two loops. In the <strong>technique
+loop</strong>, new plants with lower costs change the regulating
+technique, and every existing plant falls behind. In the <strong>price
+loop</strong>, the price, utilization and investment respond to each
+fall in the regulating cost and return toward the price of production.
+The profit rates of plants and firms are a result of both loops.</p>
+<h2 id="the-equations">The equations</h2>
+<h3 id="the-price-loop">The price loop</h3>
+<p>Four variables move together: the reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>,
+the reference cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow><annotation encoding="application/x-tex">avc_t^{\text{ref}}</annotation></semantics></math>
+that prices follow, the utilization of the industry
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>t</mi></msub><annotation encoding="application/x-tex">u_t</annotation></semantics></math>,
+and the regulating rate of profit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">r_t^*</annotation></semantics></math>.
+The loop takes the prime cost of the regulating technique,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_t^*</annotation></semantics></math>,
+from the technique loop.</p>
+<p>The reference price rises when utilization is above normal, and it
+moves in proportion to the reference cost:</p>
+<div id="eq-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>p</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>λ</mi><mi>p</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>u</mi><mi>t</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mspace width="0.167em"></mspace><mfrac><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mtext mathvariant="normal">ref</mtext></msubsup></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+p_{t+1} = p_t\,\big(1 + \lambda_p\,(u_t - 1)\big)\,\frac{avc_{t+1}^{\text{ref}}}{avc_t^{\text{ref}}}.
+</annotation></semantics></math></p>
+<p><span>(1)</span></p>
+</div>
+<p>The reference cost follows the regulating cost with a delay:</p>
+<div id="eq-lag" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mtext mathvariant="normal">ref</mtext></msubsup><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>λ</mi><mi>c</mi></msub></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+avc_{t+1}^{\text{ref}} = avc_t^{\text{ref}}\left(\frac{avc_{t+1}^*}{avc_t^{\text{ref}}}\right)^{\lambda_c}.
+</annotation></semantics></math></p>
+<p><span>(2)</span></p>
+</div>
+<p>Utilization is demand relative to capacity,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><msub><mi>D</mi><mi>t</mi></msub><mi>/</mi><msubsup><mi>Y</mi><mi>t</mi><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">u_t = D_t / Y_t^n</annotation></semantics></math>.
+Demand grows at the rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+and falls in proportion to the price relative to the regulating cost,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">p_t / avc_t^*</annotation></semantics></math>.
+Capacity grows at the rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g + \theta\,(r_t^* - \bar r)</annotation></semantics></math>.
+Hence</p>
+<div id="eq-use" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>≃</mo><msub><mi>u</mi><mi>t</mi></msub><mspace width="0.278em"></mspace><mfrac><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>g</mi><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mspace width="0.278em"></mspace><mfrac><mrow><msub><mi>p</mi><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><mrow><msub><mi>p</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+u_{t+1} \simeq u_t\;\frac{1 + g}{1 + g + \theta\,(r_t^* - \bar r)}\;\frac{p_t / avc_t^*}{p_{t+1} / avc_{t+1}^*}.
+</annotation></semantics></math></p>
+<p><span>(3)</span></p>
+</div>
+<p>The regulating rate of profit depends on the price and on
+utilization:</p>
+<div id="eq-rate" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>≃</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>u</mi><mi>t</mi></msub><mo>−</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><mrow><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow></mfrac><mo>−</mo><mi>δ</mi><mo>−</mo><mn>0.006</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_t^* \simeq \frac{(p_t - avc_t^*)\,u_t - \phi\, avc_t^*}{k_0\, avc_t^*} - \delta - 0.006.
+</annotation></semantics></math></p>
+<p><span>(4)</span></p>
+</div>
+<p><a href="#eq-price">Equation 1</a> and <a href="#eq-lag">Equation
+2</a> are exactly those of the full model. The other two are
+approximations. <a href="#eq-use">Equation 3</a> replaces the average
+offer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">\bar p_t</annotation></semantics></math>
+by the reference price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>.
+<a href="#eq-rate">Equation 4</a> is the profit rate of a plant with the
+regulating technique that sells at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+and works at the utilization of the industry, less a constant. The
+constant 0.006 is measured in the simulations and not derived. The full
+model calculates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">r_t^*</annotation></semantics></math>
+from the sales of plants that do not cut their price, which sell less
+than the average plant, and from new plants, which sell at a discount.
+Together these lower the rate by 0.6 percentage points, with a standard
+deviation of 0.08 points over the years.</p>
+<h3 id="the-technique-loop">The technique loop</h3>
+<p>As in the full model, a plant keeps for life its base technique
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>j</mi><mn>0</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_j^0, k_j^0)</annotation></semantics></math>,
+its log size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>l</mi><mi>j</mi></msub><annotation encoding="application/x-tex">l_j</annotation></semantics></math>
+and its installed prime cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><msub><mi>l</mi><mi>j</mi></msub></mrow></msup></mrow><annotation encoding="application/x-tex">avc_j = avc_j^0\, e^{-\gamma_{avc} l_j}</annotation></semantics></math>.
+The difference is that nothing is drawn at random for a single plant.
+Each plant loses every year the share of its capacity that scrapping
+would remove on average, and the new capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mi>t</mi></msub><annotation encoding="application/x-tex">I_t</annotation></semantics></math>
+is spread over all the techniques and sizes that search, copying and the
+choice of plant size can produce, in proportion to their
+probabilities:</p>
+<div id="eq-plants" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>η</mi><mi>j</mi></msub></mrow></msup><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow><mi>n</mi></msubsup><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mtext mathvariant="normal">existing plants</mtext><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><msub><mi>I</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><msup><mi>e</mi><msub><mi>l</mi><mi>j</mi></msub></msup><mrow><munder><mo>∑</mo><mi>m</mi></munder><msup><mi>e</mi><msub><mi>l</mi><mi>m</mi></msub></msup></mrow></mfrac></mstyle><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mtext mathvariant="normal">new plants</mtext><mo>,</mo></mtd></mtr></mtable></mrow><mspace width="2.0em"></mspace><mtable><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><msub><mi>η</mi><mi>j</mi></msub></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><msub><mi>η</mi><mn>0</mn></msub><mo>+</mo><msub><mi>η</mi><mn>1</mn></msub><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow></mfrac><mo>−</mo><mn>1</mn><msub><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">)</mo><mo>+</mo></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><msub><mi>I</mi><mi>t</mi></msub></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>g</mi><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mi>t</mi><mi>n</mi></msubsup><mo>+</mo><msub><mi mathvariant="normal">Λ</mi><mi>t</mi></msub><mi>.</mi></mtd></mtr></mtable></mrow><annotation encoding="application/x-tex">
+Y_{j,t+1}^n = \begin{cases} e^{-\eta_j}\, Y_{j,t}^n, &amp; \text{existing plants}, \\[4pt] I_t\, \dfrac{e^{l_j}}{\sum_m e^{l_m}}, &amp; \text{new plants}, \end{cases} \qquad \begin{aligned} \eta_j &amp;= \eta_0 + \eta_1\Big(\frac{avc_j}{avc_t^*} - 1\Big)_+, \\ I_t &amp;= \big(g + \theta\,(r_t^* - \bar r)\big)\, Y_t^n + \Lambda_t . \end{aligned}
+</annotation></semantics></math></p>
+<p><span>(5)</span></p>
+</div>
+<p>Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>Y</mi><mi>t</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">Y_t^n</annotation></semantics></math>
+is the capacity of the industry,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Λ</mi><mi>t</mi></msub><mo>=</mo><msub><mo>∑</mo><mi>j</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>η</mi><mi>j</mi></msub></mrow></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow><mi>n</mi></msubsup></mrow><annotation encoding="application/x-tex">\Lambda_t = \sum_j (1 - e^{-\eta_j})\, Y_{j,t}^n</annotation></semantics></math>
+is the capacity lost to scrapping, and the sum over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+runs over the new plants of the year. Relative to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_t^*</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">k_t^*</annotation></semantics></math>,
+the new plants are the same every year, because search, copying and
+plant size are all defined relative to the regulating technique.</p>
+<p>The leading plants
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal H_t</annotation></semantics></math>
+are those with a base prime cost below the regulating one,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup><mo>&lt;</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_j^0 &lt; avc_t^*</annotation></semantics></math>,
+new plants included. The regulating technique moves to their average
+technique with a probability that rises with their share of
+capacity:</p>
+<div id="eq-step" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><mstyle displaystyle="true"><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup></mrow></mfrac></mstyle><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mrow><mtext mathvariant="normal">with probability </mtext><mspace width="0.333em"></mspace></mrow><msub><mi>P</mi><mrow><mtext mathvariant="normal">move</mtext><mo>,</mo><mi>t</mi></mrow></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mtext mathvariant="normal">otherwise,</mtext></mtd></mtr></mtable></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><msub><mi>P</mi><mrow><mtext mathvariant="normal">move</mtext><mo>,</mo><mi>t</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><mspace width="0.167em"></mspace><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup></mrow><msubsup><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned} \log avc_{t+1}^* &amp;= \begin{cases} \dfrac{\sum_{j \in \mathcal H_t} Y_{j,t+1}^n \log avc_j^0}{\sum_{j \in \mathcal H_t} Y_{j,t+1}^n}, &amp; \text{with probability } P_{\text{move},t}, \\[14pt] \log avc_t^*, &amp; \text{otherwise,} \end{cases} \\[6pt] P_{\text{move},t} &amp;= 1 - \exp\!\left(-\lambda_{\text{emul}}\,\frac{\sum_{j \in \mathcal H_t} Y_{j,t+1}^n}{Y_{t+1}^n}\right). \end{aligned}
+</annotation></semantics></math></p>
+<p><span>(6)</span></p>
+</div>
+<p>The machinery of the regulating technique,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">k_t^*</annotation></semantics></math>,
+moves at the same time and in the same way. This is the only chance
+event left: one draw a year.</p>
+<h3 id="profit-rates">Profit rates</h3>
+<p>Given the state of the industry, the technique and size of a plant
+determine its price, its sales and its profit rate. As in the full
+model, a plant cuts its price
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\chi_j = 1</annotation></semantics></math>)
+if its normal price
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><annotation encoding="application/x-tex">p_j^n</annotation></semantics></math>
+is below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+or if it has a cost advantage,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta ac_j^n &gt; 0</annotation></semantics></math>.
+Its target is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>j</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>a</mi><msubsup><mi>c</mi><mi>j</mi><mi>n</mi></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_j = \min(p_j^n,\; p_t - \Delta ac_j^n)</annotation></semantics></math>.
+The other plants charge slightly more than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>,
+and plants in their first two years give the discount
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ι</mi><annotation encoding="application/x-tex">\iota</annotation></semantics></math>:</p>
+<div id="eq-plant-price" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ι</mi><mspace width="0.167em"></mspace><msub><mn mathvariant="bold">𝟏</mn><mrow><msub><mi>a</mi><mi>j</mi></msub><mo>&lt;</mo><mn>2</mn></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>×</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><msub><mi>λ</mi><mtext mathvariant="normal">cut</mtext></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>t</mi></msub><mo>−</mo><msub><mi>T</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><msub><mi>p</mi><mi>t</mi></msub><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">(</mo><msub><mi>λ</mi><mtext mathvariant="normal">high</mtext></msub><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>p</mi><mi>j</mi><mi>n</mi></msubsup><mi>/</mi><msub><mi>p</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="0.278em"></mspace><mn>0.5</mn><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">)</mo><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><msub><mi>χ</mi><mi>j</mi></msub><mo>=</mo><mn>0</mn><mi>.</mi></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">
+p_j = \big(1 - \iota\,\mathbf 1_{a_j &lt; 2}\big) \times \begin{cases} p_t - \lambda_{\text{cut}}\,(p_t - T_j), &amp; \chi_j = 1, \\[4pt] p_t \exp\!\Big(\lambda_{\text{high}}\,\min\!\big\{\log(p_j^n / p_t),\; 0.5\big\}\Big), &amp; \chi_j = 0. \end{cases}
+</annotation></semantics></math></p>
+<p><span>(7)</span></p>
+</div>
+<p>Orders go to cheaper plants. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">\bar p_t</annotation></semantics></math>
+for the average offer weighted by capacity,</p>
+<div id="eq-plant-use" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>j</mi></msub><mo>=</mo><msub><mi>u</mi><mi>t</mi></msub><mspace width="0.278em"></mspace><mfrac><mrow><msub><mi>w</mi><mi>j</mi></msub><mi>/</mi><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mrow><munder><mo>∑</mo><mi>m</mi></munder><msub><mi>w</mi><mi>m</mi></msub><mi minsize="120%" maxsize="120%" stretchy="true">/</mi><munder><mo>∑</mo><mi>m</mi></munder><msubsup><mi>Y</mi><mi>m</mi><mi>n</mi></msubsup></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>w</mi><mi>j</mi></msub><mo>=</mo><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><msub><mi>β</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>p</mi><mi>j</mi></msub><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub></mfrac><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+u_j = u_t\;\frac{w_j / Y_j^n}{\sum_m w_m \big/ \sum_m Y_m^n}, \qquad w_j = Y_j^n\,\exp\!\left[-\beta_c\left(\frac{p_j}{\bar p_t} - 1\right)\right].
+</annotation></semantics></math></p>
+<p><span>(8)</span></p>
+</div>
+<p>The profit rate of a plant follows, and that of a firm is the average
+of its plants weighted by their capital:</p>
+<div id="eq-rates" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>u</mi><mi>j</mi></msub><mo>−</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><msubsup><mi>κ</mi><mi>j</mi><mi>n</mi></msubsup></mfrac><mo>−</mo><mi>δ</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mi>i</mi></msub><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub></mrow></munder><mfrac><msub><mi>K</mi><mi>j</mi></msub><msub><mi>K</mi><mi>i</mi></msub></mfrac><mspace width="0.167em"></mspace><msub><mi>r</mi><mi>j</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_j = \frac{(p_j - avc_j)\,u_j - \phi\, avc_t^*}{\kappa_j^n} - \delta, \qquad r_i = \sum_{j \in J_{i,t}} \frac{K_j}{K_i}\, r_j .
+</annotation></semantics></math></p>
+<p><span>(9)</span></p>
+</div>
+<h2 id="how-the-equations-were-obtained">How the equations were
+obtained</h2>
+<h3 id="the-graph-shows-what-can-be-left-out">The graph shows what can
+be left out</h3>
+<p><a href="#fig-graph">Figure 1</a> shows which variable determines
+which. Within a year no path returns to its starting point, so the graph
+is a directed acyclic graph (DAG): every variable can be calculated in
+order. All feedback runs from one year to the next.</p>
+<figure id="fig-graph">
+<a target="_blank" rel="noopener" href="../data/figures/reduced-graph.png"><img style="width:100%;height:auto" src="../data/figures/reduced-graph.png" alt="Compact description: nine equations"></a>
+<figcaption>
+<p>Figure 1. Causal structure of the model. An arrow from the frame of
+the price loop means that price and utilization both matter.</p>
+</figcaption>
+</figure>
+<p>Three things follow.</p>
+<ol type="1">
+<li><strong>Technical change does not wait for prices.</strong> A
+technique is adopted if it is cheaper, at whatever price the industry
+sells. A plant is scrapped according to its cost and not its profit.
+Prices reach the technique loop only through the amount of new capacity.
+When this link is cut, regulating cost falls by 1.63 percent a year
+instead of 1.64, a difference within sampling error.</li>
+<li><strong>Ownership hardly affects the industry.</strong> It decides
+which firm earns the profit of a plant. It affects costs only because
+larger owners build larger plants. When this link is cut in the full
+model, regulating cost still falls by 1.63 percent a year, and the
+standard deviation of utilization is 3.3 points instead of 3.4.</li>
+<li><strong>The price loop needs only one input from the technique
+loop,</strong> the path of the regulating cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_t^*</annotation></semantics></math>,
+once the constant 0.006 in <a href="#eq-rate">Equation 4</a> is
+given.</li>
+</ol>
+<h3 id="the-jacobian-shows-how-the-price-loop-moves">The Jacobian shows
+how the price loop moves</h3>
+<p>If the regulating cost does not change, the price loop is at rest
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_t = 1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>=</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r_t^* = \bar r</annotation></semantics></math>
+and</p>
+<div id="eq-rest" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>p</mi><mi>t</mi></msub><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mi>ϕ</mi><mo>+</mo><msub><mi>k</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>δ</mi><mo>+</mo><mn>0.006</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.412</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{p_t}{avc_t^*} = 1 + \phi + k_0\,(\bar r + \delta + 0.006) = 1.412 .
+</annotation></semantics></math></p>
+<p><span>(10)</span></p>
+</div>
+<p>This is slightly above the regulating price,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mn>1.40</mn><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">p^* = 1.40\, avc^*</annotation></semantics></math>,
+because of the constant 0.006. Around this point, small deviations of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\log (p_t / avc_t^*)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><msub><mi>u</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\log u_t</annotation></semantics></math>
+are multiplied each year by the matrix</p>
+<div id="eq-jacobian" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><msub><mi>λ</mi><mi>p</mi></msub></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mstyle displaystyle="true"><mfrac><mi>θ</mi><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow></mfrac></mstyle><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><mn>1.412</mn><msub><mi>k</mi><mn>0</mn></msub></mfrac></mstyle></mtd><mtd columnalign="center" style="text-align: center"><mspace width="0.278em"></mspace><mn>1</mn><mo>−</mo><msub><mi>λ</mi><mi>p</mi></msub><mo>−</mo><mstyle displaystyle="true"><mfrac><mi>θ</mi><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow></mfrac></mstyle><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><mn>0.412</mn><msub><mi>k</mi><mn>0</mn></msub></mfrac></mstyle></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1.00</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.25</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>0.41</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.63</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\begin{pmatrix} 1 &amp; \lambda_p \\[4pt] -\dfrac{\theta}{1+g}\,\dfrac{1.412}{k_0} &amp; \;1 - \lambda_p - \dfrac{\theta}{1+g}\,\dfrac{0.412}{k_0} \end{pmatrix} = \begin{pmatrix} 1.00 &amp; 0.25 \\ -0.41 &amp; 0.63 \end{pmatrix}.
+</annotation></semantics></math></p>
+<p><span>(11)</span></p>
+</div>
+<p>The delay of the reference cost adds a third eigenvalue,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>λ</mi><mi>c</mi></msub><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">1 - \lambda_c = 0.75</annotation></semantics></math>.
+It does not depend on the other two variables.</p>
+<ul>
+<li><strong>The price returns in damped cycles.</strong> The two
+eigenvalues are complex with modulus 0.86. A deviation overshoots with a
+period of 20 years, and half of it is gone after 4.5 years. The same
+matrix estimated from the histories of the full model gives 21 and 5.5
+years.</li>
+<li><strong>The mobility of capital anchors the price.</strong> The
+lower left entry,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.41</mn></mrow><annotation encoding="application/x-tex">-0.41</annotation></semantics></math>,
+is the response of capacity to the regulating rate of profit. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\theta = 0</annotation></semantics></math>,
+one eigenvalue equals 1: the price stays wherever it is, and nothing
+brings it back to the price of production.</li>
+<li><strong>The return does not need fine tuning.</strong> With the
+other parameters at their benchmark values, the loop is stable for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mi>p</mi></msub><annotation encoding="application/x-tex">\lambda_p</annotation></semantics></math>
+up to 2.3. The benchmark is 0.25.</li>
+</ul>
+<p>A Jacobian describes a small deviation from rest. It cannot give the
+distribution of plants, which needs <a href="#eq-plants">Equation
+5</a>.</p>
+<h2 id="what-drives-the-industry">What drives the industry</h2>
+<p><strong>New techniques keep prices in motion.</strong> Panel A of
+<a href="#fig-check">Figure 2</a> shows the response to a single fall of
+6 percent in the regulating cost. The price follows with a delay, so it
+is at first high relative to the new cost. Demand depends on this ratio,
+so utilization falls, and the price then drops below its resting level
+before it recovers. If the regulating technique instead moves every year
+by its expected amount, the industry comes to rest, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_t = 1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>=</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r_t^* = \bar r</annotation></semantics></math>.
+The turbulence of the reduced form therefore comes entirely from the
+irregular arrival of new regulating techniques. Its size is that of the
+full model.</p>
+<p><strong>Average utilization is normal at any speed of technical
+change.</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">avc_t^*</annotation></semantics></math>
+falls at a constant rate,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mtext mathvariant="normal">ref</mtext></msubsup></mrow><annotation encoding="application/x-tex">avc_t^{\text{ref}}</annotation></semantics></math>
+falls at the same rate, a constant distance above it. By
+<a href="#eq-price">Equation 1</a> the price can then fall at that rate
+too only if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>t</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_t = 1</annotation></semantics></math>.</p>
+<p><strong>The pace of technical change is the product of two
+numbers.</strong> In the full model the regulating technique changes in
+27 percent of the years, by 6.1 percent on average, which gives a fall
+of 1.6 percent a year.</p>
+<p><strong>Most plants earn less than the regulating rate.</strong> The
+regulating technique keeps moving while plants keep the cost they were
+built with, so most capacity lies behind it (panel C). The median profit
+rate of plants is 5 percent, against a regulating rate of 10.</p>
+<h2 id="comparison-with-the-full-model">Comparison with the full
+model</h2>
+<table>
+<colgroup>
+<col style="width: 67%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Years 401–800</th>
+<th style="text-align: right;">Full model</th>
+<th style="text-align: right;">Reduced form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fall in regulating cost, percent a
+year</td>
+<td style="text-align: right;">1.63 (0.03)</td>
+<td style="text-align: right;">1.64 (0.02)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Years in which the regulating technique
+changes, percent</td>
+<td style="text-align: right;">26.9 (0.5)</td>
+<td style="text-align: right;">25.3 (0.4)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Average size of a change, percent</td>
+<td style="text-align: right;">6.06 (0.01)</td>
+<td style="text-align: right;">6.48 (0.01)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Price over regulating prime cost,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">p_t / avc_t^*</annotation></semantics></math></td>
+<td style="text-align: right;">1.413</td>
+<td style="text-align: right;">1.413</td>
+</tr>
+<tr>
+<td style="text-align: left;">Standard deviation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mi>/</mi><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">p_t / avc_t^*</annotation></semantics></math></td>
+<td style="text-align: right;">0.041 (0.001)</td>
+<td style="text-align: right;">0.042 (0.001)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Utilization, percent</td>
+<td style="text-align: right;">100.0</td>
+<td style="text-align: right;">100.0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Standard deviation of utilization,
+points</td>
+<td style="text-align: right;">3.44 (0.10)</td>
+<td style="text-align: right;">3.38 (0.06)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulating rate of profit, percent</td>
+<td style="text-align: right;">10.0</td>
+<td style="text-align: right;">10.0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Profit rate of plants, 5th percentile</td>
+<td style="text-align: right;">−8.5</td>
+<td style="text-align: right;">−9.3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Profit rate of plants, median</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: right;">5.3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Profit rate of plants, 95th
+percentile</td>
+<td style="text-align: right;">12.1</td>
+<td style="text-align: right;">12.2</td>
+</tr>
+</tbody>
+</table>
+<p class="small" id="tbl-check">
+Table 1. Averages over histories, with standard errors in brackets where
+they are not negligible. Full model: 10 histories on development seeds
+101–110. Reduced form: 20 histories. Percentiles are weighted by
+capacity.
+</p>
+<figure id="fig-check">
+<a target="_blank" rel="noopener" href="../data/figures/reduced-check.png"><img style="width:100%;height:auto" src="../data/figures/reduced-check.png" alt="Compact description: nine equations"></a>
+<figcaption>
+<p>Figure 2. A: equations 1 to 4 alone, starting from rest. B to D:
+averages over the histories of <a href="#tbl-check">Table 1</a>. C and D
+are weighted by capacity.</p>
+</figcaption>
+</figure>
+<p>The price loop was also tested alone. Equations 1 to 4 were given the
+cost falls of each full history and nothing else after the first year.
+Over the next 400 years they follow the utilization and the price of
+that history with a correlation of 0.996.</p>
+<h2 id="what-the-reduced-form-leaves-out">What the reduced form leaves
+out</h2>
+<ul>
+<li><strong>Firms.</strong> The reduced form has no owners, so the size
+of an owner has no effect on the size of new plants.
+<a href="#eq-rates">Equation 9</a> also needs to know who owns each
+plant. The reduced form therefore gives the profit rates of plants, not
+the tent-shaped distribution of the profit rates of firms. The size of
+firms and the concentration of capital also need the ownership rules of
+Block 4 of the full description. The shape tests were not applied to the
+plants of the reduced form.</li>
+<li><strong>Chance at the level of the plant.</strong> Customer
+preferences, the individual scrapping draws and the sampling of 600
+projects a year are replaced by their averages. This is one possible
+reason why the regulating technique changes slightly less often, and by
+slightly more, than in the full model.</li>
+<li><strong>The capacity ceiling</strong> of 125 percent.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Here</th>
+<th style="text-align: left;">Full description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Price and reference cost, equations 1 and
+2</td>
+<td style="text-align: left;">Block 2</td>
+</tr>
+<tr>
+<td style="text-align: left;">Utilization, equation 3</td>
+<td style="text-align: left;">Blocks 2 and 4</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulating rate of profit, equation 4</td>
+<td style="text-align: left;">Block 3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Capacity of plants, equation 5</td>
+<td style="text-align: left;">Blocks 4, 5 and 6</td>
+</tr>
+<tr>
+<td style="text-align: left;">Change of the regulating technique,
+equation 6</td>
+<td style="text-align: left;">Block 5</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prices, sales and profit rates, equations
+7 to 9</td>
+<td style="text-align: left;">Blocks 1, 2 and 3</td>
+</tr>
+</tbody>
+</table>
+<p class="small" id="tbl-map">
+Table 2. Where each equation comes from
+</p>
+<p><strong>Code</strong></p>
+<ul>
+<li>Reduced form: <code>capital/EMBODIED_REDUCED.R</code></li>
+<li>Comparison with the full model:
+<code>scripts/rrpe_reduced_form.R</code></li>
+<li>Results: <code>output/rrpe-reduced-form-simulated/</code></li>
+<li>Checks: <code>tests/test_rrpe_reduced_form.R</code></li>
+</ul>
+<hr><p class="small">Full model: <a target="_top" href="../index.html#/block-1">description, block by block</a> · <a target="_top" href="../index.html#/model-equations">all 56 equations</a> · <a target="_top" href="../index.html#/parameters">parameters</a></p></main></body></html>

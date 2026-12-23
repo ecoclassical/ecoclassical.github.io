@@ -1,0 +1,9 @@
+rule,tent,size,decision
+benchmark,pass,fail,fail
+cut_only,pass,fail,fail
+primary,inconclusive,pass,inconclusive
+scale_no_cut,inconclusive,pass,inconclusive
+exo_d2_40,inconclusive,pass,inconclusive
+linked,pass,pass,pass
+capital_080,fail,pass,fail
+limit_10,pass,pass,pass

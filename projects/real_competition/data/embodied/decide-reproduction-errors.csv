@@ -1,0 +1,37 @@
+width,sample,variable,side,mae
+0.0025,Projection,symmetric,Lower,0.0751426558870612
+0.0025,Projection,symmetric,Upper,0.178795722841269
+0.0025,Early stock,symmetric,Lower,0.0750930912842134
+0.0025,Early stock,symmetric,Upper,0.178885354339557
+0.005,Projection,symmetric,Lower,0.0751527618644099
+0.005,Projection,symmetric,Upper,0.178778979487938
+0.005,Early stock,symmetric,Lower,0.0750934640277261
+0.005,Early stock,symmetric,Upper,0.178886219452125
+0.01,Projection,symmetric,Lower,0.0751682515046541
+0.01,Projection,symmetric,Upper,0.178734189030578
+0.01,Early stock,symmetric,Lower,0.0750890792010243
+0.01,Early stock,symmetric,Upper,0.178877393818763
+0.0025,Projection,continuous,Lower,0.00891746383272028
+0.0025,Projection,continuous,Upper,0.00935697024674935
+0.0025,Early stock,continuous,Lower,0.00869199684187978
+0.0025,Early stock,continuous,Upper,0.00940794205824332
+0.005,Projection,continuous,Lower,0.00891638100080792
+0.005,Projection,continuous,Upper,0.00935346406574722
+0.005,Early stock,continuous,Lower,0.00869176215092587
+0.005,Early stock,continuous,Upper,0.00940745314030154
+0.01,Projection,continuous,Lower,0.00892687506315047
+0.01,Projection,continuous,Upper,0.0093503716732299
+0.01,Early stock,continuous,Lower,0.00869311437361663
+0.01,Early stock,continuous,Upper,0.00941108779760572
+0.0025,Projection,separate,Lower,0.00299289232771232
+0.0025,Projection,separate,Upper,0.00265274381307942
+0.0025,Early stock,separate,Lower,0.00354053276036242
+0.0025,Early stock,separate,Upper,0.00343773678794745
+0.005,Projection,separate,Lower,0.00298281566826576
+0.005,Projection,separate,Upper,0.0026596614233291
+0.005,Early stock,separate,Lower,0.00354046564860558
+0.005,Early stock,separate,Upper,0.00343806257945021
+0.01,Projection,separate,Lower,0.00296455356352287
+0.01,Projection,separate,Upper,0.0026722227545266
+0.01,Early stock,separate,Lower,0.00353954451920586
+0.01,Early stock,separate,Upper,0.00343850951697215

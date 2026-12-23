@@ -1,0 +1,3 @@
+rule,shape,entry,peak,tent,size,utilization,decision,decides
+benchmark,pass,pass,pass,pass,pass,pass,pass,FALSE
+not_dearer,pass,pass,pass,pass,pass,pass,pass,TRUE
