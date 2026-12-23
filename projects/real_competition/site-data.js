@@ -1,7 +1,7 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-23 16:13",
-  "commit": "2ab25ef",
+  "built": "2026-12-23 16:21",
+  "commit": "e04ac3b",
   "dirty": true,
   "sections": [
    "Background",
@@ -13,17 +13,19 @@ window.SITE={
   "section_text": {
    "Background": "The abstract, the argument in one page, and the facts of real competition that the model has to meet.",
    "Model": "The benchmark model, from a summary to every equation.",
-   "Empirical Evidence": "The published distributions of profit rates, and when a tent or a Gamma arises.",
+   "Empirical Evidence": "The published distributions of profit rates, US firms, and when a tent or a Gamma arises.",
    "Results": "Simulated histories of the benchmark, its distributions, all experiments, and the comparison of versions.",
    "Documentation": "Reports of the research by subject, including superseded models. Each keeps the date and settings with which it was written."
   },
   "public": true,
   "us_data": [
    "research-review",
-   "tent-gamma-summary",
    "us-distributions",
-   "us-firms",
    "us-shape"
+  ],
+  "us_public": [
+   "tent-gamma-summary",
+   "us-firms"
   ],
   "subjects": [
    [
@@ -111,6 +113,14 @@ window.SITE={
      "2026-10-10-conflict-price-mechanism",
      "2026-10-09-cash-circulation-maxent-follow-up",
      "2026-10-03-cash-only-circuit"
+    ]
+   ],
+   [
+    "subject-8",
+    "US firms",
+    [
+     "us-firms",
+     "tent-gamma-summary"
     ]
    ]
   ]
@@ -355,6 +365,26 @@ window.SITE={
    "source": "output/html/reports/2026-11-07-foley-jiang-liquidity-literature-review.html",
    "description": "Review of spending and credit rules.",
    "pdf": "data/2026-11-07-foley-jiang-liquidity-literature-review.pdf"
+  },
+  {
+   "id": "us-firms",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "Gross and net profit rates, 1970\u20132024",
+   "href": "pages/us-firms.html",
+   "source": "output/html/reports/2026-12-23-us-profit-rates.html",
+   "description": "Gross rates weighted by assets follow a Gamma; net rates of the larger half of firms come close to a tent. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "tent-gamma-summary",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "Tent and Gamma: US firms, the model and the literature",
+   "href": "pages/tent-gamma-summary.html",
+   "source": "output/html/reports/2026-12-23-tent-and-gamma-summary.html",
+   "description": "Which firms form a tent, whether the long loss side is an asymmetric tent or a long tail, and how far the model goes. Compustat data.",
+   "pdf": null
   },
   {
    "id": "tent-propositions",

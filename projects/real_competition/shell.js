@@ -8,16 +8,30 @@
   $('foot-edition').textContent=`Built ${meta.built} · source revision ${meta.commit}${meta.dirty?' · with local changes':''}`;
 
   // Pages under the names of their subsections, all visible. A section with one subsection shows no name.
-  function list(items, box, current){
+  function list(items, box){
     const groups=[...new Set(items.map(p=>p.group))];
     for(const g of groups){
       const d=el('div','group');
       if(groups.length>1)d.append(el('p','group-name',g));
-      for(const p of items.filter(p=>p.group===g)){const a=link(p.id,p.title,'page');if(p.id===current)a.setAttribute('aria-current','page');d.append(a);}
+      for(const p of items.filter(p=>p.group===g))d.append(link(p.id,p.title,'page'));
       box.append(d);
     }
     return box;
   }
+  // Side list: a tree. Each subsection opens and closes; the one with the page being read is open.
+  function branch(name, links, count){
+    const d=el('details','group'), t=el('summary','group-name',name);if(count)t.append(el('span','count',String(links.length)));d.append(t,...links);return d;
+  }
+  function tree(items, box){
+    const groups=[...new Set(items.map(p=>p.group))];
+    if(groups.length<2)return list(items,box);
+    for(const g of groups)box.append(branch(g,items.filter(p=>p.group===g).map(p=>link(p.id,p.title,'page'))));
+  }
+  function mark(box, id, slug){
+    for(const a of box.querySelectorAll('.page')){if(a.hash.split('/').pop()===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+    for(const d of box.querySelectorAll('details'))d.open=!!d.querySelector('[aria-current]')||!!slug&&d.dataset.slug===slug;
+  }
+
   // Top bar: one link for each section, to its first page.
   $('sections').append(Object.assign(el('a','','Contents'),{href:'#'}));
   for(const sec of meta.sections){const a=link(inSection(sec)[0].id,sec);a.dataset.section=sec;$('sections').append(a);}
@@ -35,15 +49,12 @@
   // Documentation: every report by subject, also those with a place in another section, and a search box that stays while reading.
   const docs=el('div'), find=el('input','find');find.type='search';find.placeholder='Find a report…';find.setAttribute('aria-label','Find a report');
   docs.append(find,link('documentation','List of reports','page'));
-  for(const [,name,ids] of meta.subjects){
-    const d=el('div','group');d.append(el('p','group-name',name));
-    for(const id of ids)d.append(link('documentation/'+id,byId.get(id).title,'page'));docs.append(d);
-  }
+  for(const [slug,name,ids] of meta.subjects){const d=branch(name,ids.map(id=>link('documentation/'+id,byId.get(id).title,'page')),true);d.dataset.slug=slug;docs.append(d);}
   find.addEventListener('input',()=>{
     const terms=find.value.toLowerCase().split(/\s+/).filter(Boolean);
     for(const d of docs.querySelectorAll('.group')){
-      for(const a of d.querySelectorAll('.page')){const p=byId.get(a.hash.split('/').pop()), key=[d.firstChild.textContent,p.title,p.description].join(' ').toLowerCase();a.hidden=!terms.every(t=>key.includes(t));}
-      d.hidden=!d.querySelector('.page:not([hidden])');
+      for(const a of d.querySelectorAll('.page')){const p=byId.get(a.hash.split('/').pop()), key=[d.firstChild.firstChild.textContent,p.title,p.description].join(' ').toLowerCase();a.hidden=!terms.every(t=>key.includes(t));}
+      d.hidden=!d.querySelector('.page:not([hidden])');d.open=terms.length?!d.hidden:!!d.querySelector('[aria-current]');
     }
   });
   const reports=[byId.get('documentation'),...meta.subjects.flatMap(x=>x[2]).map(id=>byId.get(id))];
@@ -59,8 +70,9 @@
     $('tree-title').textContent=sec;
     if(sec===DOC){
       if($('tree').firstChild!==docs)$('tree').replaceChildren(docs);
-      for(const a of docs.querySelectorAll('.page')){if(a.hash.split('/').pop()===pg.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
-    }else{$('tree').replaceChildren();list(inSection(sec),$('tree'),pg.id);}
+    }else if($('tree').dataset.section!==sec){$('tree').replaceChildren();tree(inSection(sec),$('tree'));}
+    $('tree').dataset.section=sec;if(!find.value||sec!==DOC)mark($('tree'),pg.id,parts[1]);
+    else for(const a of docs.querySelectorAll('.page')){if(a.hash.split('/').pop()===pg.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
     const order=sec===DOC?reports:pages.filter(p=>p.section!==DOC||p.id==='documentation'), i=order.indexOf(pg);
     step($('prev'),order[i-1],sec,t=>'← '+t);step($('next'),order[i+1],sec,t=>t+' →');
     $('pdf').hidden=!pg.pdf;$('pdf').href=pg.pdf||'';$('standalone').href=pg.href;
