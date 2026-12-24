@@ -1,7 +1,7 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-23 16:28",
-  "commit": "e04ac3b",
+  "built": "2026-12-23 20:59",
+  "commit": "bf4e0af",
   "dirty": true,
   "sections": [
    "Background",
@@ -24,12 +24,16 @@ window.SITE={
    "us-shape"
   ],
   "us_public": [
+   "model-overhead",
+   "model-settings",
    "tent-gamma-summary",
    "us-firms",
    "us-gamma",
    "us-industries",
+   "us-leaders",
    "us-losses",
    "us-overhead",
+   "us-overhead-size",
    "us-tent"
   ],
   "subjects": [
@@ -402,6 +406,16 @@ window.SITE={
    "pdf": null
   },
   {
+   "id": "us-overhead-size",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "Overhead by size of firm",
+   "href": "pages/us-overhead-size.html",
+   "source": "output/us-firms/overhead-by-size/",
+   "description": "Interactive. How much overhead differs between firms of one industry, whether they keep it, and whether it is offset. Compustat data.",
+   "pdf": null
+  },
+  {
    "id": "us-losses",
    "section": "Empirical Evidence",
    "group": "US Firms (Compustat)",
@@ -422,6 +436,16 @@ window.SITE={
    "pdf": null
   },
   {
+   "id": "us-leaders",
+   "section": "Empirical Evidence",
+   "group": "US Firms (Compustat)",
+   "title": "The largest firms and their rivals",
+   "href": "pages/us-leaders.html",
+   "source": "output/us-firms/leading-firms/",
+   "description": "Interactive. How far ahead the largest firm is, how much it grows from year to year, and how long it stays first. Compustat data and the model.",
+   "pdf": null
+  },
+  {
    "id": "us-firms",
    "section": "Empirical Evidence",
    "group": "US Firms (Compustat)",
@@ -439,6 +463,56 @@ window.SITE={
    "href": "pages/tent-gamma-summary.html",
    "source": "output/html/reports/2026-12-23-tent-and-gamma-summary.html",
    "description": "Which firms form a tent, whether the long loss side is an asymmetric tent or a long tail, and how far the model goes. Compustat data.",
+   "pdf": null
+  },
+  {
+   "id": "model-overhead",
+   "section": "Empirical Evidence",
+   "group": "US Firms and the Model",
+   "title": "When firms differ in overhead",
+   "href": "pages/model-overhead.html",
+   "source": "output/rrpe-firm-overhead-test-simulated/",
+   "description": "Interactive. Unequal overhead gives gross rates close to a Gamma and leaves the tent of net rates. Simulated, beside US data.",
+   "pdf": null
+  },
+  {
+   "id": "model-settings",
+   "section": "Empirical Evidence",
+   "group": "US Firms and the Model",
+   "title": "Other settings against a US industry",
+   "href": "pages/model-settings.html",
+   "source": "output/rrpe-last-search-simulated/",
+   "description": "Interactive. Twelve combinations of settings: the width of the tent and the size of the largest firm. Simulated, beside US data.",
+   "pdf": null
+  },
+  {
+   "id": "model-advantage",
+   "section": "Empirical Evidence",
+   "group": "US Firms and the Model",
+   "title": "How long a cost advantage lasts",
+   "href": "pages/model-advantage.html",
+   "source": "output/rrpe-figures-simulated/plant-ageing/",
+   "description": "Interactive. The same plants followed for 20 years, and what a cheaper technique earns. Simulated.",
+   "pdf": null
+  },
+  {
+   "id": "model-prices",
+   "section": "Empirical Evidence",
+   "group": "US Firms and the Model",
+   "title": "What price cuts do to the tent",
+   "href": "pages/model-prices.html",
+   "source": "output/rrpe-figures-simulated/profit-decomposition/",
+   "description": "Interactive. Prices and sales as causes of the two sides, and who keeps a cost saving. Simulated.",
+   "pdf": null
+  },
+  {
+   "id": "model-growth",
+   "section": "Empirical Evidence",
+   "group": "US Firms and the Model",
+   "title": "Why the largest firms stay ahead",
+   "href": "pages/model-growth.html",
+   "source": "output/rrpe-figures-simulated/firm-renewal/",
+   "description": "Interactive. Projects, plant size, scrapping and steady growth. Simulated.",
    "pdf": null
   },
   {
