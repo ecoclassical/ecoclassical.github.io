@@ -2214,7 +2214,7 @@ vertical-align: -.125em;
 <ol type="1">
 <li><strong>Before overhead, weighted by assets, profit rates follow a Gamma.</strong> Its shape is 2.60 and its scale 0.104. The published values are 2.92 and 0.10.</li>
 <li><strong>After overhead, the larger half of firms comes close to a tent.</strong> The ratio that equals 3.32 in an exact tent is 3.74 below the peak and 3.08 above it for net rates. With all firms, the loss side is far too long: 6.48.</li>
-<li><strong>Overhead separates the two shapes.</strong> If every firm had the average overhead of its year, the shape of gross rates would be 11.8 instead of 2.6, and a normal curve would fit best.</li>
+<li><strong>Differences in overhead account for about half of the width of gross rates.</strong> If every firm had the average overhead of its year, the standard deviation of the fitted curve would be 0.08 instead of 0.17. This does not show that overhead is why the curve is a Gamma: rates after overhead, weighted by assets, are closest to a Gamma too. (Corrected, see “The Gamma” below.)</li>
 <li><strong>Larger firms recover most of their extra overhead, but not all.</strong> One more cent of overhead per dollar of sales goes with 0.79 cents less cost of goods and 0.21 cents less profit.</li>
 <li><strong>The loss side has grown longer.</strong> For net rates of the larger half, the ratio below the peak rose from 2.84 in the 1970s to 4.80 in the 2020s. Above the peak it stayed close to 3.</li>
 </ol>
@@ -2436,7 +2436,7 @@ vertical-align: -.125em;
 <p>Three things stand out:</p>
 <ul>
 <li><strong>The Gamma needs the gross rate.</strong> Weighted by assets, the distance is 0.009 for the Gamma and 0.014 for the lognormal, so the two are close.</li>
-<li><strong>Overhead creates most of the dispersion.</strong> With equal overhead the shape rises from 2.6 to 11.8 and the normal curve fits best.</li>
+<li><strong>Overhead creates much of the dispersion, not the Gamma itself.</strong> With equal overhead the shape rises from 2.6 to 11.8, and a normal curve is closest. Part of that change comes from the calculation: giving every firm the average overhead moves all rates away from zero, and this alone raises the shape and makes a Gamma fit less well. The rate after overhead has no such shift, and weighted by assets a Gamma is its closest curve, with a shape of 3.7.</li>
 <li><strong>A curve for positive rates cannot describe net rates.</strong> It leaves out the 31.6% of firm-years with a net loss. For these rates the relevant comparison is the tent.</li>
 </ul>
 </section>
@@ -3068,10 +3068,16 @@ vertical-align: -.125em;
 </div>
 <ul>
 <li><strong>The tent changes little</strong>: 3.41 to 3.55 below the peak and 2.85 to 2.97 above it, even if a fifth of the extra overhead comes out of profit.</li>
-<li><strong>In one industry, differences between firms are not enough.</strong> The shape falls from 11.1 to between 5.5 and 8.5. With the spread that fits US firms by assets, a normal curve is still the closest. The US value of 2.6 pools all industries, so it is not the right target for one of them. The shape within US industries has not been measured.</li>
+<li><strong>In one industry, the result depends on the spread.</strong> The shape falls from 11.1 to between 5.5 and 8.5. With a spread of 0.30 a normal curve is still the closest, and with 0.45 a Gamma. The US value of 2.6 pools all industries, so it is not the right target for one of them. Inside single US industries the median shape is 4.5, and half of the 128 industries lie between 3.4 and 6.8.</li>
 <li><strong>Differences between industries matter more.</strong> With 60 industries the shape is 4.4, and between 3.3 and 4.0 if firms also differ. US firms have 2.6. In all these cases a lognormal is slightly closer than a Gamma.</li>
 </ul>
 <p><strong>Correction.</strong> Earlier on 23 December, a first exploration gave shapes of 3.3 for one industry and 2.7 for 60 industries, which suggested that differences between firms were enough. It took the spread from a standard deviation (0.111 over an average of 0.176, so 0.63). The percentiles show that a few extreme firms inflate that number, and that about 0.30 describes US firms by assets. The conclusion that one industry gives a Gamma does not hold with that spread.</p>
+<p><strong>Second correction, 23 December.</strong> Three statements of this report have changed:</p>
+<ul>
+<li><strong>Overhead and the Gamma.</strong> The report said that overhead separates the two shapes, because a normal curve would fit best if overhead were equal. The calculation shows how much overhead widens gross rates. It does not show where the Gamma comes from, for the reason given under “The same firms give both shapes”.</li>
+<li><strong>The spread of overhead.</strong> The value of 0.30 comes from percentiles weighted by assets, and these understate the differences. Each firm is compared with its industry’s average, and in an industry with few firms the largest one makes up much of that average. Measured firm by firm, the spread is about 0.5 as a share of current cost, among large firms as well. So 0.45 is the better value for the model.</li>
+<li><strong>One simulated industry.</strong> In a full simulation with a spread of 0.45, confirmed on 40 new histories, gross rates are closest to a Gamma with a shape of 5.7, and net rates keep the shape of a tent. This assumes that extra overhead is fully offset by a lower prime cost. If only 79% is offset, the result falls just outside the limits set beforehand. In US data the offset is strong only among the largest firms.</li>
+</ul>
 </section>
 </section>
 
