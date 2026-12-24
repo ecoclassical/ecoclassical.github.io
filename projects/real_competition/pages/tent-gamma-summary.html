@@ -2196,7 +2196,7 @@ vertical-align: -.125em;
 <li><strong>Only the larger half of US firms comes close to a tent.</strong> Among all firms the upper side fits, but the loss side does not.</li>
 <li><strong>The loss side of all firms has a long tail.</strong> That is more than an asymmetric tent, where one side is wider but both are still exponential.</li>
 <li><strong>The model gives an asymmetric tent.</strong> Both sides are close to exponential, and the loss side is about twice as wide. Among the larger US firms the loss side is no wider than the other, so the model matches them only in part.</li>
-<li><strong>The model does not give the Gamma of US firms.</strong> If overhead differs between firms, gross rates come closer to it, but not all the way.</li>
+<li><strong>The model comes close to the Gamma of a US industry if its firms differ in overhead as US firms do.</strong> With the same overhead in all firms it does not. (Corrected, see “Gross rates move towards the Gamma”.)</li>
 <li><strong>The literature agrees on the main point.</strong> The published tents rest on large or long-lived firms, or on years before 1980.</li>
 </ol>
 </section>
@@ -2305,9 +2305,9 @@ vertical-align: -.125em;
 <table class="caption-top table table-sm table-striped small">
 <caption>Shape of the Gamma fitted to gross rates, and the best of four curves (Gamma, Weibull, lognormal, normal). All rows but the last are simulated.</caption>
 <colgroup>
-<col style="width: 56%">
-<col style="width: 19%">
-<col style="width: 23%">
+<col style="width: 44%">
+<col style="width: 36%">
+<col style="width: 18%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -2334,7 +2334,7 @@ vertical-align: -.125em;
 </tr>
 <tr class="even">
 <td style="text-align: left;">US firms</td>
-<td style="text-align: left;">not measured</td>
+<td style="text-align: left;">4.5, most often Gamma (median of 128)</td>
 <td style="text-align: left;">2.6, Gamma</td>
 </tr>
 </tbody>
@@ -2342,11 +2342,13 @@ vertical-align: -.125em;
 </div>
 </div>
 <ul>
-<li><strong>Differences in overhead help, but are not enough.</strong> In one industry they bring the shape from 11.1 down to between 5.5 and 8.5. With 60 industries it reaches 3.3 to 4.0, still above the 2.6 of US firms, and a lognormal curve fits slightly better than a Gamma.</li>
+<li><strong>In one industry, differences in overhead are enough if they are as wide as among US firms.</strong> With a spread of 0.45 the shape falls from 11.1 to between 5.5 and 6.7 and a Gamma fits best. Half of the 128 US industries lie between 3.4 and 6.8.</li>
+<li><strong>With many industries together, not quite.</strong> With 60 industries the shape reaches 3.3 to 4.0, still above the 2.6 of US firms, and a lognormal curve fits slightly better than a Gamma.</li>
 <li><strong>The tent hardly changes</strong>: 3.41 to 3.55 below the peak and 2.85 to 2.97 above it.</li>
 <li><strong>How overhead was varied.</strong> The standard deviation of its logarithm is 0.30 in the second row and 0.45 in the third. The ranges cover two assumptions: a lower prime cost offsets all of a firm’s extra overhead, or 79% of it, as in the US data.</li>
-<li><strong>Two points are open.</strong> Overhead was varied between firms, not between the plants of one firm. And the shape inside a single US industry has not been measured, so the first column has nothing to be compared with yet.</li>
+<li><strong>One point is open.</strong> Overhead was varied between firms, not between the plants of one firm.</li>
 </ul>
+<p><strong>Correction, 23 December.</strong> This summary said that differences in overhead bring the model closer to the Gamma, but not all the way. It compared one simulated industry with all US industries together, because the shape inside single US industries had not been measured. It also took 0.30 as the spread of US overhead. That value is weighted by assets and understates the differences: measured firm by firm, the spread is about 0.5 as a share of current cost, among large firms as well. A full simulation with a spread of 0.45, confirmed on 40 new histories, gives gross rates closest to a Gamma with a shape of 5.7, and net rates that keep the shape of a tent. This assumes that extra overhead is fully offset by a lower prime cost. If only 79% is offset, the result falls just outside the limits set beforehand. In US data the offset is strong only among the largest firms.</p>
 </section>
 </section>
 <section id="what-the-literature-says" class="level2">
