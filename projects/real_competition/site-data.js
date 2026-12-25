@@ -1,7 +1,7 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-24 19:52",
-  "commit": "c1ef119",
+  "built": "2026-12-25 00:22",
+  "commit": "86bb928",
   "dirty": true,
   "sections": [
    "Background",
@@ -11,7 +11,7 @@ window.SITE={
    "Documentation"
   ],
   "section_text": {
-   "Background": "The abstract, the argument in one page, and the facts of real competition that the model has to meet.",
+   "Background": "The abstract, the argument in one page, the facts of real competition that the model has to meet, and Shaikh's own statements of the theory.",
    "Model": "The benchmark model, from a summary to every equation.",
    "Empirical Evidence": "The published distributions of profit rates, US firms, and when a tent or a Gamma arises.",
    "Results": "Simulated histories of the benchmark, its distributions, all experiments, and the comparison of versions.",
@@ -168,17 +168,6 @@ window.SITE={
    "sub": ""
   },
   {
-   "id": "shaikh-quotations",
-   "section": "Documentation",
-   "group": "Theory and literature",
-   "title": "Shaikh on real competition, in his own words",
-   "href": "pages/shaikh-quotations.html",
-   "source": "output/html/reports/2026-12-23-shaikh-on-real-competition.html",
-   "description": "Quotations from Capitalism (2016) with page numbers, grouped by the claim they support.",
-   "pdf": "data/2026-12-23-shaikh-on-real-competition.pdf",
-   "sub": ""
-  },
-  {
    "id": "paper-abstract",
    "section": "Background",
    "group": "The argument",
@@ -209,6 +198,17 @@ window.SITE={
    "source": "site/content/stylized-facts.md",
    "description": "Shaikh's eleven facts about competition within an industry, and which of them the model assumes, reproduces or misses.",
    "pdf": null,
+   "sub": ""
+  },
+  {
+   "id": "shaikh-quotations",
+   "section": "Background",
+   "group": "The argument",
+   "title": "Real competition, in Anwar Shaikh's words",
+   "href": "pages/shaikh-quotations.html",
+   "source": "output/html/reports/2026-12-23-shaikh-on-real-competition.html",
+   "description": "Quotations from Capitalism (2016) with page numbers, grouped by the claim they support.",
+   "pdf": "data/2026-12-23-shaikh-on-real-competition.pdf",
    "sub": ""
   },
   {
