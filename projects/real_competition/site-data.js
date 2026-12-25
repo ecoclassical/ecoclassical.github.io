@@ -1,6 +1,6 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-25 00:22",
+  "built": "2026-12-25 00:30",
   "commit": "86bb928",
   "dirty": true,
   "sections": [
@@ -207,7 +207,7 @@ window.SITE={
    "title": "Real competition, in Anwar Shaikh's words",
    "href": "pages/shaikh-quotations.html",
    "source": "output/html/reports/2026-12-23-shaikh-on-real-competition.html",
-   "description": "Quotations from Capitalism (2016) with page numbers, grouped by the claim they support.",
+   "description": "Quotations from Capitalism (2016) with page numbers, grouped by the claim they support, and from six other works, 1979\u20132020.",
    "pdf": "data/2026-12-23-shaikh-on-real-competition.pdf",
    "sub": ""
   },
