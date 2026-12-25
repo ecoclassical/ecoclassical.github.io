@@ -43,7 +43,7 @@ regulating technique
 opening reference cost
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mtext mathvariant="normal">ref</mtext></msubsup><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">avc_1^{\text{ref}} = avc_1^* = 1</annotation></semantics></math>,
 and opening reference price
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msubsup><mi>p</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1.40</mn></mrow><annotation encoding="application/x-tex">p_1 = p_1^* = 1.40</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msubsup><mi>p</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mn>1.60</mn></mrow><annotation encoding="application/x-tex">p_1 = p_1^* = 1.60</annotation></semantics></math>.
 Initial plant ages are drawn uniformly from
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mrow><mi>j</mi><mo>,</mo><mn>1</mn></mrow></msub><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>10</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">a_{j,1} \in \{0, \dots, 10\}</annotation></semantics></math>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>τ</mi><mi>j</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>a</mi><mrow><mi>j</mi><mo>,</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\tau_j = 1 - a_{j,1}</annotation></semantics></math>),
@@ -105,10 +105,21 @@ capital</td>
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.10</mn><annotation encoding="application/x-tex">0.10</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.30</mn><annotation encoding="application/x-tex">0.30</annotation></semantics></math></td>
 <td style="text-align: left;"><code>f_fixed</code></td>
-<td style="text-align: left;">Capacity overhead indexed to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math></td>
+<td style="text-align: left;">Mean over firms, per unit of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>v</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">avc^*</annotation></semantics></math>
+and capacity</td>
+</tr>
+<tr>
+<td style="text-align: left;">Spread of overhead</td>
+<td
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">\sigma_\phi</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.45</mn><annotation encoding="application/x-tex">0.45</annotation></semantics></math></td>
+<td style="text-align: left;"><code>overhead_of</code></td>
+<td style="text-align: left;">SD of the log of overhead between
+firms</td>
 </tr>
 <tr>
 <td style="text-align: left;">Regulating capital multiple</td>
@@ -174,7 +185,7 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mi>c</mi></msub><annotation encoding="application/x-tex">\beta_c</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3.22</mn><annotation encoding="application/x-tex">3.22</annotation></semantics></math></td>
 <td style="text-align: left;"><code>beta_c</code></td>
 <td style="text-align: left;">Demand weight sensitivity to
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mi>/</mi><msub><mover><mi>p</mi><mo accent="true">‾</mo></mover><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">p_j / \bar p_t</annotation></semantics></math></td>
@@ -239,6 +250,16 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 gap</td>
 </tr>
 <tr>
+<td style="text-align: left;">Merger rate</td>
+<td
+style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.022</mn><annotation encoding="application/x-tex">0.022</annotation></semantics></math></td>
+<td style="text-align: left;"><code>rate</code></td>
+<td style="text-align: left;">Yearly probability of being bought, 100
+largest firms (<code>pool</code>)</td>
+</tr>
+<tr>
 <td style="text-align: left;">Capital mobility response</td>
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math></td>
@@ -253,7 +274,7 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><annotation encoding="application/x-tex">\psi_{\text{inc}}</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.60</mn><annotation encoding="application/x-tex">0.60</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.538</mn><annotation encoding="application/x-tex">0.538</annotation></semantics></math></td>
 <td style="text-align: left;"><code>psi_inc</code></td>
 <td style="text-align: left;">Projects going to surviving firms</td>
 </tr>
@@ -272,7 +293,7 @@ firms</td>
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mtext mathvariant="normal">innov</mtext></msub><annotation encoding="application/x-tex">p_{\text{innov}}</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.35</mn><annotation encoding="application/x-tex">0.35</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.70</mn><annotation encoding="application/x-tex">0.70</annotation></semantics></math></td>
 <td style="text-align: left;"><code>p_innov</code></td>
 <td style="text-align: left;">Projects that search</td>
 </tr>
@@ -281,7 +302,7 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><annotation encoding="application/x-tex">\sigma_{avc}</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.15</mn><annotation encoding="application/x-tex">0.15</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.202</mn><annotation encoding="application/x-tex">0.202</annotation></semantics></math></td>
 <td style="text-align: left;"><code>R_u</code></td>
 <td style="text-align: left;">Spread of the log prime-cost draw</td>
 </tr>
@@ -319,7 +340,7 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><annotation encoding="application/x-tex">\lambda_{\text{emul}}</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.6</mn><annotation encoding="application/x-tex">1.6</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.559</mn><annotation encoding="application/x-tex">0.559</annotation></semantics></math></td>
 <td style="text-align: left;"><code>emul_rate</code></td>
 <td style="text-align: left;">Diffusion hazard of leading capacity
 share</td>
@@ -329,7 +350,7 @@ share</td>
 <td
 style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mtext mathvariant="normal">scale</mtext></msub><annotation encoding="application/x-tex">\beta_{\text{scale}}</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.20</mn><annotation encoding="application/x-tex">0.20</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.363</mn><annotation encoding="application/x-tex">0.363</annotation></semantics></math></td>
 <td style="text-align: left;"><code>beta_scale</code></td>
 <td style="text-align: left;">Effect of owner size on plant size</td>
 </tr>
@@ -381,6 +402,23 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 </tr>
 </tbody>
 </table>
+<p><strong>How the values were chosen.</strong> The model is calibrated
+and does not predict the US distribution. Six values were chosen
+together, by simulation, so that the net profit rates of the larger half
+of firms have a tent as wide and as balanced as in US industries:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mtext mathvariant="normal">innov</mtext></msub><annotation encoding="application/x-tex">p_{\text{innov}}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><annotation encoding="application/x-tex">\sigma_{avc}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><annotation encoding="application/x-tex">\lambda_{\text{emul}}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mi>c</mi></msub><annotation encoding="application/x-tex">\beta_c</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><annotation encoding="application/x-tex">\psi_{\text{inc}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mtext mathvariant="normal">scale</mtext></msub><annotation encoding="application/x-tex">\beta_{\text{scale}}</annotation></semantics></math>.
+The spread of overhead
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">\sigma_\phi</annotation></semantics></math>
+is close to that of the larger half of US firms. The merger rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
+was chosen between two values so that a large leading firm exists
+without taking over the industry; it has no US source of its own.</p>
 <p><strong>Numerical safeguards.</strong> The code contains a few limits
 that keep the program defined in extreme situations: the reference price
 stays between
@@ -392,8 +430,8 @@ times
 before it is adjusted for the reference cost, investment cannot be
 negative, at least one plant survives scrapping, and there are fallback
 rules in case no firm survives, no firm makes a profit, or a cohort in
-Block 3 is empty. None of them took effect in the 40 histories of 800
-years. The log capital step in the search is limited to
+Block 3 is empty. None of these rules was used in the 40 histories of
+800 years. The log capital step in the search is limited to
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>0.6</mn><mo>,</mo><mspace width="0.278em"></mspace><mn>0.8</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-0.6,\; 0.8]</annotation></semantics></math>,
-which affects about one search in 20,000.</p>
+which affects about one search in 6,000.</p>
 <hr><p class="small">Model: <a target="_top" href="../index.html#/block-1">description, block by block</a> · Previous: <a target="_top" href="../index.html#/concentration">Concentration of Capital</a></p></main></body></html>

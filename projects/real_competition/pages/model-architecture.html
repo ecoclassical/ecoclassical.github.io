@@ -36,9 +36,9 @@ organized into six blocks executed in annual sequence
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">t = 1, \dots, 800</annotation></semantics></math>.
 One step runs ahead of its block: the size of each new plant (Block 6)
 is set before its technique is chosen (Block 5). The model is
-implemented in <code>capital/EMBODIED_SIZE.R</code> and run with the
-setting <code>not_dearer</code> of
-<code>scripts/rrpe_size_test.R</code>.
+implemented in <code>capital/MERGERS_OVERHEAD.R</code> and run with
+version <code>V</code> of
+<code>scripts/rrpe_tent_gamma_mergers.R</code>.
 <a target="_top" href="../index.html#/parameters">The table of
 parameters</a> pairs every parameter with its name in the code.</p>
 <p><strong>Notation convention.</strong> Throughout,
@@ -80,7 +80,8 @@ for years).</p>
 profitability</strong></td>
 <td style="text-align: left;">Plant accounting &amp; cost spectrum</td>
 <td
-style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">ac(u)</annotation></semantics></math>,
+style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ϕ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\phi_i</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">ac(u)</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">ac^*</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>a</mi><msup><mi>c</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\Delta ac^n</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>,
@@ -119,11 +120,12 @@ style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/M
 <tr>
 <td style="text-align: left;"><strong>4. Scrapping, accumulation, and
 ownership</strong></td>
-<td style="text-align: left;">Retirement, gross investment, entry &amp;
-renewal</td>
+<td style="text-align: left;">Retirement, mergers, gross investment,
+entry &amp; renewal</td>
 <td
 style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>η</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\eta_j</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>j</mi></msub><annotation encoding="application/x-tex">G_j</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mi>i</mi></msub><annotation encoding="application/x-tex">B_i</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mi>t</mi></msub><annotation encoding="application/x-tex">I_t</annotation></semantics></math>,
 firm entry / incumbent renewal</td>
 </tr>

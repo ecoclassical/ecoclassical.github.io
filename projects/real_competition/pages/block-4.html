@@ -34,8 +34,8 @@ a{color:var(--link,#12635e)}
 </style></head><body><main class="doc"><p class="eyebrow">Model · model description</p><h1>Block 4: Scrapping, accumulation, and firm ownership</h1><style>.eqn{display:flex;align-items:center;gap:12px;margin:14px 0}.eqn>p{flex:1;margin:0;overflow-x:auto;overflow-y:hidden;padding:6px 0}.eqn>span,.eqn>p:last-child{flex:none;overflow:visible;color:var(--muted)}</style><p>At the close of settlement in year
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
 obsolete plants face stochastic retirement, surviving owners are
-identified, aggregate gross capacity investment responds to the
-regulating rate of profit
+identified, some of the largest firms are bought by others, aggregate
+gross capacity investment responds to the regulating rate of profit
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><annotation encoding="application/x-tex">r_t^*</annotation></semantics></math>,
 and new investment slots are allocated among new entrants and surviving
 incumbents.</p>
@@ -54,24 +54,69 @@ relative to the regulating technique
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>η</mi><mi>j</mi></msub><mo>=</mo><msub><mi>η</mi><mn>0</mn></msub><mo>+</mo><msub><mi>η</mi><mn>1</mn></msub><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub></mrow><mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow></mfrac><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>G</mi><mi>j</mi></msub><mo>=</mo><mn mathvariant="bold">𝟏</mn><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><msub><mi>U</mi><mi>j</mi></msub><mo>&lt;</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>η</mi><mi>j</mi></msub></mrow></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">
 \eta_j = \eta_0 + \eta_1\left(\frac{avc_j}{avc_t^*} - 1\right)_+, \qquad G_j = \mathbf{1}\!\big\{U_j &lt; 1 - e^{-\eta_j}\big\},
 </annotation></semantics></math></p>
-<p><span>(36)</span></p>
+<p><span>(38)</span></p>
 </div>
 <p>with independent uniform draws
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>j</mi></msub><mo>∼</mo><mrow><mi mathvariant="normal">U</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">f</mi></mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">U_j \sim \mathrm{Unif}(0, 1)</annotation></semantics></math>.</p>
 <p>Scrapping is the only way a plant leaves production. A plant that
 sells below its prime cost
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>&lt;</mo><mi>a</mi><mi>v</mi><msub><mi>c</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">p_j &lt; avc_j</annotation></semantics></math>)
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>&lt;</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mtext mathvariant="normal">own</mtext></msubsup></mrow><annotation encoding="application/x-tex">p_j &lt; avc_j^{\text{own}}</annotation></semantics></math>)
 keeps operating until it is scrapped, and its owner bears the loss. In
-an average year 8.0 percent of plants are in this position (years
+an average year 3.7 percent of plants are in this position (years
 761–800, mean of 40 histories).</p>
 <p>A firm exits the industry when its last plant is scrapped; the set of
-surviving incumbents eligible to receive new projects is:</p>
+surviving incumbents is:</p>
 <div id="eq-survivors" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mi>i</mi><mo>:</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub></mrow></munder><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>G</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn><mo stretchy="true" form="postfix">}</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
 \mathcal{I}_t = \left\{i : \sum_{j \in J_{i,t}} (1 - G_j) &gt; 0\right\}.
 </annotation></semantics></math></p>
-<p><span>(37)</span></p>
+<p><span>(39)</span></p>
 </div>
+<h2 id="mergers">Mergers</h2>
+<p>Accumulation concentrates capital in the hands of firms that win many
+projects. Mergers centralize it: capital that already exists changes
+owner. After scrapping, let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">𝒯</mi><mi>t</mi></msub><mo>⊆</mo><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{T}_t \subseteq \mathcal{I}_t</annotation></semantics></math>
+be the 100 surviving firms with the largest capital
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>i</mi></msub><annotation encoding="application/x-tex">K_i</annotation></semantics></math>.
+Each of them is bought in a year with the same probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0.022</mn></mrow><annotation encoding="application/x-tex">\mu = 0.022</annotation></semantics></math>:</p>
+<div id="eq-bought" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>i</mi></msub><mo>=</mo><mn mathvariant="bold">𝟏</mn><mo stretchy="false" form="prefix">{</mo><msub><mi>U</mi><mi>i</mi></msub><mo>&lt;</mo><mi>μ</mi><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>U</mi><mi>i</mi></msub><mo>∼</mo><mrow><mi mathvariant="normal">U</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">f</mi></mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">𝒯</mi><mi>t</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+B_i = \mathbf{1}\{U_i &lt; \mu\}, \qquad U_i \sim \mathrm{Unif}(0, 1), \qquad i \in \mathcal{T}_t .
+</annotation></semantics></math></p>
+<p><span>(40)</span></p>
+</div>
+<p>The buyer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">b(i)</annotation></semantics></math>
+of each bought firm is drawn from the other firms in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">𝒯</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal{T}_t</annotation></semantics></math>
+that are not themselves bought in that year, in proportion to their
+profits:</p>
+<div id="eq-buyer" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Pr</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>b</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>B</mi><mi>b</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="normal">Π</mi><mi>b</mi></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub></mrow><mrow><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi mathvariant="script">𝒯</mi><mi>t</mi></msub></mrow></munder><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>B</mi><mi>m</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="normal">Π</mi><mi>m</mi></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Pr\!\big(b(i) = b\big) = \frac{(1 - B_b)\,(\Pi_b)_+}{\sum_{m \in \mathcal{T}_t} (1 - B_m)\,(\Pi_m)_+} .
+</annotation></semantics></math></p>
+<p><span>(41)</span></p>
+</div>
+<p>A firm can buy several others in the same year. All plants of a
+bought firm pass to its buyer. They keep their technique, age, customers
+and price, and take on the overhead of the new owner
+(<a target="_top" href="../index.html#/block-1">Equation 10</a>). The
+buyer’s accounts for year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+are added up, and the bought firm disappears from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal{I}_t</annotation></semantics></math>:</p>
+<div id="eq-merged" class="eqn">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>b</mi></msub><mo>←</mo><msub><mi>K</mi><mi>b</mi></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>i</mi><mo>:</mo><mspace width="0.167em"></mspace><mi>b</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>b</mi></mrow></munder><msub><mi>K</mi><mi>i</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi mathvariant="normal">Π</mi><mi>b</mi></msub><mo>←</mo><msub><mi mathvariant="normal">Π</mi><mi>b</mi></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>i</mi><mo>:</mo><mspace width="0.167em"></mspace><mi>b</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>b</mi></mrow></munder><msub><mi mathvariant="normal">Π</mi><mi>i</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mi>b</mi></msub><mo>←</mo><mfrac><msub><mi mathvariant="normal">Π</mi><mi>b</mi></msub><msub><mi>K</mi><mi>b</mi></msub></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+K_b \leftarrow K_b + \sum_{i:\, b(i) = b} K_i, \qquad \Pi_b \leftarrow \Pi_b + \sum_{i:\, b(i) = b} \Pi_i, \qquad r_b \leftarrow \frac{\Pi_b}{K_b} .
+</annotation></semantics></math></p>
+<p><span>(42)</span></p>
+</div>
+<p>Mergers create no capacity and change no cost directly. They affect
+the industry through ownership: the merged firm receives the projects
+that both would have received, and it builds larger plants (Block 6). On
+average there are 2.2 mergers a year.</p>
 <h2 id="replacement-and-gross-capacity-investment">Replacement and gross
 capacity investment</h2>
 <p>Let
@@ -83,7 +128,7 @@ the capacity lost to scrapping:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Y</mi><mi>t</mi><mi>n</mi></msubsup><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi mathvariant="normal">Λ</mi><mi>t</mi></msub><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mi>t</mi></msub></mrow></munder><msub><mi>G</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">
 Y_t^n = \sum_{j \in J_t} Y_j^n, \qquad \Lambda_t = \sum_{j \in J_t} G_j\, Y_j^n.
 </annotation></semantics></math></p>
-<p><span>(38)</span></p>
+<p><span>(43)</span></p>
 </div>
 <p>Aggregate <strong>gross new capacity investment</strong>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mi>t</mi></msub><annotation encoding="application/x-tex">I_t</annotation></semantics></math>
@@ -99,7 +144,7 @@ to the regulating profit-rate differential
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>g</mi><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo>−</mo><mover><mi>r</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>Y</mi><mi>t</mi><mi>n</mi></msubsup><mo>+</mo><msub><mi mathvariant="normal">Λ</mi><mi>t</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
 I_t = \big(g + \theta\,(r_t^* - \bar r)\big)\, Y_t^n + \Lambda_t.
 </annotation></semantics></math></p>
-<p><span>(39)</span></p>
+<p><span>(44)</span></p>
 </div>
 <p>Gross investment is divided among a fixed number
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">M = 600</annotation></semantics></math>
@@ -113,19 +158,20 @@ projects to entrants and incumbents</h2>
 is assigned independently to an owner:</p>
 <ul>
 <li>With probability
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">1 - \psi_{\text{inc}} = 0.40</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><mo>=</mo><mn>0.462</mn></mrow><annotation encoding="application/x-tex">1 - \psi_{\text{inc}} = 0.462</annotation></semantics></math>,
 slot
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
 founds a <strong>new firm</strong> with a fresh identifier.</li>
 <li>With probability
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><mo>=</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">\psi_{\text{inc}} = 0.60</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mtext mathvariant="normal">inc</mtext></msub><mo>=</mo><mn>0.538</mn></mrow><annotation encoding="application/x-tex">\psi_{\text{inc}} = 0.538</annotation></semantics></math>,
 slot
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
 is awarded to a <strong>surviving incumbent</strong>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">i \in \mathcal{I}_t</annotation></semantics></math>
-(drawn with replacement across slots), using pre-scrapping firm accounts
+(drawn with replacement across slots), using the firm accounts
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="normal">Π</mi><mi>i</mi></msub><mo>,</mo><msub><mi>r</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\Pi_i, r_i)</annotation></semantics></math>
-from Block 3.</li>
+of Block 3, added up for merged firms by <a href="#eq-merged">Equation
+42</a>.</li>
 </ul>
 <p>Incumbent allocation combines <strong>preferential renewal</strong>
 for lagging firms with <strong>profit-weighted expansion</strong> for
@@ -137,7 +183,7 @@ and the ordinary positive-profit shares
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℒ</mi><mi>t</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub><mo>:</mo><mi>−</mi><mn>0.15</mn><mo>&lt;</mo><msub><mi>r</mi><mi>i</mi></msub><mo>&lt;</mo><msubsup><mi>r</mi><mi>t</mi><mo>*</mo></msubsup><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>b</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="normal">Π</mi><mi>i</mi></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub></mrow><mrow><munder><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub></mrow></munder><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="normal">Π</mi><mi>m</mi></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
 \mathcal{L}_t = \{i \in \mathcal{I}_t : -0.15 &lt; r_i &lt; r_t^*\}, \qquad b_i = \frac{(\Pi_i)_+}{\sum_{m \in \mathcal{I}_t} (\Pi_m)_+}.
 </annotation></semantics></math></p>
-<p><span>(40)</span></p>
+<p><span>(45)</span></p>
 </div>
 <p>Conditional on incumbent assignment, firm
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">ℐ</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">i \in \mathcal{I}_t</annotation></semantics></math>
@@ -148,7 +194,7 @@ with probability:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Pr</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>i</mi><mo>∣</mo><mtext mathvariant="normal">incumbent</mtext><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>=</mo><msub><mi>ψ</mi><mtext mathvariant="normal">renew</mtext></msub><mspace width="0.167em"></mspace><mfrac><msub><mn mathvariant="bold">𝟏</mn><mrow><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">ℒ</mi><mi>t</mi></msub></mrow></msub><mrow><mi>#</mi><msub><mi mathvariant="script">ℒ</mi><mi>t</mi></msub></mrow></mfrac><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>ψ</mi><mtext mathvariant="normal">renew</mtext></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>b</mi><mi>i</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">
 \Pr\!\big(i(s) = i \mid \text{incumbent}\big) = \psi_{\text{renew}}\,\frac{\mathbf{1}_{i \in \mathcal{L}_t}}{\#\mathcal{L}_t} + (1 - \psi_{\text{renew}})\, b_i,
 </annotation></semantics></math></p>
-<p><span>(41)</span></p>
+<p><span>(46)</span></p>
 </div>
 <p>with
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mtext mathvariant="normal">renew</mtext></msub><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">\psi_{\text{renew}} = 0.30</annotation></semantics></math>.

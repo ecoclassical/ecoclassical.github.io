@@ -46,12 +46,12 @@ search, adoption, and imperfect copying</h2>
 <p>Each slot
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
 attempts technical search with independent probability
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">innov</mtext></msub><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">p_{\text{innov}} = 0.35</annotation></semantics></math>:</p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">innov</mtext></msub><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">p_{\text{innov}} = 0.70</annotation></semantics></math>:</p>
 <div id="eq-search-try" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mi>s</mi></msub><mo>=</mo><mn mathvariant="bold">𝟏</mn><mo stretchy="false" form="prefix">{</mo><msub><mi>U</mi><mi>s</mi></msub><mo>&lt;</mo><msub><mi>p</mi><mtext mathvariant="normal">innov</mtext></msub><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
 Z_s = \mathbf{1}\{U_s &lt; p_{\text{innov}}\}.
 </annotation></semantics></math></p>
-<p><span>(42)</span></p>
+<p><span>(47)</span></p>
 </div>
 <p>When
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">Z_s = 1</annotation></semantics></math>,
@@ -59,21 +59,21 @@ the firm draws a candidate log change in prime cost and physical capital
 intensity around
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_t^*, k_t^*)</annotation></semantics></math>
 using a <strong>capital-biased Gaussian search</strong>
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">\sigma_{avc} = 0.15</annotation></semantics></math>,
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mo>=</mo><mn>0.202</mn></mrow><annotation encoding="application/x-tex">\sigma_{avc} = 0.202</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.45</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.45</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>k</mi></msub><mo>=</mo><mn>0.14</mn></mrow><annotation encoding="application/x-tex">\sigma_k = 0.14</annotation></semantics></math>):</p>
 <div id="eq-gauss-search" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Δ</mi><mtext mathvariant="normal">avc</mtext></msub><mo>=</mo><msub><mi>σ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>ξ</mi><mi>s</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi mathvariant="normal">Δ</mi><mi>k</mi></msub><mo>=</mo><mi>−</mi><mi>α</mi><mspace width="0.167em"></mspace><msub><mi mathvariant="normal">Δ</mi><mtext mathvariant="normal">avc</mtext></msub><mo>+</mo><msub><mi>σ</mi><mi>k</mi></msub><msub><mi>ζ</mi><mi>s</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>ξ</mi><mi>s</mi></msub><mo>,</mo><msub><mi>ζ</mi><mi>s</mi></msub><mover><mo>∼</mo><mtext mathvariant="normal">i.i.d.</mtext></mover><mi mathvariant="script">𝒩</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">
 \Delta_{\text{avc}} = \sigma_{avc}\, \xi_s, \qquad \Delta_k = -\alpha\,\Delta_{\text{avc}} + \sigma_k \zeta_s, \qquad \xi_s, \zeta_s \stackrel{\text{i.i.d.}}{\sim} \mathcal{N}(0, 1),
 </annotation></semantics></math></p>
-<p><span>(43)</span></p>
+<p><span>(48)</span></p>
 </div>
 <p>yielding candidate physical coefficients:</p>
 <div id="eq-cand-tech" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><mo accent="true">̂</mo></mover><mi>s</mi></msub><mo>=</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mspace width="0.167em"></mspace><msup><mi>e</mi><msub><mi mathvariant="normal">Δ</mi><mtext mathvariant="normal">avc</mtext></msub></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mover><mi>k</mi><mo accent="true">̂</mo></mover><mi>s</mi></msub><mo>=</mo><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mspace width="0.167em"></mspace><msup><mi>e</mi><msub><mi mathvariant="normal">Δ</mi><mi>k</mi></msub></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
 \widehat{avc}_s = avc_t^*\, e^{\Delta_{\text{avc}}}, \qquad \hat k_s = k_t^*\, e^{\Delta_k}.
 </annotation></semantics></math></p>
-<p><span>(44)</span></p>
+<p><span>(49)</span></p>
 </div>
 <p>Because
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>α</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-\alpha &lt; 0</annotation></semantics></math>,
@@ -86,7 +86,7 @@ log size
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>l</mi><mi>s</mi></msub><annotation encoding="application/x-tex">l_s</annotation></semantics></math>
 of the plant it will build, relative to a typical plant of the year
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mi>s</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">l_s = 0</annotation></semantics></math>);
-<a target="_top" href="../index.html#/block-6">Equation 52</a>
+<a target="_top" href="../index.html#/block-6">Equation 57</a>
 determines it. In a plant of log size
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math>,
 a technique
@@ -95,15 +95,15 @@ has a prime cost lower by the factor
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mi>l</mi></mrow></msup><annotation encoding="application/x-tex">e^{-\gamma_{avc} l}</annotation></semantics></math>
 and needs more machinery by the factor
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><msub><mi>γ</mi><mi>k</mi></msub><mi>l</mi></mrow></msup><annotation encoding="application/x-tex">e^{\gamma_k l}</annotation></semantics></math>
-(<a target="_top" href="../index.html#/block-6">Equation 55</a>). Its
+(<a target="_top" href="../index.html#/block-6">Equation 60</a>). Its
 average cost at normal capacity, leaving out the overhead
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">\phi\, avc_t^*</annotation></semantics></math>
-common to all plants, is</p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mspace width="0.167em"></mspace><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup></mrow><annotation encoding="application/x-tex">\phi\, avc_t^*</annotation></semantics></math>,
+which does not depend on the technique, is</p>
 <div id="eq-size-cost" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><mi>c</mi><mo>,</mo><mi>k</mi><mo>;</mo><mspace width="0.167em"></mspace><mi>l</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>a</mi><mi>v</mi><mi>c</mi><mspace width="0.278em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>γ</mi><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow></msub><mi>l</mi></mrow></msup><mo>+</mo><mi>δ</mi><mspace width="0.167em"></mspace><msub><mi>p</mi><mi>K</mi></msub><mspace width="0.167em"></mspace><mi>k</mi><mspace width="0.278em"></mspace><msup><mi>e</mi><mrow><msub><mi>γ</mi><mi>k</mi></msub><mi>l</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
 C(avc, k;\, l) = avc\; e^{-\gamma_{avc} l} + \delta\, p_K\, k\; e^{\gamma_k l}.
 </annotation></semantics></math></p>
-<p><span>(45)</span></p>
+<p><span>(50)</span></p>
 </div>
 <p>The candidate is <strong>adopted</strong>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h_s = 1</annotation></semantics></math>)
@@ -113,9 +113,9 @@ the same size:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>s</mi></msub><mo>=</mo><msub><mi>Z</mi><mi>s</mi></msub><mspace width="0.167em"></mspace><mn mathvariant="bold">𝟏</mn><mspace width="-0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><mi>C</mi><mo stretchy="false" form="prefix">(</mo><msub><mover><mrow><mi>a</mi><mi>v</mi><mi>c</mi></mrow><mo accent="true">̂</mo></mover><mi>s</mi></msub><mo>,</mo><msub><mover><mi>k</mi><mo accent="true">̂</mo></mover><mi>s</mi></msub><mo>;</mo><mspace width="0.167em"></mspace><msub><mi>l</mi><mi>s</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>t</mi><mo>*</mo></msubsup><mo>;</mo><mspace width="0.167em"></mspace><msub><mi>l</mi><mi>s</mi></msub><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
 h_s = Z_s\,\mathbf{1}\!\big\{C(\widehat{avc}_s, \hat k_s;\, l_s) &lt; C(avc_t^*, k_t^*;\, l_s)\big\}.
 </annotation></semantics></math></p>
-<p><span>(46)</span></p>
+<p><span>(51)</span></p>
 </div>
-<p>Crucially, <a href="#eq-adopt">Equation 46</a> is a pure
+<p>Crucially, <a href="#eq-adopt">Equation 51</a> is a pure
 cost-reduction criterion, not a highest-current-profit-rate criterion: a
 capital-deepening discovery with lower average cost is adopted even when
 its normal-use profit rate at the going price
@@ -124,7 +124,7 @@ lies below that of the regulating technique (Shaikh 2016, Chapter 7,
 Section VII).</p>
 <p>If the slot did not search
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mi>s</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Z_s = 0</annotation></semantics></math>)
-or its candidate failed <a href="#eq-adopt">Equation 46</a>
+or its candidate failed <a href="#eq-adopt">Equation 51</a>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>s</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h_s = 0</annotation></semantics></math>),
 it <strong>imperfectly copies</strong> the current regulating technique
 with log dispersion
@@ -136,7 +136,7 @@ with log dispersion
 \big(avc_t^*\, e^{\sigma_{\text{imp}} \tilde \xi_s},\; k_t^*\, e^{\sigma_{\text{imp}} \tilde \zeta_s}\big), &amp; h_s = 0,
 \end{cases}
 </annotation></semantics></math></p>
-<p><span>(47)</span></p>
+<p><span>(52)</span></p>
 </div>
 <p>with fresh independent
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ξ</mi><mo accent="true">̃</mo></mover><mi>s</mi></msub><mo>,</mo><msub><mover><mi>ζ</mi><mo accent="true">̃</mo></mover><mi>s</mi></msub><mo>∼</mo><mi mathvariant="script">𝒩</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\tilde \xi_s, \tilde \zeta_s \sim \mathcal{N}(0, 1)</annotation></semantics></math>.</p>
@@ -152,24 +152,24 @@ define the <strong>leading cohort</strong> of plants whose base
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">{</mo><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>:</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup><mo>&lt;</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>t</mi><mo>*</mo></msubsup><mo>−</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
 \mathcal{H}_t = \big\{j \in J_{t+1} : \log avc_j^0 &lt; \log avc_t^* - 10^{-6}\big\}.
 </annotation></semantics></math></p>
-<p><span>(48)</span></p>
+<p><span>(53)</span></p>
 </div>
 <p>Using pre-scale
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup><mo>,</mo><msubsup><mi>k</mi><mi>j</mi><mn>0</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_j^0, k_j^0)</annotation></semantics></math>
 ensures that differences in plant scale (Block 6) do not mechanically
 shift the regulating technique. Note that the two criteria differ: a
 searcher adopts a technique if it lowers <em>average</em> cost including
-depreciation (<a href="#eq-adopt">Equation 46</a>), whereas the leading
+depreciation (<a href="#eq-adopt">Equation 51</a>), whereas the leading
 cohort is defined by <em>prime</em> cost alone. It includes copies that
 turned out slightly cheaper than the regulating technique as well as
 successful discoveries. Emulation occurs with an annual probability that
 rises with the leaders’ share of capacity
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><mo>=</mo><mn>1.6</mn></mrow><annotation encoding="application/x-tex">\lambda_{\text{emul}} = 1.6</annotation></semantics></math>):</p>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><mo>=</mo><mn>0.559</mn></mrow><annotation encoding="application/x-tex">\lambda_{\text{emul}} = 0.559</annotation></semantics></math>):</p>
 <div id="eq-emul-prob" class="eqn">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mtext mathvariant="normal">move</mtext><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><msub><mi>λ</mi><mtext mathvariant="normal">emul</mtext></msub><mspace width="0.167em"></mspace><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi>J</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
 P_{\text{move},t} = 1 - \exp\!\left(-\lambda_{\text{emul}}\,\frac{\sum_{j \in \mathcal{H}_t} Y_j^n}{\sum_{j \in J_{t+1}} Y_j^n}\right).
 </annotation></semantics></math></p>
-<p><span>(49)</span></p>
+<p><span>(54)</span></p>
 </div>
 <p>When
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub><mo>≠</mo><mi>⌀</mi></mrow><annotation encoding="application/x-tex">\mathcal{H}_t \ne \varnothing</annotation></semantics></math>
@@ -179,7 +179,7 @@ capacity-weighted geometric mean of the leaders’ base techniques:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mtext mathvariant="normal">cand</mtext><mo>*</mo></msubsup><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mi>j</mi><mn>0</mn></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><msubsup><mi>k</mi><mtext mathvariant="normal">cand</mtext><mo>*</mo></msubsup><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><msubsup><mi>k</mi><mi>j</mi><mn>0</mn></msubsup></mrow><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><msub><mi mathvariant="script">ℋ</mi><mi>t</mi></msub></mrow></munder><msubsup><mi>Y</mi><mi>j</mi><mi>n</mi></msubsup></mrow></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
 \log avc_{\text{cand}}^* = \frac{\sum_{j \in \mathcal{H}_t} Y_j^n \log avc_j^0}{\sum_{j \in \mathcal{H}_t} Y_j^n}, \qquad \log k_{\text{cand}}^* = \frac{\sum_{j \in \mathcal{H}_t} Y_j^n \log k_j^0}{\sum_{j \in \mathcal{H}_t} Y_j^n},
 </annotation></semantics></math></p>
-<p><span>(50)</span></p>
+<p><span>(55)</span></p>
 </div>
 <p>which becomes
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>v</mi><msubsup><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup><mo>,</mo><msubsup><mi>k</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(avc_{t+1}^*, k_{t+1}^*)</annotation></semantics></math>.

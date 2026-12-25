@@ -1,7 +1,7 @@
 window.SITE={
  "meta": {
-  "built": "2026-12-23 21:16",
-  "commit": "bf4e0af",
+  "built": "2026-12-24 19:52",
+  "commit": "c1ef119",
   "dirty": true,
   "sections": [
    "Background",
@@ -19,13 +19,34 @@ window.SITE={
   },
   "public": true,
   "us_data": [
+   "design-balance",
+   "design-calibration",
+   "design-firm-level-mechanisms",
+   "design-higher-merger-rate",
+   "design-industries",
+   "design-inventories",
+   "design-last",
+   "design-lasting-customers",
+   "design-merger",
+   "design-middle",
+   "design-overhead",
+   "design-paid-entry",
+   "design-reaction",
+   "design-tent-gamma-mergers",
+   "design-wide-tent-mergers",
+   "designs",
+   "protocol",
    "research-review",
+   "shared-plants",
    "us-distributions",
    "us-shape"
   ],
   "us_public": [
-   "model-overhead",
+   "executive-summary",
+   "gross-gamma",
    "model-settings",
+   "paper-abstract",
+   "stylized-facts",
    "tent-gamma-summary",
    "us-firms",
    "us-gamma",
@@ -143,7 +164,8 @@ window.SITE={
    "href": "pages/documentation.html",
    "source": "qmd/reports/*.qmd",
    "description": "The reports by subject, with their dates and what they are about.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "shaikh-quotations",
@@ -153,7 +175,8 @@ window.SITE={
    "href": "pages/shaikh-quotations.html",
    "source": "output/html/reports/2026-12-23-shaikh-on-real-competition.html",
    "description": "Quotations from Capitalism (2016) with page numbers, grouped by the claim they support.",
-   "pdf": "data/2026-12-23-shaikh-on-real-competition.pdf"
+   "pdf": "data/2026-12-23-shaikh-on-real-competition.pdf",
+   "sub": ""
   },
   {
    "id": "paper-abstract",
@@ -162,8 +185,9 @@ window.SITE={
    "title": "Abstract",
    "href": "pages/paper-abstract.html",
    "source": "site/content/abstract.md",
-   "description": "Draft of 23 December for the special issue in honor of Anwar Shaikh.",
-   "pdf": null
+   "description": "Draft of 24 December for the special issue in honor of Anwar Shaikh.",
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "executive-summary",
@@ -173,7 +197,8 @@ window.SITE={
    "href": "pages/executive-summary.html",
    "source": "site/content/executive-summary.md",
    "description": "The question, the model, what it finds and what it does not show, in one page.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "stylized-facts",
@@ -183,7 +208,8 @@ window.SITE={
    "href": "pages/stylized-facts.html",
    "source": "site/content/stylized-facts.md",
    "description": "Shaikh's eleven facts about competition within an industry, and which of them the model assumes, reproduces or misses.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "model-summary",
@@ -193,7 +219,8 @@ window.SITE={
    "href": "pages/model-summary.html",
    "source": "qmd/papers/model-description.qmd",
    "description": "What the six blocks do, how they work together, and what is assumed.",
-   "pdf": "data/model-description.pdf"
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "model-architecture",
@@ -203,7 +230,8 @@ window.SITE={
    "href": "pages/model-architecture.html",
    "source": "qmd/papers/model-description.qmd",
    "description": "The six blocks in the order of the year, what each determines, and the notation.",
-   "pdf": "data/model-description.pdf"
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "compact",
@@ -213,7 +241,8 @@ window.SITE={
    "href": "pages/compact.html",
    "source": "qmd/papers/compact-model-description.qmd",
    "description": "The equations that drive the industry, how they were obtained, and how closely they follow the full model.",
-   "pdf": "data/compact-model-description.pdf"
+   "pdf": "data/compact-model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-1",
@@ -222,8 +251,9 @@ window.SITE={
    "title": "Block 1: Costs, normal price, and profitability",
    "href": "pages/block-1.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 1 to 16.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 1 to 18.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-2",
@@ -232,8 +262,9 @@ window.SITE={
    "title": "Block 2: Pricing and demand allocation",
    "href": "pages/block-2.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 17 to 28.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 19 to 30.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-3",
@@ -242,8 +273,9 @@ window.SITE={
    "title": "Block 3: Firm accounts and the regulating rate of profit",
    "href": "pages/block-3.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 29 to 35.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 31 to 37.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-4",
@@ -252,8 +284,9 @@ window.SITE={
    "title": "Block 4: Scrapping, accumulation, and firm ownership",
    "href": "pages/block-4.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 36 to 41.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 38 to 46.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-5",
@@ -262,8 +295,9 @@ window.SITE={
    "title": "Block 5: Technical change and diffusion",
    "href": "pages/block-5.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 42 to 50.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 47 to 55.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "block-6",
@@ -272,8 +306,9 @@ window.SITE={
    "title": "Block 6: Plant scale and owner-linked investment",
    "href": "pages/block-6.html",
    "source": "qmd/papers/model-description.qmd",
-   "description": "Equations 51 to 56.",
-   "pdf": "data/model-description.pdf"
+   "description": "Equations 56 to 61.",
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "model-equations",
@@ -283,7 +318,8 @@ window.SITE={
    "href": "pages/model-equations.html",
    "source": "qmd/papers/model-description.qmd",
    "description": "Read from the model description when the site is built, with the same numbers.",
-   "pdf": "data/model-description.pdf"
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "owner-guide",
@@ -293,7 +329,8 @@ window.SITE={
    "href": "pages/owner-guide.html",
    "source": "output/html/reports/2026-12-21-owner-linked-equations.html",
    "description": "S_linked extends E_main. Compare S_exo_d2_40 to isolate the only change in the matched pair.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "theory",
@@ -303,7 +340,8 @@ window.SITE={
    "href": "pages/theory.html",
    "source": "output/html/reports/2026-12-20-real-competition-tent-derivation.html",
    "description": "The equations of embodied technical change, the two slopes and the role of ownership",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "lower",
@@ -313,7 +351,8 @@ window.SITE={
    "href": "pages/lower.html",
    "source": "output/html/reports/2026-12-21-lower-side-from-scrapping.html",
    "description": "A closed-form approximation checked against the 40 main histories of the embodied model",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "upper",
@@ -323,7 +362,8 @@ window.SITE={
    "href": "pages/upper.html",
    "source": "output/html/reports/rrpe-embodied-upper.html",
    "description": "The upper side of the tent in simulated real competition",
-   "pdf": "data/rrpe-embodied-upper.pdf"
+   "pdf": "data/rrpe-embodied-upper.pdf",
+   "sub": ""
   },
   {
    "id": "ownership",
@@ -333,7 +373,8 @@ window.SITE={
    "href": "pages/ownership.html",
    "source": "output/html/reports/2026-12-20-ownership-and-the-profit-rate-peak.html",
    "description": "Vintage ownership, declining returns and firm turnover in a simulated industry",
-   "pdf": "data/2026-12-20-ownership-and-the-profit-rate-peak.pdf"
+   "pdf": "data/2026-12-20-ownership-and-the-profit-rate-peak.pdf",
+   "sub": ""
   },
   {
    "id": "transition",
@@ -343,7 +384,8 @@ window.SITE={
    "href": "pages/transition.html",
    "source": "output/html/reports/2026-12-20-profit-rate-transition-closure.html",
    "description": "",
-   "pdf": "data/2026-12-20-profit-rate-transition-closure.pdf"
+   "pdf": "data/2026-12-20-profit-rate-transition-closure.pdf",
+   "sub": ""
   },
   {
    "id": "entropy",
@@ -353,7 +395,8 @@ window.SITE={
    "href": "pages/entropy.html",
    "source": "output/html/reports/2026-12-20-competition-reproduction-and-entropy.html",
    "description": "Model equations, ownership dynamics and maximum-entropy predictions",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "review",
@@ -363,7 +406,8 @@ window.SITE={
    "href": "pages/review.html",
    "source": "site/content/review.md",
    "description": "The published shapes of the distribution, where the spread comes from, and the gap the paper addresses.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "lit-liquidity",
@@ -373,7 +417,8 @@ window.SITE={
    "href": "pages/lit-liquidity.html",
    "source": "output/html/reports/2026-11-07-foley-jiang-liquidity-literature-review.html",
    "description": "Review of spending and credit rules.",
-   "pdf": "data/2026-11-07-foley-jiang-liquidity-literature-review.pdf"
+   "pdf": "data/2026-11-07-foley-jiang-liquidity-literature-review.pdf",
+   "sub": ""
   },
   {
    "id": "us-tent",
@@ -383,7 +428,8 @@ window.SITE={
    "href": "pages/us-tent.html",
    "source": "output/us-firms/",
    "description": "Interactive. The width and shape of each side, by size of firm, decade and profit rate. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-gamma",
@@ -393,7 +439,8 @@ window.SITE={
    "href": "pages/us-gamma.html",
    "source": "output/us-firms/",
    "description": "Interactive. Which profit rate follows a Gamma, and which curve fits best. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-overhead",
@@ -403,7 +450,8 @@ window.SITE={
    "href": "pages/us-overhead.html",
    "source": "output/us-firms/",
    "description": "Interactive. Overhead by decade and sector, and what firms with more of it earn. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-overhead-size",
@@ -413,7 +461,8 @@ window.SITE={
    "href": "pages/us-overhead-size.html",
    "source": "output/us-firms/overhead-by-size/",
    "description": "Interactive. How much overhead differs between firms of one industry, whether they keep it, and whether it is offset. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-losses",
@@ -423,7 +472,8 @@ window.SITE={
    "href": "pages/us-losses.html",
    "source": "output/us-firms/loss-tail/",
    "description": "Interactive. Who the firms far below the peak are, how they get there and who pays. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-industries",
@@ -433,7 +483,8 @@ window.SITE={
    "href": "pages/us-industries.html",
    "source": "output/us-firms/industries-key-figures.csv",
    "description": "Interactive. Concentration, the rise and fall of the largest firms, and the tent within industries. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-leaders",
@@ -443,7 +494,8 @@ window.SITE={
    "href": "pages/us-leaders.html",
    "source": "output/us-firms/leading-firms/",
    "description": "Interactive. How far ahead the largest firm is, how much it grows from year to year, and how long it stays first. Compustat data and the model.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "us-firms",
@@ -453,7 +505,8 @@ window.SITE={
    "href": "pages/us-firms.html",
    "source": "output/html/reports/2026-12-23-us-profit-rates.html",
    "description": "Gross rates weighted by assets follow a Gamma; net rates of the larger half of firms come close to a tent. Compustat data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "tent-gamma-summary",
@@ -463,27 +516,8 @@ window.SITE={
    "href": "pages/tent-gamma-summary.html",
    "source": "output/html/reports/2026-12-23-tent-and-gamma-summary.html",
    "description": "Which firms form a tent, whether the long loss side is an asymmetric tent or a long tail, and how far the model goes. Compustat data.",
-   "pdf": null
-  },
-  {
-   "id": "model-overhead",
-   "section": "Empirical Evidence",
-   "group": "US Firms and the Model",
-   "title": "When firms differ in overhead",
-   "href": "pages/model-overhead.html",
-   "source": "output/rrpe-firm-overhead-test-simulated/",
-   "description": "Interactive. Unequal overhead gives gross rates close to a Gamma and leaves the tent of net rates. Simulated, beside US data.",
-   "pdf": null
-  },
-  {
-   "id": "model-settings",
-   "section": "Empirical Evidence",
-   "group": "US Firms and the Model",
-   "title": "Other settings against a US industry",
-   "href": "pages/model-settings.html",
-   "source": "output/rrpe-last-search-simulated/",
-   "description": "Interactive. Twelve combinations of settings: the width of the tent and the size of the largest firm. Simulated, beside US data.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "model-advantage",
@@ -493,7 +527,8 @@ window.SITE={
    "href": "pages/model-advantage.html",
    "source": "output/rrpe-figures-simulated/plant-ageing/",
    "description": "Interactive. The same plants followed for 20 years, and what a cheaper technique earns. Simulated.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "model-prices",
@@ -503,17 +538,19 @@ window.SITE={
    "href": "pages/model-prices.html",
    "source": "output/rrpe-figures-simulated/profit-decomposition/",
    "description": "Interactive. Prices and sales as causes of the two sides, and who keeps a cost saving. Simulated.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "model-growth",
    "section": "Empirical Evidence",
    "group": "US Firms and the Model",
-   "title": "Why the largest firms stay ahead",
+   "title": "How the largest firms grow",
    "href": "pages/model-growth.html",
    "source": "output/rrpe-figures-simulated/firm-renewal/",
-   "description": "Interactive. Projects, plant size, scrapping and steady growth. Simulated.",
-   "pdf": null
+   "description": "Interactive. New plants, plant size, scrapping, mergers and steadiness of growth. Simulated.",
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "tent-propositions",
@@ -522,8 +559,9 @@ window.SITE={
    "title": "When does competition generate a tent?",
    "href": "pages/tent-propositions.html",
    "source": "output/html/reports/2026-12-22-tent-propositions.html",
-   "description": "Five propositions with proofs, and how close the benchmark comes to them. For firms the evidence is still the simulations.",
-   "pdf": "data/2026-12-22-tent-propositions.pdf"
+   "description": "Five propositions with proofs, and how close the benchmark of 22 December comes to them. For firms the evidence is still the simulations.",
+   "pdf": "data/2026-12-22-tent-propositions.pdf",
+   "sub": ""
   },
   {
    "id": "gross-gamma",
@@ -531,9 +569,10 @@ window.SITE={
    "group": "The Tent and the Gamma",
    "title": "Does the benchmark give a Gamma?",
    "href": "pages/gross-gamma.html",
-   "source": "output/rrpe-gross-profit-simulated/gamma-*.csv",
-   "description": "Gross profit over capital, weighted by capital, compared with the Gamma of Scharfenaker and Semieniuk. It does not.",
-   "pdf": null
+   "source": "output/rrpe-benchmark-simulated/gamma-*.csv",
+   "description": "Gross profit over capital, weighted by capital. A Gamma and a lognormal fit about equally well, and unequal overhead gives the dispersion of a US industry. Simulated, beside US data.",
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "renewal-question",
@@ -543,7 +582,8 @@ window.SITE={
    "href": "pages/renewal-question.html",
    "source": "output/html/reports/2026-12-19-shaikh-renewal.html",
    "description": "Shaikh, vintage capital and imperfect replication.",
-   "pdf": "data/2026-12-19-shaikh-renewal.pdf"
+   "pdf": "data/2026-12-19-shaikh-renewal.pdf",
+   "sub": ""
   },
   {
    "id": "simulations",
@@ -551,9 +591,10 @@ window.SITE={
    "group": "Simulations",
    "title": "The Industry over 800 Years",
    "href": "pages/simulations.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "Cost, price, utilization, rates of profit and number of firms in ten histories.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "plants",
@@ -561,9 +602,10 @@ window.SITE={
    "group": "Simulations",
    "title": "Trajectories of Plants",
    "href": "pages/plants.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "Every plant of one history over 80 years.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "firms",
@@ -571,9 +613,10 @@ window.SITE={
    "group": "Simulations",
    "title": "Trajectories of Firms",
    "href": "pages/firms.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "Every firm of the same history over the same 80 years.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "concentration",
@@ -581,9 +624,10 @@ window.SITE={
    "group": "Simulations",
    "title": "Concentration of Capital",
    "href": "pages/concentration.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "Who owns the capital over 800 years, and why the largest firms rise and fall.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "parameters",
@@ -593,7 +637,8 @@ window.SITE={
    "href": "pages/parameters.html",
    "source": "qmd/papers/model-description.qmd",
    "description": "Opening conditions and every parameter with its name in the code.",
-   "pdf": "data/model-description.pdf"
+   "pdf": "data/model-description.pdf",
+   "sub": ""
   },
   {
    "id": "dist-rates",
@@ -601,9 +646,10 @@ window.SITE={
    "group": "Distributions",
    "title": "Rates of Profit around the Regulating Rate",
    "href": "pages/dist-rates.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "The tent: firms and plants, counted once and weighted by capital, 40 histories.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "dist-plants",
@@ -611,9 +657,10 @@ window.SITE={
    "group": "Distributions",
    "title": "Distributions of Plants",
    "href": "pages/dist-plants.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "Costs, capital intensity, prices, utilization, margins and rates of profit of plants, relative to the regulating capital.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "dist-firms",
@@ -621,9 +668,10 @@ window.SITE={
    "group": "Distributions",
    "title": "Distributions of Firms",
    "href": "pages/dist-firms.html",
-   "source": "output/rrpe-size-test-simulated/figures/",
+   "source": "output/rrpe-benchmark-simulated/figures/",
    "description": "The same nine variables for firms.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "history",
@@ -632,8 +680,20 @@ window.SITE={
    "title": "All experiments and the tests they pass",
    "href": "pages/history.html",
    "source": "site/content/experiment-history.md + output/rrpe-*-simulated",
-   "description": "Seventeen experiments in order, their verdicts, and how they led to the benchmark. Supplementary material.",
-   "pdf": null
+   "description": "The experiments in order, their verdicts, and how they led to the benchmark. Supplementary material.",
+   "pdf": null,
+   "sub": ""
+  },
+  {
+   "id": "model-settings",
+   "section": "Results",
+   "group": "Experiment History",
+   "title": "Other settings against a US industry",
+   "href": "pages/model-settings.html",
+   "source": "output/rrpe-last-search-simulated/",
+   "description": "Interactive. Twelve combinations of settings: the width of the tent and the size of the largest firm. Simulated, beside US data.",
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "compare",
@@ -643,7 +703,8 @@ window.SITE={
    "href": "pages/compare.html",
    "source": "output/rrpe-{size-test,price-rule-large,price-rule,plant-scale,embodied}-simulated/decide-*.csv",
    "description": "Producing firms, 40 histories per version. Download the underlying simulated results below.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "size-test",
@@ -652,8 +713,9 @@ window.SITE={
    "title": "No plant dearer than a typical one",
    "href": "pages/size-test.html",
    "source": "output/html/reports/2026-12-22-size-test-results.html",
-   "description": "The test that the benchmark passed. In this report \u201cpresent benchmark\u201d is the version it replaced, and \u201cnew rule\u201d is the benchmark used now.",
-   "pdf": "data/2026-12-22-size-test-results.pdf"
+   "description": "The test that the benchmark of 22 December passed. In this report \u201cpresent benchmark\u201d is the version before it, and \u201cnew rule\u201d is the benchmark of 22 December. Both have since been replaced.",
+   "pdf": "data/2026-12-22-size-test-results.pdf",
+   "sub": ""
   },
   {
    "id": "price-large",
@@ -663,7 +725,8 @@ window.SITE={
    "href": "pages/price-large.html",
    "source": "output/html/reports/2026-12-22-price-rule-large-results.html",
    "description": "Passed with 4,000 plants. The benchmark keeps this price rule.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "price-rule",
@@ -673,7 +736,8 @@ window.SITE={
    "href": "pages/price-rule.html",
    "source": "output/html/reports/2026-12-22-price-rule-results.html",
    "description": "Inconclusive with 2,000 plants.",
-   "pdf": "data/2026-12-22-price-rule-results.pdf"
+   "pdf": "data/2026-12-22-price-rule-results.pdf",
+   "sub": ""
   },
   {
    "id": "scale",
@@ -683,7 +747,8 @@ window.SITE={
    "href": "pages/scale.html",
    "source": "output/html/reports/2026-12-21-plant-scale-results.html",
    "description": "Eight versions on reserved seeds. S_primary was inconclusive. S_linked was selected later.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "size",
@@ -693,7 +758,8 @@ window.SITE={
    "href": "pages/size.html",
    "source": "output/html/reports/rrpe-size-relations.html",
    "description": "Corrected comparison of the earlier vintage model and E_main. See the plant-scale study for the extension.",
-   "pdf": "data/rrpe-size-relations.pdf"
+   "pdf": "data/rrpe-size-relations.pdf",
+   "sub": ""
   },
   {
    "id": "embodied",
@@ -703,7 +769,8 @@ window.SITE={
    "href": "pages/embodied.html",
    "source": "output/html/reports/rrpe-embodied-competition.html",
    "description": "18 versions, 720 histories. In this historical report \u201cthe paper\u2019s present model\u201d means the older vintage model. The constant-price correction is now in the firm size report.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "ages",
@@ -713,7 +780,8 @@ window.SITE={
    "href": "pages/ages.html",
    "source": "output/html/reports/2026-12-20-capital-age-size-and-profitability.html",
    "description": "Held-out simulated firm histories for E_main.",
-   "pdf": "data/2026-12-20-capital-age-size-and-profitability.pdf"
+   "pdf": "data/2026-12-20-capital-age-size-and-profitability.pdf",
+   "sub": ""
   },
   {
    "id": "flows",
@@ -723,7 +791,8 @@ window.SITE={
    "href": "pages/flows.html",
    "source": "output/html/reports/rrpe-embodied-mechanism.html",
    "description": "Mechanism checks for the original embodied model.",
-   "pdf": "data/rrpe-embodied-mechanism.pdf"
+   "pdf": "data/rrpe-embodied-mechanism.pdf",
+   "sub": ""
   },
   {
    "id": "sensitivity",
@@ -733,7 +802,8 @@ window.SITE={
    "href": "pages/sensitivity.html",
    "source": "output/html/reports/2026-12-19-tent-sensitivity.html",
    "description": "26 settings of pricing, technique and copying: 10,400 histories.",
-   "pdf": "data/2026-12-19-tent-sensitivity.pdf"
+   "pdf": "data/2026-12-19-tent-sensitivity.pdf",
+   "sub": ""
   },
   {
    "id": "replication",
@@ -743,7 +813,8 @@ window.SITE={
    "href": "pages/replication.html",
    "source": "output/html/reports/2026-12-19-tent-replication.html",
    "description": "New random seeds, and what happens at the far end of the losses.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "loss-stages",
@@ -753,7 +824,8 @@ window.SITE={
    "href": "pages/loss-stages.html",
    "source": "output/html/reports/2026-12-18-loss-stages.html",
    "description": "Nine durations of loss-bearing.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "fixed-savings",
@@ -763,7 +835,8 @@ window.SITE={
    "href": "pages/fixed-savings.html",
    "source": "output/html/reports/rrpe-fixed-savings.html",
    "description": "All versions that fixed the saving in the plant failed, with one year of production at a loss allowed. 320 histories.",
-   "pdf": "data/rrpe-fixed-savings.pdf"
+   "pdf": "data/rrpe-fixed-savings.pdf",
+   "sub": ""
   },
   {
    "id": "embodiment",
@@ -773,7 +846,8 @@ window.SITE={
    "href": "pages/embodiment.html",
    "source": "output/html/reports/rrpe-embodied-replication.html",
    "description": "The tent survives when the saving expires, and fails under both rules that keep it. 360 histories.",
-   "pdf": "data/rrpe-embodied-replication.pdf"
+   "pdf": "data/rrpe-embodied-replication.pdf",
+   "sub": ""
   },
   {
    "id": "fixed-tent",
@@ -783,7 +857,8 @@ window.SITE={
    "href": "pages/fixed-tent.html",
    "source": "output/html/reports/rrpe-fixed-tent.html",
    "description": "Fixed public vintages restore operating losses, but both sides fail. 120 histories.",
-   "pdf": "data/rrpe-fixed-tent.pdf"
+   "pdf": "data/rrpe-fixed-tent.pdf",
+   "sub": ""
   },
   {
    "id": "capital",
@@ -793,7 +868,8 @@ window.SITE={
    "href": "pages/capital.html",
    "source": "output/html/reports/2026-12-18-capital-intensity.html",
    "description": "Capital per unit of output, idle plants and overtime.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "price-leadership",
@@ -803,7 +879,8 @@ window.SITE={
    "href": "pages/price-leadership.html",
    "source": "output/html/reports/2026-12-18-price-leadership.html",
    "description": "Price leaders, followers and the dispersion of prices.",
-   "pdf": null
+   "pdf": null,
+   "sub": ""
   },
   {
    "id": "mechanism",
@@ -813,7 +890,8 @@ window.SITE={
    "href": "pages/mechanism.html",
    "source": "output/html/reports/2026-12-18-mechanism-evidence.html",
    "description": "Which mechanism forms which side.",
-   "pdf": "data/2026-12-18-mechanism-evidence.pdf"
+   "pdf": "data/2026-12-18-mechanism-evidence.pdf",
+   "sub": ""
   },
   {
    "id": "adoption",
@@ -823,7 +901,8 @@ window.SITE={
    "href": "pages/adoption.html",
    "source": "output/html/reports/2026-12-18-adoption-and-industry-spectra.html",
    "description": "The first tests with copying by rivals.",
-   "pdf": "data/2026-12-18-adoption-and-industry-spectra.pdf"
+   "pdf": "data/2026-12-18-adoption-and-industry-spectra.pdf",
+   "sub": ""
   },
   {
    "id": "equations",
@@ -833,7 +912,8 @@ window.SITE={
    "href": "pages/equations.html",
    "source": "output/html/reports/2026-12-19-real-competition-equations.html",
    "description": "A guide to the earlier vintage model, step by step.",
-   "pdf": "data/2026-12-19-real-competition-equations.pdf"
+   "pdf": "data/2026-12-19-real-competition-equations.pdf",
+   "sub": ""
   },
   {
    "id": "survival",
@@ -843,7 +923,8 @@ window.SITE={
    "href": "pages/survival.html",
    "source": "output/html/reports/2026-12-19-tent-survival.html",
    "description": "Real competition \u00b7 Simulated firm histories \u00b7 19 December 2026",
-   "pdf": "data/2026-12-19-tent-survival.pdf"
+   "pdf": "data/2026-12-19-tent-survival.pdf",
+   "sub": ""
   },
   {
    "id": "renewal",
@@ -853,7 +934,8 @@ window.SITE={
    "href": "pages/renewal.html",
    "source": "output/html/reports/rrpe-renewal.html",
    "description": "Real competition \u00b7 Plant accounts in 120 simulated histories \u00b7 19 December 2026",
-   "pdf": "data/rrpe-renewal.pdf"
+   "pdf": "data/rrpe-renewal.pdf",
+   "sub": ""
   },
   {
    "id": "public",
@@ -863,7 +945,8 @@ window.SITE={
    "href": "pages/public.html",
    "source": "output/html/reports/rrpe-fixed-vintages.html",
    "description": "A public technique and successive vintages \u00b7 Model specification and implementation check",
-   "pdf": "data/rrpe-fixed-vintages.pdf"
+   "pdf": "data/rrpe-fixed-vintages.pdf",
+   "sub": ""
   },
   {
    "id": "2026-11-09-gap-proportional-exit-tent",
@@ -873,7 +956,8 @@ window.SITE={
    "href": "pages/2026-11-09-gap-proportional-exit-tent.html",
    "source": "output/html/reports/2026-11-09-gap-proportional-exit-tent.html",
    "description": "Plant exit as a hazard proportional to the cost gap \u2014 not a hard Salter cut \u2014 turns a power-law age spectrum into the exponential spectrum behind Shaikh's asymmetric tent",
-   "pdf": "data/2026-11-09-gap-proportional-exit-tent.pdf"
+   "pdf": "data/2026-11-09-gap-proportional-exit-tent.pdf",
+   "sub": ""
   },
   {
    "id": "2026-11-06-vintage-model-e1-e2",
@@ -883,7 +967,8 @@ window.SITE={
    "href": "pages/2026-11-06-vintage-model-e1-e2.html",
    "source": "output/html/reports/2026-11-06-vintage-model-e1-e2.html",
    "description": "Neither one industry under Salter scrapping nor pooling twenty industries with different rates of technical change gives a tent; the only near-tent appears where Salter scrapping does not bind",
-   "pdf": "data/2026-11-06-vintage-model-e1-e2.pdf"
+   "pdf": "data/2026-11-06-vintage-model-e1-e2.pdf",
+   "sub": ""
   },
   {
    "id": "2026-11-08-vintage-circuit-profit-distribution",
@@ -893,7 +978,8 @@ window.SITE={
    "href": "pages/2026-11-08-vintage-circuit-profit-distribution.html",
    "source": "output/html/reports/2026-11-08-vintage-circuit-profit-distribution.html",
    "description": "Thirteen funded vintage-competition experiments produce dispersion, but no stable asymmetric tent",
-   "pdf": "data/2026-11-08-vintage-circuit-profit-distribution.pdf"
+   "pdf": "data/2026-11-08-vintage-circuit-profit-distribution.pdf",
+   "sub": ""
   },
   {
    "id": "2026-10-10-conflict-price-mechanism",
@@ -903,7 +989,8 @@ window.SITE={
    "href": "pages/2026-10-10-conflict-price-mechanism.html",
    "source": "output/html/reports/2026-10-10-conflict-price-mechanism.html",
    "description": "A wage-claim and rival-demand mechanism check",
-   "pdf": "data/2026-10-10-conflict-price-mechanism.pdf"
+   "pdf": "data/2026-10-10-conflict-price-mechanism.pdf",
+   "sub": ""
   },
   {
    "id": "2026-10-09-cash-circulation-maxent-follow-up",
@@ -913,7 +1000,8 @@ window.SITE={
    "href": "pages/2026-10-09-cash-circulation-maxent-follow-up.html",
    "source": "output/html/reports/2026-10-09-cash-circulation-maxent-follow-up.html",
    "description": "An economic cash-return experiment and a sharper derivation of the research hypothesis",
-   "pdf": "data/2026-10-09-cash-circulation-maxent-follow-up.pdf"
+   "pdf": "data/2026-10-09-cash-circulation-maxent-follow-up.pdf",
+   "sub": ""
   },
   {
    "id": "2026-10-03-cash-only-circuit",
@@ -923,7 +1011,8 @@ window.SITE={
    "href": "pages/2026-10-03-cash-only-circuit.html",
    "source": "output/html/reports/2026-10-03-cash-only-circuit.html",
    "description": "Production is paid before sales, demand is financed by households, and cash is conserved",
-   "pdf": "data/2026-10-03-cash-only-circuit.pdf"
+   "pdf": "data/2026-10-03-cash-only-circuit.pdf",
+   "sub": ""
   }
  ]
 };

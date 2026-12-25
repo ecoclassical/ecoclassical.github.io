@@ -2152,6 +2152,7 @@ vertical-align: -.125em;
   <li><a href="#the-resting-state-of-the-compact-model" id="toc-the-resting-state-of-the-compact-model" class="nav-link" data-scroll-target="#the-resting-state-of-the-compact-model">The resting state of the compact model</a></li>
   <li><a href="#how-close-the-plants-come-to-a-tent" id="toc-how-close-the-plants-come-to-a-tent" class="nav-link" data-scroll-target="#how-close-the-plants-come-to-a-tent">How close the plants come to a tent</a></li>
   <li><a href="#from-plants-to-firms" id="toc-from-plants-to-firms" class="nav-link" data-scroll-target="#from-plants-to-firms">From plants to firms</a></li>
+  <li><a href="#the-benchmark-of-24-december" id="toc-the-benchmark-of-24-december" class="nav-link" data-scroll-target="#the-benchmark-of-24-december">The benchmark of 24 December</a></li>
   <li><a href="#what-the-paper-can-claim" id="toc-what-the-paper-can-claim" class="nav-link" data-scroll-target="#what-the-paper-can-claim">What the paper can claim</a></li>
   <li><a href="#earlier-attempts" id="toc-earlier-attempts" class="nav-link" data-scroll-target="#earlier-attempts">Earlier attempts</a></li>
   <li><a href="#basis" id="toc-basis" class="nav-link" data-scroll-target="#basis">Basis</a></li>
@@ -2188,6 +2189,7 @@ vertical-align: -.125em;
 </header>
 
 
+<p><em>“The benchmark” is here the benchmark of 22 December 2026. The one adopted on 24 December has the same scrapping rule and Gaussian search. Its shape is in <a href="#the-benchmark-of-24-december">a section of its own</a>.</em></p>
 <section id="the-result" class="level2">
 <h2 class="anchored" data-anchor-id="the-result">The result</h2>
 <p>The benchmark model gives a cross-section of profit rates that passes the tent test at the 10% tolerance in 40 simulated histories. That is an observation about simulations. This note asks what can be proved.</p>
@@ -2439,6 +2441,70 @@ L(\mu)=\frac{E\int_0^{y_+/\mu}(y-\mu a)\,e^{-ga-H(a)}da}{E\int_0^{y_+/\mu}e^{-ga
 </div>
 <p>About 67 percent of firms own a single plant. In these six histories the upper side of firms is closer to an exponential than that of plants, but the difference is within about two standard errors. Ownership may change the shape, and the propositions do not cover it. A derivation would have to follow the set of plants of each owner, because two firms with the same profit rate can have different chances of exit (<code>2026-12-20-profit-rate-transition-closure.qmd</code>).</p>
 </section>
+<section id="the-benchmark-of-24-december" class="level2">
+<h2 class="anchored" data-anchor-id="the-benchmark-of-24-december">The benchmark of 24 December</h2>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small" data-quarto-postprocess="true">
+<caption>The same calculation for the benchmark of 24 December 2026: six histories (seeds 101–106), years 361–400, every firm or plant counted once. Standard errors in brackets</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Population</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Side</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Exponent</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">90/50 ratio</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Peak minus r*, points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">plants</td>
+<td style="text-align: left;">lower</td>
+<td style="text-align: left;">0.99 (0.03)</td>
+<td style="text-align: left;">3.22 (0.08)</td>
+<td style="text-align: left;">-4.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">plants</td>
+<td style="text-align: left;">upper</td>
+<td style="text-align: left;">1.17 (0.02)</td>
+<td style="text-align: left;">3.06 (0.04)</td>
+<td style="text-align: left;">-4.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">firms</td>
+<td style="text-align: left;">lower</td>
+<td style="text-align: left;">1.04 (0.05)</td>
+<td style="text-align: left;">3.21 (0.11)</td>
+<td style="text-align: left;">-2.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">firms</td>
+<td style="text-align: left;">upper</td>
+<td style="text-align: left;">1.14 (0.06)</td>
+<td style="text-align: left;">3.23 (0.12)</td>
+<td style="text-align: left;">-2.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">firms with one plant</td>
+<td style="text-align: left;">lower</td>
+<td style="text-align: left;">1.19 (0.05)</td>
+<td style="text-align: left;">2.98 (0.12)</td>
+<td style="text-align: left;">0.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">firms with one plant</td>
+<td style="text-align: left;">upper</td>
+<td style="text-align: left;">1.02 (0.01)</td>
+<td style="text-align: left;">3.52 (0.04)</td>
+<td style="text-align: left;">0.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Around the firms’ own peak both sides stay inside the band of the tent test: 3.21 below and 3.23 above, where an exponential gives 3.32. Around <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mo>*</mo></msup><annotation encoding="application/x-tex">r^*</annotation></semantics></math> the lower side of plants still falls off too fast, with a ratio of 2.56. So the propositions apply as before: the shape is an approximate tent around its own peak, and not around the regulating rate. About 73 percent of firms own a single plant.</p>
+</section>
 <section id="what-the-paper-can-claim" class="level2">
 <h2 class="anchored" data-anchor-id="what-the-paper-can-claim">What the paper can claim</h2>
 <ol type="1">
@@ -2494,7 +2560,7 @@ L(\mu)=\frac{E\int_0^{y_+/\mu}(y-\mu a)\,e^{-ga-H(a)}da}{E\int_0^{y_+/\mu}e^{-ga
 </section>
 <section id="basis" class="level2">
 <h2 class="anchored" data-anchor-id="basis">Basis</h2>
-<p>All results are computed from the parameters or simulated. The calculations were made after the results of the tent test were known and are exploratory. <code>scripts/rrpe_tent_propositions.R</code> has three parts: <code>laws</code> compares Propositions 1, 2 and 4 with cohorts followed step by step and evaluates Proposition 3, <code>rest</code> solves the resting state, and <code>full</code> runs the full model. Results are in <code>output/rrpe-tent-propositions-simulated/</code>. <code>tests/test_rrpe_text_model.R</code> writes the full model a second time from the equations of the description and compares it with the program.</p>
+<p>All results are computed from the parameters or simulated. The calculations were made after the results of the tent test were known and are exploratory. <code>scripts/rrpe_tent_propositions.R</code> has four parts: <code>laws</code> compares Propositions 1, 2 and 4 with cohorts followed step by step and evaluates Proposition 3, <code>rest</code> solves the resting state, <code>full</code> runs the full model, and <code>benchmark</code> does the same for the benchmark of 24 December. Results are in <code>output/rrpe-tent-propositions-simulated/</code>. <code>tests/test_rrpe_text_model.R</code> writes the full model a second time from the equations of the description and compares it with the program.</p>
 </section>
 
 </main>

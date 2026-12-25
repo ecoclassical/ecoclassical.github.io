@@ -7,13 +7,17 @@
   const inSection=sec=>pages.filter(p=>p.section===sec);
   $('foot-edition').textContent=`Built ${meta.built} · source revision ${meta.commit}${meta.dirty?' · with local changes':''}`;
 
+  const subs=items=>[...new Set(items.map(p=>p.sub).filter(Boolean))];      // lists inside a subsection, such as the designs
+
   // Pages under the names of their subsections, all visible. A section with one subsection shows no name.
   function list(items, box){
     const groups=[...new Set(items.map(p=>p.group))];
     for(const g of groups){
       const d=el('div','group');
       if(groups.length>1)d.append(el('p','group-name',g));
-      for(const p of items.filter(p=>p.group===g))d.append(link(p.id,p.title,'page'));
+      const own=items.filter(p=>p.group===g);
+      for(const p of own.filter(p=>!p.sub))d.append(link(p.id,p.title,'page'));
+      for(const sub of subs(own)){const in_=own.filter(p=>p.sub===sub);d.append(link(in_[0].id,`${sub} (${in_.length})`,'page'));}      // one link, to its first page
       box.append(d);
     }
     return box;
@@ -25,7 +29,8 @@
   function tree(items, box){
     const groups=[...new Set(items.map(p=>p.group))];
     if(groups.length<2)return list(items,box);
-    for(const g of groups)box.append(branch(g,items.filter(p=>p.group===g).map(p=>link(p.id,p.title,'page'))));
+    const links=x=>x.map(p=>link(p.id,p.title,'page'));
+    for(const g of groups){const own=items.filter(p=>p.group===g);box.append(branch(g,[...links(own.filter(p=>!p.sub)),...subs(own).map(s=>branch(s,links(own.filter(p=>p.sub===s)),true))]));}
   }
   function mark(box, id, slug){
     for(const a of box.querySelectorAll('.page')){if(a.hash.split('/').pop()===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
